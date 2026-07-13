@@ -1,2 +1,0 @@
-[   46718ms] [INFO] Banner not shown: beforeinstallpromptevent.preventDefault() called. The page must call beforeinstallpromptevent.prompt() to show the banner. @ https://b2b.good-vibes.info/app:0
-[  120269ms] [INFO] Banner not shown: beforeinstallpromptevent.preventDefault() called. The page must call beforeinstallpromptevent.prompt() to show the banner. @ https://b2b.good-vibes.info/app/reels:0

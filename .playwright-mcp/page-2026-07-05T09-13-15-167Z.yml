@@ -1,7 +1,0 @@
-- generic [ref=e4]:
-  - generic [ref=e5]: GV
-  - heading "Trade buyers only" [level=3] [ref=e6]
-  - paragraph [ref=e7]: This catalogue is reserved for registered business buyers aged 18 or over. Prices are wholesale, per kilo, excl. VAT.
-  - generic [ref=e8]:
-    - button "I'm 18+ and buying for a business" [ref=e9] [cursor=pointer]
-    - button "Leave the site" [ref=e10] [cursor=pointer]

@@ -1,6 +1,0 @@
-[      92ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://localhost:4322/.image-slots.state.json:0
-[  247322ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://localhost:4322/.image-slots.state.json:0
-[  247703ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://localhost:4322/favicon.ico:0
-[  394102ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://localhost:4322/.image-slots.state.json:0
-[  394166ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://localhost:4322/favicon.ico:0
-[  472415ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://localhost:4322/.image-slots.state.json:0

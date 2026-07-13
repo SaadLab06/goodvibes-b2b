@@ -1,7 +1,0 @@
-- generic [ref=e4]:
-  - generic [ref=e5]: GV
-  - heading "Réservé aux professionnels" [level=3] [ref=e6]
-  - paragraph [ref=e7]: Ce catalogue est réservé aux acheteurs professionnels enregistrés, âgés de 18 ans ou plus. Les prix sont de gros, au kilo, HT.
-  - generic [ref=e8]:
-    - button "J’ai 18 ans ou plus" [ref=e9] [cursor=pointer]
-    - button "Quitter le site" [ref=e10] [cursor=pointer]

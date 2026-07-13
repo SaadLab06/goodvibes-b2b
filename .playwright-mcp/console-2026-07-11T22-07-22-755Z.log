@@ -1,3 +1,0 @@
-[    1472ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://localhost:4399/favicon.ico:0
-[  177411ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://localhost:4399/favicon.ico:0
-[  228839ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2 @ https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?autoplay=1:0
