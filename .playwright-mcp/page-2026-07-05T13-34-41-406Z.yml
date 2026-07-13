@@ -1,0 +1,648 @@
+- generic [active] [ref=f3e1]:
+  - banner [ref=f3e2]:
+    - generic [ref=f3e3]:
+      - link "Good Vibes home" [ref=f3e4] [cursor=pointer]:
+        - /url: /
+        - img "Good Vibes" [ref=f3e5]
+      - generic [ref=f3e6]:
+        - tablist "Catalog type":
+          - tab "CBD" [selected]
+      - link "Switch to reels view" [ref=f3e7] [cursor=pointer]:
+        - /url: /app/reels
+        - img [ref=f3e9]
+        - generic [ref=f3e12]: Reels view
+      - button "Open quote list" [ref=f3e14] [cursor=pointer]:
+        - img [ref=f3e15]
+        - generic: "0"
+  - generic [ref=f3e19]:
+    - complementary "Categories and filters" [ref=f3e20]:
+      - generic [ref=f3e21]:
+        - generic [ref=f3e22]:
+          - generic [ref=f3e24]: Browse
+          - button "Cambia tema chiaro/scuro" [ref=f3e25] [cursor=pointer]:
+            - img [ref=f3e26]
+        - generic [ref=f3e29]:
+          - generic [ref=f3e30]: Search
+          - generic [ref=f3e31]:
+            - img
+            - searchbox "Search by name, genetics…" [ref=f3e32]
+        - generic [ref=f3e35] [cursor=pointer]: In stock only
+        - generic [ref=f3e37]:
+          - generic [ref=f3e38]: Categories
+          - navigation "Product categories" [ref=f3e39]:
+            - button "All products" [ref=f3e40] [cursor=pointer]:
+              - generic [ref=f3e41]: All products
+            - button "Indoor" [ref=f3e42] [cursor=pointer]:
+              - generic [ref=f3e43]: Indoor
+            - button "Glasshouse-Lamps" [ref=f3e44] [cursor=pointer]:
+              - generic [ref=f3e45]: Glasshouse-Lamps
+            - button "Glasshouse" [ref=f3e46] [cursor=pointer]:
+              - generic [ref=f3e47]: Glasshouse
+            - button "Greenhouse" [ref=f3e48] [cursor=pointer]:
+              - generic [ref=f3e49]: Greenhouse
+            - button "Outdoor" [ref=f3e50] [cursor=pointer]:
+              - generic [ref=f3e51]: Outdoor
+            - button "Kief" [ref=f3e52] [cursor=pointer]:
+              - generic [ref=f3e53]: Kief
+            - button "Small Buds" [ref=f3e54] [cursor=pointer]:
+              - generic [ref=f3e55]: Small Buds
+            - button "Trim" [ref=f3e56] [cursor=pointer]:
+              - generic [ref=f3e57]: Trim
+        - link "Switch to Reels view" [ref=f3e59] [cursor=pointer]:
+          - /url: /app/reels
+          - img [ref=f3e60]
+          - text: Switch to Reels view
+        - button "Account menu" [ref=f3e65] [cursor=pointer]:
+          - generic [ref=f3e66]: L
+          - generic [ref=f3e67]:
+            - generic [ref=f3e68]: lukasz@cbdoo.shop
+            - generic [ref=f3e69]: Reseller
+          - img [ref=f3e70]
+    - main [ref=f3e72]:
+      - generic [ref=f3e73]:
+        - generic [ref=f3e74]:
+          - heading "Wholesale Catalog · 2026· CBD Products" [level=1] [ref=f3e75]
+          - generic [ref=f3e76]:
+            - generic [ref=f3e78]:
+              - strong [ref=f3e79]: "31"
+              - text: products
+            - generic [ref=f3e80]: •
+            - generic [ref=f3e81]: Updated 5m ago
+        - button "Reset filters" [ref=f3e82] [cursor=pointer]:
+          - img [ref=f3e83]
+          - generic [ref=f3e86]: Reset
+      - generic [ref=f3e88]:
+        - 'button "View details: GFI *" [ref=f3e89] [cursor=pointer]':
+          - generic [ref=f3e90]:
+            - img "GFI *" [ref=f3e91]
+            - generic [ref=f3e92]: INDOOR
+            - generic:
+              - img
+          - generic [ref=f3e93]:
+            - heading "GFI *" [level=3] [ref=f3e94]
+            - generic [ref=f3e95]:
+              - generic [ref=f3e96]:
+                - text: From
+                - strong [ref=f3e97]: 1550,00 €
+                - text: /kg
+              - img [ref=f3e99]
+        - 'button "View details: Cin X" [ref=f3e101] [cursor=pointer]':
+          - generic [ref=f3e102]:
+            - img "Cin X" [ref=f3e103]
+            - generic [ref=f3e104]: INDOOR
+            - generic:
+              - img
+          - generic [ref=f3e105]:
+            - heading "Cin X" [level=3] [ref=f3e106]
+            - generic [ref=f3e107]:
+              - generic [ref=f3e108]:
+                - text: From
+                - strong [ref=f3e109]: 1550,00 €
+                - text: /kg
+              - img [ref=f3e111]
+        - 'button "View details: Cosmic Cookie" [ref=f3e113] [cursor=pointer]':
+          - generic [ref=f3e114]:
+            - img "Cosmic Cookie" [ref=f3e115]
+            - generic [ref=f3e116]: INDOOR
+            - generic:
+              - img
+          - generic [ref=f3e117]:
+            - heading "Cosmic Cookie" [level=3] [ref=f3e118]
+            - generic [ref=f3e119]:
+              - generic [ref=f3e120]:
+                - text: From
+                - strong [ref=f3e121]: 1550,00 €
+                - text: /kg
+              - img [ref=f3e123]
+        - 'button "View details: GFI 1" [ref=f3e125] [cursor=pointer]':
+          - generic [ref=f3e126]:
+            - img "GFI 1" [ref=f3e127]
+            - generic [ref=f3e128]: INDOOR
+            - generic:
+              - img
+          - generic [ref=f3e129]:
+            - heading "GFI 1" [level=3] [ref=f3e130]
+            - generic [ref=f3e131]:
+              - generic [ref=f3e132]:
+                - text: From
+                - strong [ref=f3e133]: 1550,00 €
+                - text: /kg
+              - img [ref=f3e135]
+        - 'button "View details: Amnesia Hydroponic" [ref=f3e137] [cursor=pointer]':
+          - generic [ref=f3e138]:
+            - img "Amnesia Hydroponic" [ref=f3e139]
+            - generic [ref=f3e140]: INDOOR
+            - generic:
+              - img
+          - generic [ref=f3e141]:
+            - heading "Amnesia Hydroponic" [level=3] [ref=f3e142]
+            - generic [ref=f3e143]:
+              - generic [ref=f3e144]:
+                - text: From
+                - strong [ref=f3e145]: 1350,00 €
+                - text: /kg
+              - img [ref=f3e147]
+        - 'button "View details: Payton" [ref=f3e149] [cursor=pointer]':
+          - generic [ref=f3e150]:
+            - img "Payton" [ref=f3e151]
+            - generic [ref=f3e152]: INDOOR
+            - generic:
+              - img
+          - generic [ref=f3e153]:
+            - heading "Payton" [level=3] [ref=f3e154]
+            - generic [ref=f3e155]:
+              - generic [ref=f3e156]:
+                - text: From
+                - strong [ref=f3e157]: 1550,00 €
+                - text: /kg
+              - img [ref=f3e159]
+        - 'button "View details: Rock Candy" [ref=f3e161] [cursor=pointer]':
+          - generic [ref=f3e162]:
+            - img "Rock Candy" [ref=f3e163]
+            - generic [ref=f3e164]: INDOOR
+            - generic:
+              - img
+          - generic [ref=f3e165]:
+            - heading "Rock Candy" [level=3] [ref=f3e166]
+            - generic [ref=f3e167]:
+              - generic [ref=f3e168]:
+                - text: From
+                - strong [ref=f3e169]: 1550,00 €
+                - text: /kg
+              - img [ref=f3e171]
+        - 'button "View details: Skydweller" [ref=f3e173] [cursor=pointer]':
+          - generic [ref=f3e174]:
+            - img "Skydweller" [ref=f3e175]
+            - generic [ref=f3e176]: INDOOR
+            - generic:
+              - img
+          - generic [ref=f3e177]:
+            - heading "Skydweller" [level=3] [ref=f3e178]
+            - generic [ref=f3e179]:
+              - generic [ref=f3e180]:
+                - text: From
+                - strong [ref=f3e181]: 1550,00 €
+                - text: /kg
+              - img [ref=f3e183]
+        - 'button "View details: Zushi" [ref=f3e185] [cursor=pointer]':
+          - generic [ref=f3e186]:
+            - img "Zushi" [ref=f3e187]
+            - generic [ref=f3e188]: INDOOR
+            - generic:
+              - img
+          - generic [ref=f3e189]:
+            - heading "Zushi" [level=3] [ref=f3e190]
+            - generic [ref=f3e191]:
+              - generic [ref=f3e192]:
+                - text: From
+                - strong [ref=f3e193]: 1350,00 €
+                - text: /kg
+              - img [ref=f3e195]
+        - 'button "View details: Orange Magic" [ref=f3e197] [cursor=pointer]':
+          - generic [ref=f3e198]:
+            - img "Orange Magic" [ref=f3e199]
+            - generic [ref=f3e200]: INDOOR
+            - generic:
+              - img
+          - generic [ref=f3e201]:
+            - heading "Orange Magic" [level=3] [ref=f3e202]
+            - generic [ref=f3e203]:
+              - generic [ref=f3e204]:
+                - text: From
+                - strong [ref=f3e205]: 1350,00 €
+                - text: /kg
+              - img [ref=f3e207]
+        - 'button "View details: Swizzlers" [ref=f3e209] [cursor=pointer]':
+          - generic [ref=f3e210]:
+            - img "Swizzlers" [ref=f3e211]
+            - generic [ref=f3e212]: INDOOR
+            - generic:
+              - img
+          - generic [ref=f3e213]:
+            - heading "Swizzlers" [level=3] [ref=f3e214]
+            - generic [ref=f3e215]:
+              - generic [ref=f3e216]:
+                - text: From
+                - strong [ref=f3e217]: 1550,00 €
+                - text: /kg
+              - img [ref=f3e219]
+        - 'button "View details: Bubba" [ref=f3e221] [cursor=pointer]':
+          - generic [ref=f3e222]:
+            - img "Bubba" [ref=f3e223]
+            - generic [ref=f3e224]: INDOOR
+            - generic:
+              - img
+          - generic [ref=f3e225]:
+            - heading "Bubba" [level=3] [ref=f3e226]
+            - generic [ref=f3e227]:
+              - generic [ref=f3e228]:
+                - text: From
+                - strong [ref=f3e229]: 1550,00 €
+                - text: /kg
+              - img [ref=f3e231]
+        - 'button "View details: CBG Indoor AD" [ref=f3e233] [cursor=pointer]':
+          - generic [ref=f3e234]:
+            - img "CBG Indoor AD" [ref=f3e235]
+            - generic [ref=f3e236]: INDOOR
+            - generic:
+              - img
+          - generic [ref=f3e237]:
+            - heading "CBG Indoor AD" [level=3] [ref=f3e238]
+            - generic [ref=f3e239]:
+              - generic [ref=f3e240]:
+                - text: From
+                - strong [ref=f3e241]: 1500,00 €
+                - text: /kg
+              - img [ref=f3e243]
+        - 'button "View details: Mobwife" [ref=f3e245] [cursor=pointer]':
+          - generic [ref=f3e246]:
+            - img "Mobwife" [ref=f3e247]
+            - generic [ref=f3e248]: INDOOR
+            - generic:
+              - img
+          - generic [ref=f3e249]:
+            - heading "Mobwife" [level=3] [ref=f3e250]
+            - generic [ref=f3e251]:
+              - generic [ref=f3e252]:
+                - text: From
+                - strong [ref=f3e253]: 1500,00 €
+                - text: /kg
+              - img [ref=f3e255]
+        - 'button "View details: Mac 1" [ref=f3e257] [cursor=pointer]':
+          - generic [ref=f3e258]:
+            - img "Mac 1" [ref=f3e259]
+            - generic [ref=f3e260]: GLASSHOUSE-LAMPS
+            - generic:
+              - img
+          - generic [ref=f3e261]:
+            - heading "Mac 1" [level=3] [ref=f3e262]
+            - generic [ref=f3e263]:
+              - generic [ref=f3e264]:
+                - text: From
+                - strong [ref=f3e265]: 900,00 €
+                - text: /kg
+              - img [ref=f3e267]
+        - 'button "View details: Gelato 33" [ref=f3e269] [cursor=pointer]':
+          - generic [ref=f3e270]:
+            - img "Gelato 33" [ref=f3e271]
+            - generic [ref=f3e272]: GLASSHOUSE-LAMPS
+            - generic:
+              - img
+          - generic [ref=f3e273]:
+            - heading "Gelato 33" [level=3] [ref=f3e274]
+            - generic [ref=f3e275]:
+              - generic [ref=f3e276]:
+                - text: From
+                - strong [ref=f3e277]: 900,00 €
+                - text: /kg
+              - img [ref=f3e279]
+        - 'button "View details: Blue Gelato 41" [ref=f3e281] [cursor=pointer]':
+          - generic [ref=f3e282]:
+            - img "Blue Gelato 41" [ref=f3e283]
+            - generic [ref=f3e284]: GLASSHOUSE
+            - generic:
+              - img
+          - generic [ref=f3e285]:
+            - heading "Blue Gelato 41" [level=3] [ref=f3e286]
+            - generic [ref=f3e287]:
+              - generic [ref=f3e288]:
+                - text: From
+                - strong [ref=f3e289]: 750,00 €
+                - text: /kg
+              - img [ref=f3e291]
+        - 'button "View details: SSSC" [ref=f3e293] [cursor=pointer]':
+          - generic [ref=f3e294]:
+            - img "SSSC" [ref=f3e295]
+            - generic [ref=f3e296]: GREENHOUSE
+            - generic:
+              - img
+          - generic [ref=f3e297]:
+            - heading "SSSC" [level=3] [ref=f3e298]
+            - generic [ref=f3e299]:
+              - generic [ref=f3e300]:
+                - text: From
+                - strong [ref=f3e301]: 750,00 €
+                - text: /kg
+              - img [ref=f3e303]
+        - 'button "View details: White Widow" [ref=f3e305] [cursor=pointer]':
+          - generic [ref=f3e306]:
+            - img "White Widow" [ref=f3e307]
+            - generic [ref=f3e308]: GREENHOUSE
+            - generic:
+              - img
+          - generic [ref=f3e309]:
+            - heading "White Widow" [level=3] [ref=f3e310]
+            - generic [ref=f3e311]:
+              - generic [ref=f3e312]:
+                - text: From
+                - strong [ref=f3e313]: 800,00 €
+                - text: /kg
+              - img [ref=f3e315]
+        - 'button "View details: Green Crack" [ref=f3e317] [cursor=pointer]':
+          - generic [ref=f3e318]:
+            - img "Green Crack" [ref=f3e319]
+            - generic [ref=f3e320]: GREENHOUSE
+            - generic:
+              - img
+          - generic [ref=f3e321]:
+            - heading "Green Crack" [level=3] [ref=f3e322]
+            - generic [ref=f3e323]:
+              - generic [ref=f3e324]:
+                - text: From
+                - strong [ref=f3e325]: 450,00 €
+                - text: /kg
+              - img [ref=f3e327]
+        - 'button "View details: Lifter L." [ref=f3e329] [cursor=pointer]':
+          - generic [ref=f3e330]:
+            - img "Lifter L." [ref=f3e331]
+            - generic [ref=f3e332]: OUTDOOR
+            - generic:
+              - img
+          - generic [ref=f3e333]:
+            - heading "Lifter L." [level=3] [ref=f3e334]
+            - generic [ref=f3e335]:
+              - generic [ref=f3e336]:
+                - text: From
+                - strong [ref=f3e337]: 475,00 €
+                - text: /kg
+              - img [ref=f3e339]
+        - 'button "View details: CBG" [ref=f3e341] [cursor=pointer]':
+          - generic [ref=f3e342]:
+            - img "CBG" [ref=f3e343]
+            - generic [ref=f3e344]: OUTDOOR
+            - generic:
+              - img
+          - generic [ref=f3e345]:
+            - heading "CBG" [level=3] [ref=f3e346]
+            - generic [ref=f3e347]:
+              - generic [ref=f3e348]:
+                - text: From
+                - strong [ref=f3e349]: 350,00 €
+                - text: /kg
+              - img [ref=f3e351]
+        - 'button "View details: USA Kief CBG" [ref=f3e353] [cursor=pointer]':
+          - generic [ref=f3e354]:
+            - img "USA Kief CBG" [ref=f3e355]
+            - generic [ref=f3e356]: KIEF
+            - generic:
+              - img
+          - generic [ref=f3e357]:
+            - heading "USA Kief CBG" [level=3] [ref=f3e358]
+            - generic [ref=f3e359]:
+              - generic [ref=f3e360]:
+                - text: From
+                - strong [ref=f3e361]: 170,00 €
+                - text: /kg
+              - img [ref=f3e363]
+        - 'button "View details: USA Kief CBD 2" [ref=f3e365] [cursor=pointer]':
+          - generic [ref=f3e366]:
+            - img "USA Kief CBD 2" [ref=f3e367]
+            - generic [ref=f3e368]: KIEF
+            - generic:
+              - img
+          - generic [ref=f3e369]:
+            - heading "USA Kief CBD 2" [level=3] [ref=f3e370]
+            - generic [ref=f3e371]:
+              - generic [ref=f3e372]:
+                - text: From
+                - strong [ref=f3e373]: 170,00 €
+                - text: /kg
+              - img [ref=f3e375]
+        - 'button "View details: USA Kief CBD 1" [ref=f3e377] [cursor=pointer]':
+          - generic [ref=f3e378]:
+            - img "USA Kief CBD 1" [ref=f3e379]
+            - generic [ref=f3e380]: KIEF
+            - generic:
+              - img
+          - generic [ref=f3e381]:
+            - heading "USA Kief CBD 1" [level=3] [ref=f3e382]
+            - generic [ref=f3e383]:
+              - generic [ref=f3e384]:
+                - text: From
+                - strong [ref=f3e385]: 170,00 €
+                - text: /kg
+              - img [ref=f3e387]
+        - 'button "View details: Small CBG" [ref=f3e389] [cursor=pointer]':
+          - generic [ref=f3e390]:
+            - img "Small CBG" [ref=f3e391]
+            - generic [ref=f3e392]: SMALL BUDS
+            - generic:
+              - img
+          - generic [ref=f3e393]:
+            - heading "Small CBG" [level=3] [ref=f3e394]
+            - generic [ref=f3e395]:
+              - generic [ref=f3e396]:
+                - text: From
+                - strong [ref=f3e397]: 350,00 €
+                - text: /kg
+              - img [ref=f3e399]
+        - 'button "View details: Small Blueberry" [ref=f3e401] [cursor=pointer]':
+          - generic [ref=f3e402]:
+            - img "Small Blueberry" [ref=f3e403]
+            - generic [ref=f3e404]: SMALL BUDS
+            - generic:
+              - img
+          - generic [ref=f3e405]:
+            - heading "Small Blueberry" [level=3] [ref=f3e406]
+            - generic [ref=f3e407]:
+              - generic [ref=f3e408]:
+                - text: From
+                - strong [ref=f3e409]: 250,00 €
+                - text: /kg
+              - img [ref=f3e411]
+        - 'button "View details: Small Sour Diesel" [ref=f3e413] [cursor=pointer]':
+          - generic [ref=f3e414]:
+            - img "Small Sour Diesel" [ref=f3e415]
+            - generic [ref=f3e416]: SMALL BUDS
+            - generic:
+              - img
+          - generic [ref=f3e417]:
+            - heading "Small Sour Diesel" [level=3] [ref=f3e418]
+            - generic [ref=f3e419]:
+              - generic [ref=f3e420]:
+                - text: From
+                - strong [ref=f3e421]: 300,00 €
+                - text: /kg
+              - img [ref=f3e423]
+        - 'button "View details: Small Special Queen" [ref=f3e425] [cursor=pointer]':
+          - generic [ref=f3e426]:
+            - img "Small Special Queen" [ref=f3e427]
+            - generic [ref=f3e428]: SMALL BUDS
+            - generic:
+              - img
+          - generic [ref=f3e429]:
+            - heading "Small Special Queen" [level=3] [ref=f3e430]
+            - generic [ref=f3e431]:
+              - generic [ref=f3e432]:
+                - text: From
+                - strong [ref=f3e433]: 300,00 €
+                - text: /kg
+              - img [ref=f3e435]
+        - 'button "View details: Small Runtz" [ref=f3e437] [cursor=pointer]':
+          - generic [ref=f3e438]:
+            - img "Small Runtz" [ref=f3e439]
+            - generic [ref=f3e440]: SMALL BUDS
+            - generic:
+              - img
+          - generic [ref=f3e441]:
+            - heading "Small Runtz" [level=3] [ref=f3e442]
+            - generic [ref=f3e443]:
+              - generic [ref=f3e444]:
+                - text: From
+                - strong [ref=f3e445]: 300,00 €
+                - text: /kg
+              - img [ref=f3e447]
+        - 'button "View details: Trim" [ref=f3e449] [cursor=pointer]':
+          - generic [ref=f3e450]:
+            - img "Trim" [ref=f3e451]
+            - generic [ref=f3e452]: TRIM
+            - generic:
+              - img
+          - generic [ref=f3e453]:
+            - heading "Trim" [level=3] [ref=f3e454]
+            - generic [ref=f3e455]:
+              - generic [ref=f3e456]:
+                - text: From
+                - strong [ref=f3e457]: 100,00 €
+                - text: /kg
+              - img [ref=f3e459]
+  - button "Order on WhatsApp · Sales contacts" [ref=f3e461] [cursor=pointer]:
+    - img [ref=f3e462]
+  - dialog:
+    - document:
+      - banner:
+        - generic:
+          - generic: Quote builder
+          - heading [level=2]: Your quote list
+          - paragraph: Pick quantities · choose how to send to your sales rep.
+        - button:
+          - img
+      - generic:
+        - img
+        - heading [level=3]: No items yet
+        - paragraph:
+          - text: Tap
+          - strong: + Add to quote
+          - text: on any product to start a list.
+        - button:
+          - img
+          - text: Contact a rep
+  - dialog:
+    - document:
+      - generic:
+        - img
+      - banner:
+        - generic:
+          - text: Sales Team
+          - heading [level=2]: Order Now
+          - paragraph: All reps respond within 30 min · Mon–Sat
+        - button:
+          - img
+      - generic:
+        - article:
+          - generic:
+            - generic: FA
+            - generic:
+              - generic: Fabio
+              - generic: Sales — Italy
+              - generic: 🇮🇹 🇬🇧
+          - generic:
+            - link:
+              - /url: https://wa.me/393387776102?text=Hi%20Fabio%2C%20I'm%20interested%20in%20your%20wholesale%20catalog.
+              - img
+              - text: WhatsApp
+            - link:
+              - /url: tel:+39 338 777 6102
+              - img
+            - link:
+              - /url: mailto:fabio@good-vibes.info
+              - img
+        - article:
+          - generic:
+            - generic: NA
+            - generic:
+              - generic: Nando
+              - generic: Sales — Central Europe
+              - generic: 🇮🇹 🇬🇧 🇦🇱 🇪🇸
+          - generic:
+            - link:
+              - /url: https://wa.me/420770361892?text=Hi%20Nando%2C%20I'm%20interested%20in%20your%20wholesale%20catalog.
+              - img
+              - text: WhatsApp
+            - link:
+              - /url: tel:+420 770 361 892
+              - img
+            - link:
+              - /url: mailto:nando@good-vibes.info
+              - img
+        - article:
+          - generic:
+            - generic: AL
+            - generic:
+              - generic: Alessia
+              - generic: Sales — Central Europe
+              - generic: 🇮🇹 🇬🇧
+          - generic:
+            - link:
+              - /url: https://wa.me/420770415329?text=Hi%20Alessia%2C%20I'm%20interested%20in%20your%20wholesale%20catalog.
+              - img
+              - text: WhatsApp
+            - link:
+              - /url: tel:+420 770 415 329
+              - img
+            - link:
+              - /url: mailto:alessia@good-vibes.info
+              - img
+        - article:
+          - generic:
+            - generic: IV
+            - generic:
+              - generic: Ivan
+              - generic: Sales — Central Europe
+              - generic: 🇬🇧 🇮🇹 🇭🇷 🇪🇸
+          - generic:
+            - link:
+              - /url: https://wa.me/420775933032?text=Hi%20Ivan%2C%20I'm%20interested%20in%20your%20wholesale%20catalog.
+              - img
+              - text: WhatsApp
+            - link:
+              - /url: tel:+420 775 933 032
+              - img
+            - link:
+              - /url: mailto:ivan@good-vibes.info
+              - img
+      - contentinfo:
+        - paragraph:
+          - img
+          - text: Confidential — for verified resellers only
+  - dialog "Product name":
+    - document:
+      - button "Close dialog":
+        - img
+      - generic:
+        - button "Download video":
+          - img
+      - generic:
+        - generic:
+          - generic: CATEGORY
+          - generic: CBD
+        - generic:
+          - heading "Product name" [level=2]
+          - generic:
+            - generic: From
+            - strong: —
+            - generic: /kg
+        - generic:
+          - generic:
+            - generic: Quantity
+            - generic: Price / kg
+        - generic:
+          - generic: Quantity (kg)
+          - generic:
+            - group "Quantity in kg":
+              - button "Decrease": −
+              - spinbutton "Quantity in kg": "1"
+              - button "Increase": +
+            - button "Add to quote":
+              - img
+              - text: Add to quote

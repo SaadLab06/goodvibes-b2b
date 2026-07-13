@@ -1,0 +1,8 @@
+[    1812ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://localhost:4319/node_modules/.vite/deps/chunk-373CG7ZK.js?v=9a49ab96:21548
+[    2142ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:4319/favicon.ico:0
+[    2347ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://images.pexels.com/photos/7852798/pexels-photo-7852798.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=760:0
+[  278015ms] [ERROR] ReferenceError: img is not defined
+    at http://localhost:4319/@fs/E:/Saad/b2b/new/good-vibes-catalog/src/data.js?t=1783257765243:80:8
+    at Array.map (<anonymous>)
+    at http://localhost:4319/@fs/E:/Saad/b2b/new/good-vibes-catalog/src/data.js?t=1783257765243:77:25 @ http://localhost:4319/@vite/client:173
+[  278020ms] [ERROR] [hmr] Failed to reload /@fs/E:/Saad/b2b/new/good-vibes-catalog/src/App.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:4319/@vite/client:175

@@ -1,0 +1,103 @@
+- generic [ref=f12e3]:
+  - banner [ref=f12e4]:
+    - generic [ref=f12e5]:
+      - link "Good Vibes" [ref=f12e6] [cursor=pointer]:
+        - /url: "#/"
+        - img [ref=f12e8]
+        - generic [ref=f12e10]: Good Vibes
+      - navigation [ref=f12e11]:
+        - link "Accueil" [ref=f12e12] [cursor=pointer]:
+          - /url: "#/"
+        - link "Boutique" [ref=f12e13] [cursor=pointer]:
+          - /url: "#/shop"
+        - link "À propos" [ref=f12e14] [cursor=pointer]:
+          - /url: "#/a-propos"
+        - link "Contact" [ref=f12e15] [cursor=pointer]:
+          - /url: "#/contact"
+      - button "Votre devis" [ref=f12e17] [cursor=pointer]:
+        - img [ref=f12e18]
+        - generic [ref=f12e20]: Votre devis
+  - generic [ref=f12e934]:
+    - banner [ref=f12e935]:
+      - heading "Contactez-nous" [level=1] [ref=f12e936]
+      - paragraph [ref=f12e937]: Une question sur un lot, un COA ou un volume ? Réponse en direct du lundi au vendredi.
+    - generic [ref=f12e938]:
+      - generic [ref=f12e940]:
+        - generic [ref=f12e941]:
+          - generic [ref=f12e942]: Société
+          - textbox "Nom de votre société" [ref=f12e943]
+        - generic [ref=f12e944]:
+          - generic [ref=f12e945]: Nom
+          - textbox "Prénom et nom" [ref=f12e946]
+        - generic [ref=f12e947]:
+          - generic [ref=f12e948]: E-mail
+          - textbox "pro@votre-societe.fr" [ref=f12e949]
+        - generic [ref=f12e950]:
+          - generic [ref=f12e951]: Téléphone(facultatif)
+          - textbox "+33 6 00 00 00 00" [ref=f12e952]
+        - generic [ref=f12e953]:
+          - generic [ref=f12e954]: Message
+          - 'textbox "Précisez votre besoin : lot, volume, origine, questions sur un COA..." [ref=f12e955]'
+        - button "Envoyer la demande" [ref=f12e957] [cursor=pointer]
+      - complementary [ref=f12e958]:
+        - generic [ref=f12e959]:
+          - heading "Nous joindre directement" [level=2] [ref=f12e960]
+          - generic [ref=f12e961]:
+            - link "WhatsApp +33 6 00 00 00 00" [ref=f12e962] [cursor=pointer]:
+              - /url: https://wa.me/33600000000
+              - img [ref=f12e964]
+              - generic [ref=f12e967]:
+                - generic [ref=f12e968]: WhatsApp
+                - strong [ref=f12e969]: +33 6 00 00 00 00
+            - link "E-mail pro@goodvibes.eu" [ref=f12e970] [cursor=pointer]:
+              - /url: mailto:pro@goodvibes.eu
+              - img [ref=f12e972]
+              - generic [ref=f12e975]:
+                - generic [ref=f12e976]: E-mail
+                - strong [ref=f12e977]: pro@goodvibes.eu
+            - link "Téléphone +33 1 23 45 67 89" [ref=f12e978] [cursor=pointer]:
+              - /url: tel:+33123456789
+              - img [ref=f12e980]
+              - generic [ref=f12e983]:
+                - generic [ref=f12e984]: Téléphone
+                - strong [ref=f12e985]: +33 1 23 45 67 89
+          - paragraph [ref=f12e986]: Réservé aux acheteurs professionnels. Prix de gros HT.
+  - contentinfo [ref=f12e709]:
+    - generic [ref=f12e710]:
+      - generic [ref=f12e711]:
+        - link "Good Vibes" [ref=f12e712] [cursor=pointer]:
+          - /url: "#/"
+          - img [ref=f12e714]
+          - generic [ref=f12e716]: Good Vibes
+        - generic [ref=f12e717]:
+          - link "WhatsApp" [ref=f12e718] [cursor=pointer]:
+            - /url: https://wa.me/33600000000
+            - img [ref=f12e719]
+          - link "Instagram" [ref=f12e721] [cursor=pointer]:
+            - /url: https://instagram.com
+            - img [ref=f12e722]
+          - link "E-mail" [ref=f12e724] [cursor=pointer]:
+            - /url: mailto:pro@goodvibes.eu
+            - img [ref=f12e725]
+      - generic [ref=f12e728]:
+        - generic [ref=f12e729]:
+          - paragraph [ref=f12e730]: © 2026 Good Vibes
+          - paragraph [ref=f12e731]: Réservé aux professionnels · 18+ · Prix de gros HT
+        - generic [ref=f12e732]:
+          - generic [ref=f12e733]:
+            - link "Accueil" [ref=f12e734] [cursor=pointer]:
+              - /url: "#/"
+            - link "Boutique" [ref=f12e735] [cursor=pointer]:
+              - /url: "#/shop"
+            - link "À propos" [ref=f12e736] [cursor=pointer]:
+              - /url: "#/a-propos"
+            - link "Contact" [ref=f12e737] [cursor=pointer]:
+              - /url: "#/contact"
+            - link "Votre devis" [ref=f12e738] [cursor=pointer]:
+              - /url: "#/cart"
+          - generic [ref=f12e739]:
+            - link "Confidentialité" [ref=f12e740] [cursor=pointer]:
+              - /url: "#/confidentialite"
+            - link "CGV" [ref=f12e741] [cursor=pointer]:
+              - /url: "#/cgv"
+  - button "Discuter sur WhatsApp" [ref=f12e742] [cursor=pointer]: ✆

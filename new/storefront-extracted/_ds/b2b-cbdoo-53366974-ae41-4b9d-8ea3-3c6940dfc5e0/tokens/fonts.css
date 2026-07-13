@@ -1,0 +1,20 @@
+/* ==========================================================================
+   Good Vibes — webfonts
+   Proxima placeholder: Proxima Nova files are NOT supplied. Arial falls back
+   cleanly via a metrics-matched fallback face. Drop ProximaNova-*.woff2 into
+   tokens/fonts/ and add the url() src below when they land.
+   ========================================================================== */
+@font-face {
+  font-family: "ProximaNova";
+  src: local("Proxima Nova"), local("ProximaNova");
+  /* add: src: url("fonts/ProximaNova-Regular.woff2") format("woff2"); when files land */
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "ProximaNova-fallback";
+  src: local("Arial");
+  size-adjust: 99%;
+  ascent-override: 96%;
+  font-display: swap;
+}

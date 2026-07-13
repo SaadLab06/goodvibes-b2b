@@ -1,0 +1,394 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e12]:
+    - navigation [ref=e14]:
+      - link "G Good Vibes" [ref=e15] [cursor=pointer]:
+        - /url: "#top"
+        - generic [ref=e16]: G
+        - text: Good Vibes
+      - generic [ref=e17]:
+        - link "Catalogue" [ref=e18] [cursor=pointer]:
+          - /url: "#catalogue"
+        - link "How to order" [ref=e19] [cursor=pointer]:
+          - /url: "#how"
+        - link "Why us" [ref=e20] [cursor=pointer]:
+          - /url: "#why"
+        - link "Contact" [ref=e21] [cursor=pointer]:
+          - /url: "#contact"
+      - button "Quote 0" [ref=e23] [cursor=pointer]:
+        - img [ref=e24]
+        - generic [ref=e29]: Quote
+        - generic [ref=e30]: "0"
+  - main [ref=e31]:
+    - generic [ref=e33]:
+      - generic [ref=e34]:
+        - generic [ref=e35]: Wholesale CBD supplier · EU
+        - heading "Premium CBD flower, priced by the kilo." [level=1] [ref=e36]:
+          - text: Premium CBD flower, priced
+          - emphasis [ref=e37]: by the kilo
+          - text: .
+        - paragraph [ref=e38]: Good Vibes supplies retailers and resellers across Europe. Browse the current harvest, see live volume pricing, and build a quote in minutes. Lab report on every batch.
+        - generic [ref=e39]:
+          - link "Browse the catalogue" [ref=e40] [cursor=pointer]:
+            - /url: "#catalogue"
+          - link "Talk to us" [ref=e41] [cursor=pointer]:
+            - /url: https://wa.me/420000000000
+        - generic [ref=e42]:
+          - generic [ref=e43]:
+            - img [ref=e44]
+            - text: COA per batch
+          - generic [ref=e47]:
+            - img [ref=e48]
+            - text: EU compliant
+          - generic [ref=e50]:
+            - img [ref=e51]
+            - text: Volume pricing
+          - generic [ref=e53]:
+            - img [ref=e54]
+            - text: Fast EU dispatch
+      - generic [ref=e60]:
+        - img "Premium CBD flower, macro shot with visible trichomes" [ref=e61]
+        - generic [ref=e62]:
+          - generic [ref=e63]: Indoor harvest
+          - generic [ref=e64]: 12 lots live · from 240,00 €/kg
+    - generic [ref=e65]:
+      - generic [ref=e66]:
+        - generic [ref=e67]: The catalogue
+        - heading "Current lots, live pricing" [level=2] [ref=e68]
+        - paragraph [ref=e69]: Every lot is priced per kilo with volume breaks. Add what you need to a quote and we confirm final price, availability and lab report.
+      - generic [ref=e70]:
+        - group "Filter by category" [ref=e71]:
+          - button "All 12" [ref=e72] [cursor=pointer]:
+            - generic [ref=e73]: All
+            - generic [ref=e74]: "12"
+          - button "Indoor 4" [ref=e75] [cursor=pointer]:
+            - generic [ref=e76]: Indoor
+            - generic [ref=e77]: "4"
+          - button "Glasshouse-Lamps 1" [ref=e78] [cursor=pointer]:
+            - generic [ref=e79]: Glasshouse-Lamps
+            - generic [ref=e80]: "1"
+          - button "Glasshouse 2" [ref=e81] [cursor=pointer]:
+            - generic [ref=e82]: Glasshouse
+            - generic [ref=e83]: "2"
+          - button "Greenhouse 1" [ref=e84] [cursor=pointer]:
+            - generic [ref=e85]: Greenhouse
+            - generic [ref=e86]: "1"
+          - button "Outdoor 1" [ref=e87] [cursor=pointer]:
+            - generic [ref=e88]: Outdoor
+            - generic [ref=e89]: "1"
+          - button "Kief 1" [ref=e90] [cursor=pointer]:
+            - generic [ref=e91]: Kief
+            - generic [ref=e92]: "1"
+          - button "Small Buds 1" [ref=e93] [cursor=pointer]:
+            - generic [ref=e94]: Small Buds
+            - generic [ref=e95]: "1"
+          - button "Trim 1" [ref=e96] [cursor=pointer]:
+            - generic [ref=e97]: Trim
+            - generic [ref=e98]: "1"
+        - generic [ref=e99]:
+          - generic [ref=e100]:
+            - text: In stock
+            - switch "In stock only" [ref=e101] [cursor=pointer]
+          - generic [ref=e102]:
+            - img [ref=e103]
+            - searchbox "Search products" [ref=e106]
+      - generic [ref=e107]:
+        - article [ref=e108]:
+          - generic [ref=e109] [cursor=pointer]:
+            - img "GFI — CBD flower" [ref=e110]
+            - generic [ref=e111]: Indoor
+            - generic [ref=e114]: In stock
+            - img [ref=e116]
+            - heading "GFI" [level=3] [ref=e118]
+          - generic [ref=e119]:
+            - generic [ref=e120]:
+              - generic [ref=e121]: From
+              - generic [ref=e122]: €1,550.00 /kg
+            - generic [ref=e123]: 10–29 kg · €1,650.00/kg · 30+ kg · €1,550.00/kg
+            - generic [ref=e124]:
+              - button "Add to quote" [ref=e125] [cursor=pointer]
+              - button "View details" [ref=e126] [cursor=pointer]:
+                - img [ref=e127]
+        - article [ref=e130]:
+          - generic [ref=e131] [cursor=pointer]:
+            - img "Cin X — CBD flower" [ref=e132]
+            - generic [ref=e133]: Indoor
+            - generic [ref=e136]: In stock
+            - img [ref=e138]
+            - heading "Cin X" [level=3] [ref=e140]
+          - generic [ref=e141]:
+            - generic [ref=e142]:
+              - generic [ref=e143]: From
+              - generic [ref=e144]: €1,580.00 /kg
+            - generic [ref=e145]: 10–29 kg · €1,680.00/kg · 30+ kg · €1,580.00/kg
+            - generic [ref=e146]:
+              - button "Add to quote" [ref=e147] [cursor=pointer]
+              - button "View details" [ref=e148] [cursor=pointer]:
+                - img [ref=e149]
+        - article [ref=e152]:
+          - generic [ref=e153] [cursor=pointer]:
+            - img "Cosmic Cookie — CBD flower" [ref=e154]
+            - generic [ref=e155]: Indoor
+            - generic [ref=e158]: In stock
+            - img [ref=e160]
+            - heading "Cosmic Cookie" [level=3] [ref=e162]
+          - generic [ref=e163]:
+            - generic [ref=e164]:
+              - generic [ref=e165]: From
+              - generic [ref=e166]: €1,620.00 /kg
+            - generic [ref=e167]: 10–29 kg · €1,720.00/kg · 30+ kg · €1,620.00/kg
+            - generic [ref=e168]:
+              - button "Add to quote" [ref=e169] [cursor=pointer]
+              - button "View details" [ref=e170] [cursor=pointer]:
+                - img [ref=e171]
+        - article [ref=e174]:
+          - generic [ref=e175] [cursor=pointer]:
+            - img "Amnesia Hydro — CBD flower" [ref=e176]
+            - generic [ref=e177]: Indoor
+            - generic [ref=e180]: In stock
+            - img [ref=e182]
+            - heading "Amnesia Hydro" [level=3] [ref=e184]
+          - generic [ref=e185]:
+            - generic [ref=e186]:
+              - generic [ref=e187]: From
+              - generic [ref=e188]: €1,560.00 /kg
+            - generic [ref=e189]: 10–29 kg · €1,660.00/kg · 30+ kg · €1,560.00/kg
+            - generic [ref=e190]:
+              - button "Add to quote" [ref=e191] [cursor=pointer]
+              - button "View details" [ref=e192] [cursor=pointer]:
+                - img [ref=e193]
+        - article [ref=e196]:
+          - generic [ref=e197] [cursor=pointer]:
+            - img "GFI 1 — CBD flower" [ref=e198]
+            - generic [ref=e199]: Glasshouse-Lamps
+            - generic [ref=e202]: Low
+            - img [ref=e204]
+            - heading "GFI 1" [level=3] [ref=e206]
+          - generic [ref=e207]:
+            - generic [ref=e208]:
+              - generic [ref=e209]: From
+              - generic [ref=e210]: €1,480.00 /kg
+            - generic [ref=e211]: 10–29 kg · €1,560.00/kg · 30+ kg · €1,480.00/kg
+            - generic [ref=e212]:
+              - button "Add to quote" [ref=e213] [cursor=pointer]
+              - button "View details" [ref=e214] [cursor=pointer]:
+                - img [ref=e215]
+        - article [ref=e218]:
+          - generic [ref=e219] [cursor=pointer]:
+            - img "Rock Candy — CBD flower" [ref=e220]
+            - generic [ref=e221]: Glasshouse
+            - generic [ref=e224]: In stock
+            - img [ref=e226]
+            - heading "Rock Candy" [level=3] [ref=e228]
+          - generic [ref=e229]:
+            - generic [ref=e230]:
+              - generic [ref=e231]: From
+              - generic [ref=e232]: €1,080.00 /kg
+            - generic [ref=e233]: 10–29 kg · €1,160.00/kg · 30+ kg · €1,080.00/kg
+            - generic [ref=e234]:
+              - button "Add to quote" [ref=e235] [cursor=pointer]
+              - button "View details" [ref=e236] [cursor=pointer]:
+                - img [ref=e237]
+        - article [ref=e240]:
+          - generic [ref=e241] [cursor=pointer]:
+            - img "Gelato Glass — CBD flower" [ref=e242]
+            - generic [ref=e243]: Glasshouse
+            - generic [ref=e246]: In stock
+            - img [ref=e248]
+            - heading "Gelato Glass" [level=3] [ref=e250]
+          - generic [ref=e251]:
+            - generic [ref=e252]:
+              - generic [ref=e253]: From
+              - generic [ref=e254]: €1,190.00 /kg
+            - generic [ref=e255]: 10–29 kg · €1,280.00/kg · 30+ kg · €1,190.00/kg
+            - generic [ref=e256]:
+              - button "Add to quote" [ref=e257] [cursor=pointer]
+              - button "View details" [ref=e258] [cursor=pointer]:
+                - img [ref=e259]
+        - article [ref=e262]:
+          - generic [ref=e263] [cursor=pointer]:
+            - img "Payton — CBD flower" [ref=e264]
+            - generic [ref=e265]: Greenhouse
+            - generic [ref=e268]: In stock
+            - img [ref=e270]
+            - heading "Payton" [level=3] [ref=e272]
+          - generic [ref=e273]:
+            - generic [ref=e274]:
+              - generic [ref=e275]: From
+              - generic [ref=e276]: €840.00 /kg
+            - generic [ref=e277]: 10–29 kg · €900.00/kg · 30+ kg · €840.00/kg
+            - generic [ref=e278]:
+              - button "Add to quote" [ref=e279] [cursor=pointer]
+              - button "View details" [ref=e280] [cursor=pointer]:
+                - img [ref=e281]
+        - article [ref=e284]:
+          - generic [ref=e285] [cursor=pointer]:
+            - img "Sky — CBD flower" [ref=e286]
+            - generic [ref=e287]: Outdoor
+            - generic [ref=e290]: Low
+            - img [ref=e292]
+            - heading "Sky" [level=3] [ref=e294]
+          - generic [ref=e295]:
+            - generic [ref=e296]:
+              - generic [ref=e297]: From
+              - generic [ref=e298]: €600.00 /kg
+            - generic [ref=e299]: 10–29 kg · €660.00/kg · 30+ kg · €600.00/kg
+            - generic [ref=e300]:
+              - button "Add to quote" [ref=e301] [cursor=pointer]
+              - button "View details" [ref=e302] [cursor=pointer]:
+                - img [ref=e303]
+        - article [ref=e306]:
+          - generic [ref=e307] [cursor=pointer]:
+            - img "Lemon Kief — CBD flower" [ref=e308]
+            - generic [ref=e309]: Kief
+            - generic [ref=e312]: In stock
+            - img [ref=e314]
+            - heading "Lemon Kief" [level=3] [ref=e316]
+          - generic [ref=e317]:
+            - generic [ref=e318]:
+              - generic [ref=e319]: From
+              - generic [ref=e320]: €1,850.00 /kg
+            - generic [ref=e321]: 10–29 kg · €1,980.00/kg · 30+ kg · €1,850.00/kg
+            - generic [ref=e322]:
+              - button "Add to quote" [ref=e323] [cursor=pointer]
+              - button "View details" [ref=e324] [cursor=pointer]:
+                - img [ref=e325]
+        - article [ref=e328]:
+          - generic [ref=e329] [cursor=pointer]:
+            - img "Mixed Small Buds — CBD flower" [ref=e330]
+            - generic [ref=e331]: Small Buds
+            - generic [ref=e334]: In stock
+            - img [ref=e336]
+            - heading "Mixed Small Buds" [level=3] [ref=e338]
+          - generic [ref=e339]:
+            - generic [ref=e340]:
+              - generic [ref=e341]: From
+              - generic [ref=e342]: €460.00 /kg
+            - generic [ref=e343]: 10–29 kg · €500.00/kg · 30+ kg · €460.00/kg
+            - generic [ref=e344]:
+              - button "Add to quote" [ref=e345] [cursor=pointer]
+              - button "View details" [ref=e346] [cursor=pointer]:
+                - img [ref=e347]
+        - article [ref=e350]:
+          - generic [ref=e351] [cursor=pointer]:
+            - img "Trim Quality — CBD flower" [ref=e352]
+            - generic [ref=e353]: Trim
+            - generic [ref=e356]: In stock
+            - img [ref=e358]
+            - heading "Trim Quality" [level=3] [ref=e360]
+          - generic [ref=e361]:
+            - generic [ref=e362]:
+              - generic [ref=e363]: From
+              - generic [ref=e364]: €240.00 /kg
+            - generic [ref=e365]: 10–29 kg · €270.00/kg · 30+ kg · €240.00/kg
+            - generic [ref=e366]:
+              - button "Add to quote" [ref=e367] [cursor=pointer]
+              - button "View details" [ref=e368] [cursor=pointer]:
+                - img [ref=e369]
+    - generic [ref=e373]:
+      - generic [ref=e374]:
+        - generic [ref=e375]: How to order
+        - heading "From catalogue to delivery in four steps" [level=2] [ref=e376]
+      - generic [ref=e377]:
+        - generic [ref=e378]:
+          - generic [ref=e379]: Step 1
+          - heading "Build your quote" [level=3] [ref=e380]
+          - paragraph [ref=e381]: Add lots by the kilo. Volume tiers apply automatically so you always see your best price.
+        - generic [ref=e382]:
+          - generic [ref=e383]: Step 2
+          - heading "We confirm" [level=3] [ref=e384]
+          - paragraph [ref=e385]: We verify stock, final pricing and send the batch lab report (COA). Samples on request.
+        - generic [ref=e386]:
+          - generic [ref=e387]: Step 3
+          - heading "Approve & pay" [level=3] [ref=e388]
+          - paragraph [ref=e389]: Approve the quote, receive a proper invoice, and pay by bank transfer. Net terms for regular accounts.
+        - generic [ref=e390]:
+          - generic [ref=e391]: Step 4
+          - heading "We ship" [level=3] [ref=e392]
+          - paragraph [ref=e393]: Discreet, tracked EU dispatch. Reorder your last quote in one click next time.
+    - generic [ref=e394]:
+      - generic [ref=e395]:
+        - generic [ref=e396]: Why Good Vibes
+        - heading "A supplier that shows the paperwork" [level=2] [ref=e397]
+      - generic [ref=e398]:
+        - generic [ref=e399]:
+          - img [ref=e401]
+          - heading "Lab report on every batch" [level=3] [ref=e404]
+          - paragraph [ref=e405]: Independent COA with cannabinoid profile and THC level, tied to the exact lot you receive.
+        - generic [ref=e406]:
+          - img [ref=e408]
+          - heading "Honest volume pricing" [level=3] [ref=e410]
+          - paragraph [ref=e411]: Transparent per-kilo tiers. The more you take, the better the rate, with no negotiation games.
+        - generic [ref=e412]:
+          - img [ref=e414]
+          - heading "EU compliant, by default" [level=3] [ref=e417]
+          - paragraph [ref=e418]: Products meet EU CBD requirements. B2B only, 18+, and we make no therapeutic claims.
+        - generic [ref=e419]:
+          - img [ref=e421]
+          - heading "A human on the other end" [level=3] [ref=e423]
+          - paragraph [ref=e424]: Talk to a real buyer on WhatsApp. Samples, custom lots and bigger volumes are a message away.
+  - dialog:
+    - generic:
+      - button "Close": ✕
+      - generic:
+        - generic: CBD
+      - heading [level=2]
+      - generic:
+        - text: From
+        - text: /kg
+      - paragraph
+      - generic:
+        - generic:
+          - generic: Quantity
+          - generic: Price / kg
+      - generic:
+        - generic: Quantity (kg)
+        - generic:
+          - generic:
+            - button "Decrease": −
+            - spinbutton "Quantity in kg": "1"
+            - button "Increase": +
+          - button "Add to quote":
+            - img
+            - text: Add to quote
+        - generic:
+          - generic: Estimated subtotal
+  - complementary "Quote request" [ref=e425]:
+    - generic [ref=e426]:
+      - heading "Your quote" [level=2] [ref=e427]:
+        - img [ref=e428]
+        - text: Your quote
+      - button "Close" [ref=e433] [cursor=pointer]: ✕
+    - generic [ref=e435]:
+      - heading "No items yet" [level=3] [ref=e436]
+      - paragraph [ref=e437]: Add lots by the kilo to build a quote.
+  - contentinfo [ref=e438]:
+    - generic [ref=e439]:
+      - generic [ref=e440]:
+        - generic [ref=e441]:
+          - link "G Good Vibes" [ref=e442] [cursor=pointer]:
+            - /url: "#top"
+            - generic [ref=e443]: G
+            - text: Good Vibes
+          - paragraph [ref=e444]: Wholesale CBD flower for European retailers and resellers. Priced by the kilo, lab report on every batch.
+        - generic [ref=e445]:
+          - heading "Shop" [level=4] [ref=e446]
+          - link "Catalogue" [ref=e447] [cursor=pointer]:
+            - /url: "#catalogue"
+          - link "How to order" [ref=e448] [cursor=pointer]:
+            - /url: "#how"
+          - link "Why Good Vibes" [ref=e449] [cursor=pointer]:
+            - /url: "#why"
+        - generic [ref=e450]:
+          - heading "Contact" [level=4] [ref=e451]
+          - link "sales@good-vibes.info" [ref=e452] [cursor=pointer]:
+            - /url: mailto:sales@good-vibes.info
+          - link "WhatsApp" [ref=e453] [cursor=pointer]:
+            - /url: https://wa.me/420000000000
+          - button "Terms (B2B)" [ref=e454] [cursor=pointer]
+          - button "Privacy" [ref=e455] [cursor=pointer]
+      - generic [ref=e456]:
+        - paragraph [ref=e457]: Wholesale for professionals only, 18+. Products are CBD with THC below the applicable EU limit and are lab-tested per batch. No therapeutic or health claims are made. © 2026 Good Vibes · Vibrazioni Positive s.r.o.
+        - paragraph [ref=e458]: 🇮🇹 🇬🇧 🇪🇸 🇨🇿 🇩🇪
+  - link "Contact on WhatsApp" [ref=e459] [cursor=pointer]:
+    - /url: https://wa.me/420000000000
+    - img [ref=e460]

@@ -1,0 +1,280 @@
+- generic [ref=f2e3]:
+  - banner [ref=f2e4]:
+    - generic [ref=f2e5]:
+      - link "Good Vibes" [ref=f2e6] [cursor=pointer]:
+        - /url: /
+        - img [ref=f2e8]
+        - generic [ref=f2e10]: Good Vibes
+      - navigation [ref=f2e11]:
+        - link "Accueil" [ref=f2e12] [cursor=pointer]:
+          - /url: /
+        - link "Boutique" [ref=f2e13] [cursor=pointer]:
+          - /url: /shop
+      - button "Votre devis" [ref=f2e15] [cursor=pointer]:
+        - img [ref=f2e16]
+        - generic [ref=f2e18]: Votre devis
+  - generic [ref=f2e20]:
+    - img "Champ de fleurs CBD — catalogue Good Vibes" [ref=f2e21]:
+      - generic [ref=f2e23]:
+        - heading "Le catalogue, au kilo." [level=1] [ref=f2e24]:
+          - text: Le catalogue,
+          - text: au kilo.
+        - paragraph [ref=f2e25]: Fleurs CBD en gros · lots certifiés · livraison UE
+    - navigation "Fil d'Ariane" [ref=f2e26]:
+      - link "Accueil" [ref=f2e27] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f2e28]: /
+      - generic [ref=f2e29]: Boutique
+    - paragraph [ref=f2e30]:
+      - strong [ref=f2e31]: 10 lots
+      - text: · au kilo
+    - generic [ref=f2e32]:
+      - complementary "Filtres du catalogue" [ref=f2e33]:
+        - generic [ref=f2e35]:
+          - generic [ref=f2e36]: 🔍
+          - searchbox "Rechercher des lots…" [ref=f2e37]
+        - generic [ref=f2e38]:
+          - generic [ref=f2e39]: Catégorie
+          - generic [ref=f2e40]:
+            - button "Tous 10" [pressed] [ref=f2e41] [cursor=pointer]:
+              - text: Tous
+              - generic [ref=f2e42]: "10"
+            - button "Indoor 2" [ref=f2e43] [cursor=pointer]:
+              - text: Indoor
+              - generic [ref=f2e44]: "2"
+            - button "Glasshouse-Lamps 1" [ref=f2e45] [cursor=pointer]:
+              - text: Glasshouse-Lamps
+              - generic [ref=f2e46]: "1"
+            - button "Glasshouse 1" [ref=f2e47] [cursor=pointer]:
+              - text: Glasshouse
+              - generic [ref=f2e48]: "1"
+            - button "Greenhouse 2" [ref=f2e49] [cursor=pointer]:
+              - text: Greenhouse
+              - generic [ref=f2e50]: "2"
+            - button "Outdoor 1" [ref=f2e51] [cursor=pointer]:
+              - text: Outdoor
+              - generic [ref=f2e52]: "1"
+            - button "Kief 1" [ref=f2e53] [cursor=pointer]:
+              - text: Kief
+              - generic [ref=f2e54]: "1"
+            - button "Small Buds 1" [ref=f2e55] [cursor=pointer]:
+              - text: Small Buds
+              - generic [ref=f2e56]: "1"
+            - button "Trim 1" [ref=f2e57] [cursor=pointer]:
+              - text: Trim
+              - generic [ref=f2e58]: "1"
+        - generic [ref=f2e59]:
+          - generic [ref=f2e60]: Prix / kg
+          - generic [ref=f2e61]:
+            - generic [ref=f2e62]:
+              - generic [ref=f2e63]: Min
+              - slider "Prix minimum par kilo" [ref=f2e64] [cursor=pointer]: "99"
+              - generic [ref=f2e65]: €99
+            - generic [ref=f2e66]:
+              - generic [ref=f2e67]: Max
+              - slider "Prix maximum par kilo" [ref=f2e68] [cursor=pointer]: "810"
+              - generic [ref=f2e69]: €810
+        - generic [ref=f2e71] [cursor=pointer]:
+          - switch [ref=f2e72]
+          - text: Masquer les lots en promo
+        - generic [ref=f2e74]:
+          - generic [ref=f2e75]: Trier
+          - combobox "Trier les lots" [ref=f2e76] [cursor=pointer]:
+            - option "En vedette" [selected]
+            - 'option "Prix : croissant"'
+            - 'option "Prix : décroissant"'
+            - option "Nom A–Z"
+      - generic [ref=f2e77]:
+        - generic [ref=f2e78]:
+          - group "Mode d'affichage" [ref=f2e79]:
+            - button "Vue grille" [pressed] [ref=f2e80] [cursor=pointer]:
+              - img [ref=f2e81]
+            - button "Vue liste" [ref=f2e83] [cursor=pointer]:
+              - img [ref=f2e84]
+          - generic [ref=f2e86]:
+            - text: "Trier :"
+            - strong [ref=f2e87]: En vedette
+        - generic [ref=f2e88]:
+          - article [ref=f2e89] [cursor=pointer]:
+            - generic [ref=f2e90]:
+              - img "Harlequin №23 — fleur CBD" [ref=f2e91]
+              - generic [ref=f2e93]: Nouveau
+              - button "Ajouter aux favoris" [ref=f2e94]:
+                - img [ref=f2e95]
+            - generic [ref=f2e97]:
+              - generic [ref=f2e98]: Greenhouse
+              - heading "Harlequin №23" [level=3] [ref=f2e99]
+              - generic [ref=f2e100]:
+                - generic [ref=f2e101]: €378 /kg
+                - generic [ref=f2e102]: €420
+                - generic [ref=f2e103]: −10 %
+              - paragraph [ref=f2e104]: dès 10 kg · à partir de 357 €/kg dès 25 kg
+              - button "Commander Harlequin №23" [ref=f2e105]: Commander
+          - article [ref=f2e106] [cursor=pointer]:
+            - generic [ref=f2e107]:
+              - img "Gorilla Glue CBD — fleur CBD" [ref=f2e108]
+              - generic [ref=f2e110]: Stock faible
+              - button "Ajouter aux favoris" [ref=f2e111]:
+                - img [ref=f2e112]
+            - generic [ref=f2e114]:
+              - generic [ref=f2e115]: Indoor
+              - heading "Gorilla Glue CBD" [level=3] [ref=f2e116]
+              - generic [ref=f2e117]:
+                - generic [ref=f2e118]: €549 /kg
+                - generic [ref=f2e119]: €610
+                - generic [ref=f2e120]: −10 %
+              - paragraph [ref=f2e121]: dès 5 kg · indoor premium
+              - button "Commander Gorilla Glue CBD" [ref=f2e122]: Commander
+          - article [ref=f2e123] [cursor=pointer]:
+            - generic [ref=f2e124]:
+              - img "Lemon Haze — fleur CBD" [ref=f2e125]
+              - button "Ajouter aux favoris" [ref=f2e126]:
+                - img [ref=f2e127]
+            - generic [ref=f2e129]:
+              - generic [ref=f2e130]: Outdoor
+              - heading "Lemon Haze" [level=3] [ref=f2e131]
+              - generic [ref=f2e132]:
+                - generic [ref=f2e133]: €306 /kg
+                - generic [ref=f2e134]: €340
+                - generic [ref=f2e135]: −10 %
+              - paragraph [ref=f2e136]: dès 10 kg · le meilleur rapport au kilo
+              - button "Commander Lemon Haze" [ref=f2e137]: Commander
+          - article [ref=f2e138] [cursor=pointer]:
+            - generic [ref=f2e139]:
+              - img "Amnesia CBD — fleur CBD" [ref=f2e140]
+              - generic [ref=f2e142]: Promo
+              - button "Ajouter aux favoris" [ref=f2e143]:
+                - img [ref=f2e144]
+            - generic [ref=f2e146]:
+              - generic [ref=f2e147]: Greenhouse
+              - heading "Amnesia CBD" [level=3] [ref=f2e148]
+              - generic [ref=f2e149]:
+                - generic [ref=f2e150]: €260 /kg
+                - generic [ref=f2e151]: €330
+                - generic [ref=f2e152]: −21 %
+              - paragraph [ref=f2e153]: jusqu’à épuisement des stocks
+              - button "Commander Amnesia CBD" [ref=f2e154]: Commander
+          - article [ref=f2e155] [cursor=pointer]:
+            - generic [ref=f2e156]:
+              - img "Purple Kush — fleur CBD" [ref=f2e157]
+              - button "Ajouter aux favoris" [ref=f2e158]:
+                - img [ref=f2e159]
+            - generic [ref=f2e161]:
+              - generic [ref=f2e162]: Indoor
+              - heading "Purple Kush" [level=3] [ref=f2e163]
+              - generic [ref=f2e164]:
+                - generic [ref=f2e165]: €558 /kg
+                - generic [ref=f2e166]: €620
+                - generic [ref=f2e167]: −10 %
+              - paragraph [ref=f2e168]: dès 10 kg
+              - button "Commander Purple Kush" [ref=f2e169]: Commander
+          - article [ref=f2e170] [cursor=pointer]:
+            - generic [ref=f2e171]:
+              - img "Strawberry OG — fleur CBD" [ref=f2e172]
+              - button "Ajouter aux favoris" [ref=f2e173]:
+                - img [ref=f2e174]
+            - generic [ref=f2e176]:
+              - generic [ref=f2e177]: Glasshouse
+              - heading "Strawberry OG" [level=3] [ref=f2e178]
+              - generic [ref=f2e179]:
+                - generic [ref=f2e180]: €396 /kg
+                - generic [ref=f2e181]: €440
+                - generic [ref=f2e182]: −10 %
+              - paragraph [ref=f2e183]: dès 10 kg
+              - button "Commander Strawberry OG" [ref=f2e184]: Commander
+          - article [ref=f2e185] [cursor=pointer]:
+            - generic [ref=f2e186]:
+              - img "Critical Lamp — fleur CBD" [ref=f2e187]
+              - generic [ref=f2e189]: Stock faible
+              - button "Ajouter aux favoris" [ref=f2e190]:
+                - img [ref=f2e191]
+            - generic [ref=f2e193]:
+              - generic [ref=f2e194]: Glasshouse-Lamps
+              - heading "Critical Lamp" [level=3] [ref=f2e195]
+              - generic [ref=f2e196]:
+                - generic [ref=f2e197]: €468 /kg
+                - generic [ref=f2e198]: €520
+                - generic [ref=f2e199]: −10 %
+              - paragraph [ref=f2e200]: dès 5 kg
+              - button "Commander Critical Lamp" [ref=f2e201]: Commander
+          - article [ref=f2e202] [cursor=pointer]:
+            - generic [ref=f2e203]:
+              - img "Small Buds Mix — fleur CBD" [ref=f2e204]
+              - button "Ajouter aux favoris" [ref=f2e205]:
+                - img [ref=f2e206]
+            - generic [ref=f2e208]:
+              - generic [ref=f2e209]: Small Buds
+              - heading "Small Buds Mix" [level=3] [ref=f2e210]
+              - generic [ref=f2e211]:
+                - generic [ref=f2e212]: €194 /kg
+                - generic [ref=f2e213]: €215
+                - generic [ref=f2e214]: −10 %
+              - paragraph [ref=f2e215]: dès 25 kg · base en vrac
+              - button "Commander Small Buds Mix" [ref=f2e216]: Commander
+          - article [ref=f2e217] [cursor=pointer]:
+            - generic [ref=f2e218]:
+              - img "Sift Kief 60µ — fleur CBD" [ref=f2e219]
+              - button "Ajouter aux favoris" [ref=f2e220]:
+                - img [ref=f2e221]
+            - generic [ref=f2e223]:
+              - generic [ref=f2e224]: Kief
+              - heading "Sift Kief 60µ" [level=3] [ref=f2e225]
+              - generic [ref=f2e226]:
+                - generic [ref=f2e227]: €810 /kg
+                - generic [ref=f2e228]: €900
+                - generic [ref=f2e229]: −10 %
+              - paragraph [ref=f2e230]: dès 5 kg · pour les fabricants
+              - button "Commander Sift Kief 60µ" [ref=f2e231]: Commander
+          - article [ref=f2e232] [cursor=pointer]:
+            - generic [ref=f2e233]:
+              - img "Machine Trim — fleur CBD" [ref=f2e234]
+              - button "Ajouter aux favoris" [ref=f2e235]:
+                - img [ref=f2e236]
+            - generic [ref=f2e238]:
+              - generic [ref=f2e239]: Trim
+              - heading "Machine Trim" [level=3] [ref=f2e240]
+              - generic [ref=f2e241]:
+                - generic [ref=f2e242]: €99 /kg
+                - generic [ref=f2e243]: €110
+                - generic [ref=f2e244]: −10 %
+              - paragraph [ref=f2e245]: dès 25 kg · en gros uniquement
+              - button "Commander Machine Trim" [ref=f2e246]: Commander
+  - contentinfo [ref=f2e247]:
+    - generic [ref=f2e248]:
+      - generic [ref=f2e249]:
+        - link "Good Vibes" [ref=f2e250] [cursor=pointer]:
+          - /url: /
+          - img [ref=f2e252]
+          - generic [ref=f2e254]: Good Vibes
+        - generic [ref=f2e255]:
+          - link "WhatsApp" [ref=f2e256] [cursor=pointer]:
+            - /url: https://wa.me/33600000000
+            - img [ref=f2e257]
+          - link "Instagram" [ref=f2e259] [cursor=pointer]:
+            - /url: https://instagram.com
+            - img [ref=f2e260]
+          - link "E-mail" [ref=f2e262] [cursor=pointer]:
+            - /url: mailto:pro@goodvibes.eu
+            - img [ref=f2e263]
+      - generic [ref=f2e266]:
+        - generic [ref=f2e267]:
+          - paragraph [ref=f2e268]: © 2026 Good Vibes
+          - paragraph [ref=f2e269]: Réservé aux professionnels · 18+ · Prix de gros HT
+        - generic [ref=f2e270]:
+          - generic [ref=f2e271]:
+            - link "Accueil" [ref=f2e272] [cursor=pointer]:
+              - /url: /
+            - link "Boutique" [ref=f2e273] [cursor=pointer]:
+              - /url: /shop
+            - link "Votre devis" [ref=f2e274] [cursor=pointer]:
+              - /url: /cart
+            - link "Finaliser le devis" [ref=f2e275] [cursor=pointer]:
+              - /url: /checkout
+          - generic [ref=f2e276]:
+            - link "Mentions légales" [ref=f2e277] [cursor=pointer]:
+              - /url: /shop
+            - link "Confidentialité" [ref=f2e278] [cursor=pointer]:
+              - /url: /shop
+            - link "CGV" [ref=f2e279] [cursor=pointer]:
+              - /url: /shop
+  - button "Discuter sur WhatsApp" [ref=f2e280] [cursor=pointer]: ✆

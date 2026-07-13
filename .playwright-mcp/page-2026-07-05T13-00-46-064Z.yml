@@ -1,0 +1,615 @@
+- generic [ref=f13e3]:
+  - banner [ref=f13e11]:
+    - generic [ref=f13e12]:
+      - link "Good Vibes" [ref=f13e13] [cursor=pointer]:
+        - /url: "#/"
+        - img [ref=f13e15]
+        - generic [ref=f13e17]: Good Vibes
+      - navigation [ref=f13e18]:
+        - link "Accueil" [ref=f13e19] [cursor=pointer]:
+          - /url: "#/"
+        - link "Boutique" [ref=f13e20] [cursor=pointer]:
+          - /url: "#/shop"
+        - link "À propos" [ref=f13e21] [cursor=pointer]:
+          - /url: "#/a-propos"
+        - link "Contact" [ref=f13e22] [cursor=pointer]:
+          - /url: "#/contact"
+      - button "Votre devis" [ref=f13e24] [cursor=pointer]:
+        - img [ref=f13e25]
+        - generic [ref=f13e27]: Votre devis
+  - generic [ref=f13e28]:
+    - generic [ref=f13e29]:
+      - generic [ref=f13e31]:
+        - generic [ref=f13e32]:
+          - generic [ref=f13e33]:
+            - img [ref=f13e34]
+            - text: Vente en gros UE · réservé aux pros
+          - heading "Fleur CBD premium, au kilo, prête à expédier." [level=1] [ref=f13e36]:
+            - text: Fleur CBD premium,
+            - text: au kilo, prête à expédier.
+          - paragraph [ref=f13e37]: Parcourez les lots en direct, composez votre devis au kilo et obtenez des tarifs dégressifs sur WhatsApp. COA sur chaque lot.
+          - button "Voir les 10 lots disponibles" [ref=f13e38] [cursor=pointer]:
+            - text: Voir les 10 lots disponibles
+            - img [ref=f13e39]
+        - generic [ref=f13e41]:
+          - generic [ref=f13e42]:
+            - img [ref=f13e43]
+            - generic [ref=f13e46]:
+              - strong [ref=f13e47]: COA vérifié
+              - emphasis [ref=f13e48]: sur chaque lot
+          - generic [ref=f13e49]:
+            - strong [ref=f13e50]: "10"
+            - generic [ref=f13e51]:
+              - strong [ref=f13e52]: lots en direct
+              - emphasis [ref=f13e53]: mis à jour ce matin
+          - generic [ref=f13e54]:
+            - img [ref=f13e55]
+            - generic [ref=f13e57]:
+              - strong [ref=f13e58]: Conforme UE
+              - emphasis [ref=f13e59]: < 0,3 % THC
+          - generic [ref=f13e60]:
+            - img [ref=f13e61]
+            - generic [ref=f13e64]:
+              - strong [ref=f13e65]: Expédition 48 h
+              - emphasis [ref=f13e66]: documents inclus
+      - 'link "Lot vedette : Harlequin №23" [ref=f13e67] [cursor=pointer]':
+        - /url: /lot/harlequin-23
+        - generic [ref=f13e68]:
+          - generic [ref=f13e69]: Lot vedette
+          - strong [ref=f13e70]: Harlequin №23
+          - generic [ref=f13e71]: dès €357/kg
+    - generic [ref=f13e73]:
+      - generic [ref=f13e74]:
+        - heading "Les sélections de la semaine, direct de la ferme" [level=2] [ref=f13e75]
+        - paragraph [ref=f13e76]: Des lots frais dont nous sommes fiers en ce moment. Ajoutez quelques kilos pour composer votre devis.
+      - generic [ref=f13e77]:
+        - button "Tout" [pressed] [ref=f13e79] [cursor=pointer]
+        - button "Indoor" [ref=f13e80] [cursor=pointer]
+        - button "Plein air" [ref=f13e81] [cursor=pointer]
+        - button "Vrac & extraits" [ref=f13e82] [cursor=pointer]
+      - generic [ref=f13e83]:
+        - link "Harlequin №23, fleur CBD En stock Ajouter Harlequin №23 au devis Greenhouse Harlequin №23 Équilibré, greenhouse aux notes d’agrumes €378 /kg €420 −10 %" [ref=f13e85] [cursor=pointer]:
+          - /url: /lot/harlequin-23
+          - generic [ref=f13e86]:
+            - img "Harlequin №23, fleur CBD" [ref=f13e87]
+            - generic [ref=f13e89]: En stock
+            - button "Ajouter Harlequin №23 au devis" [ref=f13e90]:
+              - img [ref=f13e91]
+          - generic [ref=f13e93]:
+            - text: Greenhouse
+            - heading "Harlequin №23" [level=3] [ref=f13e94]
+            - paragraph [ref=f13e95]: Équilibré, greenhouse aux notes d’agrumes
+            - generic [ref=f13e96]:
+              - strong [ref=f13e97]: €378 /kg
+              - generic [ref=f13e98]: €420
+              - generic [ref=f13e99]: −10 %
+        - link "Gorilla Glue CBD, fleur CBD Stock faible Ajouter Gorilla Glue CBD au devis Indoor Gorilla Glue CBD Indoor top-shelf, dense et résineux €549 /kg €610 −10 %" [ref=f13e101] [cursor=pointer]:
+          - /url: /lot/gorilla-glue-cbd
+          - generic [ref=f13e102]:
+            - img "Gorilla Glue CBD, fleur CBD" [ref=f13e103]
+            - generic [ref=f13e105]: Stock faible
+            - button "Ajouter Gorilla Glue CBD au devis" [ref=f13e106]:
+              - img [ref=f13e107]
+          - generic [ref=f13e109]:
+            - text: Indoor
+            - heading "Gorilla Glue CBD" [level=3] [ref=f13e110]
+            - paragraph [ref=f13e111]: Indoor top-shelf, dense et résineux
+            - generic [ref=f13e112]:
+              - strong [ref=f13e113]: €549 /kg
+              - generic [ref=f13e114]: €610
+              - generic [ref=f13e115]: −10 %
+        - link "Lemon Haze, fleur CBD En stock Ajouter Lemon Haze au devis Outdoor Lemon Haze Outdoor lumineux et zesté €306 /kg €340 −10 %" [ref=f13e117] [cursor=pointer]:
+          - /url: /lot/lemon-haze
+          - generic [ref=f13e118]:
+            - img "Lemon Haze, fleur CBD" [ref=f13e119]
+            - generic [ref=f13e121]: En stock
+            - button "Ajouter Lemon Haze au devis" [ref=f13e122]:
+              - img [ref=f13e123]
+          - generic [ref=f13e125]:
+            - text: Outdoor
+            - heading "Lemon Haze" [level=3] [ref=f13e126]
+            - paragraph [ref=f13e127]: Outdoor lumineux et zesté
+            - generic [ref=f13e128]:
+              - strong [ref=f13e129]: €306 /kg
+              - generic [ref=f13e130]: €340
+              - generic [ref=f13e131]: −10 %
+        - link "Amnesia CBD, fleur CBD Promo Ajouter Amnesia CBD au devis Greenhouse Amnesia CBD Lot de déstockage, part vite €260 /kg €330 −21 %" [ref=f13e133] [cursor=pointer]:
+          - /url: /lot/amnesia-cbd
+          - generic [ref=f13e134]:
+            - img "Amnesia CBD, fleur CBD" [ref=f13e135]
+            - generic [ref=f13e137]: Promo
+            - button "Ajouter Amnesia CBD au devis" [ref=f13e138]:
+              - img [ref=f13e139]
+          - generic [ref=f13e141]:
+            - text: Greenhouse
+            - heading "Amnesia CBD" [level=3] [ref=f13e142]
+            - paragraph [ref=f13e143]: Lot de déstockage, part vite
+            - generic [ref=f13e144]:
+              - strong [ref=f13e145]: €260 /kg
+              - generic [ref=f13e146]: €330
+              - generic [ref=f13e147]: −21 %
+        - link "Purple Kush, fleur CBD En stock Ajouter Purple Kush au devis Indoor Purple Kush Fleur indoor douce et terreuse €558 /kg €620 −10 %" [ref=f13e149] [cursor=pointer]:
+          - /url: /lot/purple-kush
+          - generic [ref=f13e150]:
+            - img "Purple Kush, fleur CBD" [ref=f13e151]
+            - generic [ref=f13e153]: En stock
+            - button "Ajouter Purple Kush au devis" [ref=f13e154]:
+              - img [ref=f13e155]
+          - generic [ref=f13e157]:
+            - text: Indoor
+            - heading "Purple Kush" [level=3] [ref=f13e158]
+            - paragraph [ref=f13e159]: Fleur indoor douce et terreuse
+            - generic [ref=f13e160]:
+              - strong [ref=f13e161]: €558 /kg
+              - generic [ref=f13e162]: €620
+              - generic [ref=f13e163]: −10 %
+        - link "Strawberry OG, fleur CBD En stock Ajouter Strawberry OG au devis Glasshouse Strawberry OG Glasshouse fruité, taillé à la main €396 /kg €440 −10 %" [ref=f13e165] [cursor=pointer]:
+          - /url: /lot/strawberry-og
+          - generic [ref=f13e166]:
+            - img "Strawberry OG, fleur CBD" [ref=f13e167]
+            - generic [ref=f13e169]: En stock
+            - button "Ajouter Strawberry OG au devis" [ref=f13e170]:
+              - img [ref=f13e171]
+          - generic [ref=f13e173]:
+            - text: Glasshouse
+            - heading "Strawberry OG" [level=3] [ref=f13e174]
+            - paragraph [ref=f13e175]: Glasshouse fruité, taillé à la main
+            - generic [ref=f13e176]:
+              - strong [ref=f13e177]: €396 /kg
+              - generic [ref=f13e178]: €440
+              - generic [ref=f13e179]: −10 %
+        - link "Critical Lamp, fleur CBD Stock faible Ajouter Critical Lamp au devis Glasshouse-Lamps Critical Lamp Sous lampes, dense et givré €468 /kg €520 −10 %" [ref=f13e181] [cursor=pointer]:
+          - /url: /lot/critical-lamp
+          - generic [ref=f13e182]:
+            - img "Critical Lamp, fleur CBD" [ref=f13e183]
+            - generic [ref=f13e185]: Stock faible
+            - button "Ajouter Critical Lamp au devis" [ref=f13e186]:
+              - img [ref=f13e187]
+          - generic [ref=f13e189]:
+            - text: Glasshouse-Lamps
+            - heading "Critical Lamp" [level=3] [ref=f13e190]
+            - paragraph [ref=f13e191]: Sous lampes, dense et givré
+            - generic [ref=f13e192]:
+              - strong [ref=f13e193]: €468 /kg
+              - generic [ref=f13e194]: €520
+              - generic [ref=f13e195]: −10 %
+        - link "Small Buds Mix, fleur CBD En stock Ajouter Small Buds Mix au devis Small Buds Small Buds Mix Petites têtes en vrac, idéales pré-roulés €194 /kg €215 −10 %" [ref=f13e197] [cursor=pointer]:
+          - /url: /lot/small-buds-mix
+          - generic [ref=f13e198]:
+            - img "Small Buds Mix, fleur CBD" [ref=f13e199]
+            - generic [ref=f13e201]: En stock
+            - button "Ajouter Small Buds Mix au devis" [ref=f13e202]:
+              - img [ref=f13e203]
+          - generic [ref=f13e205]:
+            - text: Small Buds
+            - heading "Small Buds Mix" [level=3] [ref=f13e206]
+            - paragraph [ref=f13e207]: Petites têtes en vrac, idéales pré-roulés
+            - generic [ref=f13e208]:
+              - strong [ref=f13e209]: €194 /kg
+              - generic [ref=f13e210]: €215
+              - generic [ref=f13e211]: −10 %
+      - button "Voir les 10 lots" [ref=f13e212] [cursor=pointer]:
+        - text: Voir les 10 lots
+        - img [ref=f13e213]
+    - generic [ref=f13e217]:
+      - img "Fleur CBD inspectée à la ferme avant d’entrer en vitrine" [ref=f13e219]
+      - generic [ref=f13e220]:
+        - generic [ref=f13e221]: Le constat
+        - heading "Fini les mauvaises surprises à la réception." [level=2] [ref=f13e222]
+        - paragraph [ref=f13e223]: Vous avez déjà commandé un lot « premium » livré sec, mal trimé ou sans la moindre analyse. Nous, on fait le tri en amont, et on assume ce qu’on vend.
+        - list [ref=f13e224]:
+          - listitem [ref=f13e225]:
+            - generic [ref=f13e226]: "01"
+            - generic [ref=f13e227]:
+              - strong [ref=f13e228]: On juge avant vous
+              - text: Chaque lot est ouvert, senti et noté. Si on n’en veut pas dans notre vitrine, il n’entre pas dans la vôtre.
+          - listitem [ref=f13e229]:
+            - generic [ref=f13e230]: "02"
+            - generic [ref=f13e231]:
+              - strong [ref=f13e232]: L’analyse suit le lot
+              - text: COA du laboratoire téléchargeable, rattaché au lot exact que vous recevez. Jamais une analyse « type ».
+          - listitem [ref=f13e233]:
+            - generic [ref=f13e234]: "03"
+            - generic [ref=f13e235]:
+              - strong [ref=f13e236]: Un partenaire, pas un automate
+              - text: Un interlocuteur humain sur WhatsApp, du panachage possible et un prix HT clair.
+    - generic [ref=f13e238]:
+      - generic [ref=f13e239]:
+        - heading "Un catalogue vivant, classé à votre façon" [level=2] [ref=f13e240]
+        - paragraph [ref=f13e241]: De l'indoor dense au plein air cultivé au soleil, du trim en vrac au kief tamisé à sec.
+      - generic [ref=f13e242]:
+        - generic [ref=f13e243]:
+          - img "Fleur CBD photographiée telle quelle" [ref=f13e244]
+          - generic [ref=f13e245]:
+            - strong [ref=f13e246]: Photographié lot par lot
+            - text: Chaque référence est prise en photo telle quelle, mise à jour chaque semaine. Ce que vous voyez est ce que vous recevez.
+        - generic [ref=f13e249]:
+          - heading "Tous les profils, au kilo" [level=3] [ref=f13e250]
+          - list [ref=f13e251]:
+            - listitem [ref=f13e252]:
+              - link "Indoor & glasshouse" [ref=f13e253] [cursor=pointer]:
+                - /url: /shop?cat=Indoor
+                - img [ref=f13e254]
+                - text: Indoor & glasshouse
+            - listitem [ref=f13e256]:
+              - link "Plein air & greenhouse" [ref=f13e257] [cursor=pointer]:
+                - /url: /shop?cat=Outdoor
+                - img [ref=f13e258]
+                - text: Plein air & greenhouse
+            - listitem [ref=f13e260]:
+              - link "Kief, vrac & trim" [ref=f13e261] [cursor=pointer]:
+                - /url: /shop?cat=Kief
+                - img [ref=f13e262]
+                - text: Kief, vrac & trim
+        - generic [ref=f13e266]:
+          - img [ref=f13e267]
+          - generic [ref=f13e270]: Traçabilité
+          - heading "Documents inclus" [level=3] [ref=f13e271]
+          - generic [ref=f13e272]: COA par lot, paperasse export prête à partir.
+      - button "Explorer le catalogue" [ref=f13e273] [cursor=pointer]:
+        - text: Explorer le catalogue
+        - img [ref=f13e274]
+    - generic [ref=f13e277]:
+      - generic [ref=f13e278]:
+        - generic [ref=f13e279]: Sans filtre
+        - heading "Ce qui nous sépare des autres." [level=2] [ref=f13e280]
+      - generic [ref=f13e282]:
+        - generic [ref=f13e283]: Le critère
+        - generic [ref=f13e284]: Fournisseur lambda
+        - generic [ref=f13e285]: Good Vibes
+        - generic [ref=f13e286]: Analyses (COA)
+        - generic [ref=f13e287]:
+          - img [ref=f13e288]
+          - generic [ref=f13e290]: Analyse « type », jamais par lot
+        - generic [ref=f13e291]:
+          - img [ref=f13e292]
+          - generic [ref=f13e294]: COA du labo, rattaché au lot exact reçu
+        - generic [ref=f13e295]: Photos produit
+        - generic [ref=f13e296]:
+          - img [ref=f13e297]
+          - generic [ref=f13e299]: Visuels génériques de stock
+        - generic [ref=f13e300]:
+          - img [ref=f13e301]
+          - generic [ref=f13e303]: Chaque lot photographié tel quel, avant envoi
+        - generic [ref=f13e304]: Prix
+        - generic [ref=f13e305]:
+          - img [ref=f13e306]
+          - generic [ref=f13e308]: Grille opaque, négociation floue
+        - generic [ref=f13e309]:
+          - img [ref=f13e310]
+          - generic [ref=f13e312]: Prix HT clair au kilo, paliers affichés
+        - generic [ref=f13e313]: Échantillon
+        - generic [ref=f13e314]:
+          - img [ref=f13e315]
+          - generic [ref=f13e317]: Payant ou indisponible
+        - generic [ref=f13e318]:
+          - img [ref=f13e319]
+          - generic [ref=f13e321]: Premier échantillon offert pour tester
+        - generic [ref=f13e322]: Panachage
+        - generic [ref=f13e323]:
+          - img [ref=f13e324]
+          - generic [ref=f13e326]: Minimum imposé par référence
+        - generic [ref=f13e327]:
+          - img [ref=f13e328]
+          - generic [ref=f13e330]: Panachage libre entre lots
+        - generic [ref=f13e331]: Contact
+        - generic [ref=f13e332]:
+          - img [ref=f13e333]
+          - generic [ref=f13e335]: Formulaire sans réponse
+        - generic [ref=f13e336]:
+          - img [ref=f13e337]
+          - generic [ref=f13e339]: Un interlocuteur humain sur WhatsApp
+    - generic [ref=f13e341]:
+      - generic [ref=f13e342]:
+        - heading "Ils nous font confiance" [level=2] [ref=f13e343]
+        - paragraph [ref=f13e344]: Revendeurs, distributeurs et boutiques qui recommandent au kilo, saison après saison.
+      - generic [ref=f13e345]:
+        - generic [ref=f13e347]:
+          - figure "Marc B. Boutiques CBD, Lyon Harlequin №23" [ref=f13e348]:
+            - generic [ref=f13e349]:
+              - img [ref=f13e350]
+              - img [ref=f13e352]
+              - img [ref=f13e354]
+              - img [ref=f13e356]
+              - img [ref=f13e358]
+            - blockquote [ref=f13e360]: « Des lots réguliers, des prix au kilo honnêtes et des documents qui ne retardent jamais une livraison. »
+            - generic [ref=f13e361]:
+              - generic [ref=f13e362]:
+                - generic [ref=f13e363]: Marc B.
+                - generic [ref=f13e364]: Boutiques CBD, Lyon
+              - generic [ref=f13e365]: Harlequin №23
+          - figure "Inès D. Chaîne de shops, Marseille Purple Kush" [ref=f13e366]:
+            - generic [ref=f13e367]:
+              - img [ref=f13e368]
+              - img [ref=f13e370]
+              - img [ref=f13e372]
+              - img [ref=f13e374]
+              - img [ref=f13e376]
+            - blockquote [ref=f13e378]: « Enfin un fournisseur qui répond sur WhatsApp et assume la qualité de ce qu’il vend. »
+            - generic [ref=f13e379]:
+              - generic [ref=f13e380]:
+                - generic [ref=f13e381]: Inès D.
+                - generic [ref=f13e382]: Chaîne de shops, Marseille
+              - generic [ref=f13e383]: Purple Kush
+          - figure "Antoine V. Fabricant pré-roulés, Paris Sift Kief 60µ" [ref=f13e384]:
+            - generic [ref=f13e385]:
+              - img [ref=f13e386]
+              - img [ref=f13e388]
+              - img [ref=f13e390]
+              - img [ref=f13e392]
+              - img [ref=f13e394]
+            - blockquote [ref=f13e396]: « Le kief 60µ est propre et régulier d’un lot à l’autre. Parfait pour notre production. »
+            - generic [ref=f13e397]:
+              - generic [ref=f13e398]:
+                - generic [ref=f13e399]: Antoine V.
+                - generic [ref=f13e400]: Fabricant pré-roulés, Paris
+              - generic [ref=f13e401]: Sift Kief 60µ
+          - figure "Marc B. Boutiques CBD, Lyon Harlequin №23" [ref=f13e402]:
+            - generic [ref=f13e403]:
+              - img [ref=f13e404]
+              - img [ref=f13e406]
+              - img [ref=f13e408]
+              - img [ref=f13e410]
+              - img [ref=f13e412]
+            - blockquote [ref=f13e414]: « Des lots réguliers, des prix au kilo honnêtes et des documents qui ne retardent jamais une livraison. »
+            - generic [ref=f13e415]:
+              - generic [ref=f13e416]:
+                - generic [ref=f13e417]: Marc B.
+                - generic [ref=f13e418]: Boutiques CBD, Lyon
+              - generic [ref=f13e419]: Harlequin №23
+          - figure "Inès D. Chaîne de shops, Marseille Purple Kush" [ref=f13e420]:
+            - generic [ref=f13e421]:
+              - img [ref=f13e422]
+              - img [ref=f13e424]
+              - img [ref=f13e426]
+              - img [ref=f13e428]
+              - img [ref=f13e430]
+            - blockquote [ref=f13e432]: « Enfin un fournisseur qui répond sur WhatsApp et assume la qualité de ce qu’il vend. »
+            - generic [ref=f13e433]:
+              - generic [ref=f13e434]:
+                - generic [ref=f13e435]: Inès D.
+                - generic [ref=f13e436]: Chaîne de shops, Marseille
+              - generic [ref=f13e437]: Purple Kush
+          - figure "Antoine V. Fabricant pré-roulés, Paris Sift Kief 60µ" [ref=f13e438]:
+            - generic [ref=f13e439]:
+              - img [ref=f13e440]
+              - img [ref=f13e442]
+              - img [ref=f13e444]
+              - img [ref=f13e446]
+              - img [ref=f13e448]
+            - blockquote [ref=f13e450]: « Le kief 60µ est propre et régulier d’un lot à l’autre. Parfait pour notre production. »
+            - generic [ref=f13e451]:
+              - generic [ref=f13e452]:
+                - generic [ref=f13e453]: Antoine V.
+                - generic [ref=f13e454]: Fabricant pré-roulés, Paris
+              - generic [ref=f13e455]: Sift Kief 60µ
+        - generic [ref=f13e457]:
+          - figure "Séverine L. Distributeur, Nantes Gorilla Glue CBD" [ref=f13e458]:
+            - generic [ref=f13e459]:
+              - img [ref=f13e460]
+              - img [ref=f13e462]
+              - img [ref=f13e464]
+              - img [ref=f13e466]
+              - img [ref=f13e468]
+            - blockquote [ref=f13e470]: « Le COA rattaché au lot exact, c’est ce qui a fait la différence pour nous. On commande les yeux fermés. »
+            - generic [ref=f13e471]:
+              - generic [ref=f13e472]:
+                - generic [ref=f13e473]: Séverine L.
+                - generic [ref=f13e474]: Distributeur, Nantes
+              - generic [ref=f13e475]: Gorilla Glue CBD
+          - figure "Karim A. Revendeur, Lille Amnesia CBD" [ref=f13e476]:
+            - generic [ref=f13e477]:
+              - img [ref=f13e478]
+              - img [ref=f13e480]
+              - img [ref=f13e482]
+              - img [ref=f13e484]
+              - img [ref=f13e486]
+            - blockquote [ref=f13e488]: « Les photos correspondent au produit reçu. Ça paraît évident, mais dans ce métier c’est rare. »
+            - generic [ref=f13e489]:
+              - generic [ref=f13e490]:
+                - generic [ref=f13e491]: Karim A.
+                - generic [ref=f13e492]: Revendeur, Lille
+              - generic [ref=f13e493]: Amnesia CBD
+          - figure "Nadia F. Grossiste, Strasbourg Critical Lamp" [ref=f13e494]:
+            - generic [ref=f13e495]:
+              - img [ref=f13e496]
+              - img [ref=f13e498]
+              - img [ref=f13e500]
+              - img [ref=f13e502]
+              - img [ref=f13e504]
+            - blockquote [ref=f13e506]: « Les paliers dégressifs sont affichés, pas de négociation floue. On sait où on va. »
+            - generic [ref=f13e507]:
+              - generic [ref=f13e508]:
+                - generic [ref=f13e509]: Nadia F.
+                - generic [ref=f13e510]: Grossiste, Strasbourg
+              - generic [ref=f13e511]: Critical Lamp
+          - figure "Séverine L. Distributeur, Nantes Gorilla Glue CBD" [ref=f13e512]:
+            - generic [ref=f13e513]:
+              - img [ref=f13e514]
+              - img [ref=f13e516]
+              - img [ref=f13e518]
+              - img [ref=f13e520]
+              - img [ref=f13e522]
+            - blockquote [ref=f13e524]: « Le COA rattaché au lot exact, c’est ce qui a fait la différence pour nous. On commande les yeux fermés. »
+            - generic [ref=f13e525]:
+              - generic [ref=f13e526]:
+                - generic [ref=f13e527]: Séverine L.
+                - generic [ref=f13e528]: Distributeur, Nantes
+              - generic [ref=f13e529]: Gorilla Glue CBD
+          - figure "Karim A. Revendeur, Lille Amnesia CBD" [ref=f13e530]:
+            - generic [ref=f13e531]:
+              - img [ref=f13e532]
+              - img [ref=f13e534]
+              - img [ref=f13e536]
+              - img [ref=f13e538]
+              - img [ref=f13e540]
+            - blockquote [ref=f13e542]: « Les photos correspondent au produit reçu. Ça paraît évident, mais dans ce métier c’est rare. »
+            - generic [ref=f13e543]:
+              - generic [ref=f13e544]:
+                - generic [ref=f13e545]: Karim A.
+                - generic [ref=f13e546]: Revendeur, Lille
+              - generic [ref=f13e547]: Amnesia CBD
+          - figure "Nadia F. Grossiste, Strasbourg Critical Lamp" [ref=f13e548]:
+            - generic [ref=f13e549]:
+              - img [ref=f13e550]
+              - img [ref=f13e552]
+              - img [ref=f13e554]
+              - img [ref=f13e556]
+              - img [ref=f13e558]
+            - blockquote [ref=f13e560]: « Les paliers dégressifs sont affichés, pas de négociation floue. On sait où on va. »
+            - generic [ref=f13e561]:
+              - generic [ref=f13e562]:
+                - generic [ref=f13e563]: Nadia F.
+                - generic [ref=f13e564]: Grossiste, Strasbourg
+              - generic [ref=f13e565]: Critical Lamp
+        - generic [ref=f13e567]:
+          - figure "Thomas R. Grossiste, Bordeaux Lemon Haze" [ref=f13e568]:
+            - generic [ref=f13e569]:
+              - img [ref=f13e570]
+              - img [ref=f13e572]
+              - img [ref=f13e574]
+              - img [ref=f13e576]
+              - img [ref=f13e578]
+            - blockquote [ref=f13e580]: « Le panachage libre entre lots nous permet de tester des références sans exploser le budget. »
+            - generic [ref=f13e581]:
+              - generic [ref=f13e582]:
+                - generic [ref=f13e583]: Thomas R.
+                - generic [ref=f13e584]: Grossiste, Bordeaux
+              - generic [ref=f13e585]: Lemon Haze
+          - figure "Julie M. Concept-store, Toulouse Strawberry OG" [ref=f13e586]:
+            - generic [ref=f13e587]:
+              - img [ref=f13e588]
+              - img [ref=f13e590]
+              - img [ref=f13e592]
+              - img [ref=f13e594]
+              - img [ref=f13e596]
+            - blockquote [ref=f13e598]: « Expédition sous 48 h avec toute la paperasse export. Ma compta ne m’a jamais autant remerciée. »
+            - generic [ref=f13e599]:
+              - generic [ref=f13e600]:
+                - generic [ref=f13e601]: Julie M.
+                - generic [ref=f13e602]: Concept-store, Toulouse
+              - generic [ref=f13e603]: Strawberry OG
+          - figure "Paul G. Boutique en ligne, Rennes Small Buds Mix" [ref=f13e604]:
+            - generic [ref=f13e605]:
+              - img [ref=f13e606]
+              - img [ref=f13e608]
+              - img [ref=f13e610]
+              - img [ref=f13e612]
+              - img [ref=f13e614]
+            - blockquote [ref=f13e616]: « Premier échantillon offert, on a validé la qualité en main avant de s’engager. Sérieux. »
+            - generic [ref=f13e617]:
+              - generic [ref=f13e618]:
+                - generic [ref=f13e619]: Paul G.
+                - generic [ref=f13e620]: Boutique en ligne, Rennes
+              - generic [ref=f13e621]: Small Buds Mix
+          - figure "Thomas R. Grossiste, Bordeaux Lemon Haze" [ref=f13e622]:
+            - generic [ref=f13e623]:
+              - img [ref=f13e624]
+              - img [ref=f13e626]
+              - img [ref=f13e628]
+              - img [ref=f13e630]
+              - img [ref=f13e632]
+            - blockquote [ref=f13e634]: « Le panachage libre entre lots nous permet de tester des références sans exploser le budget. »
+            - generic [ref=f13e635]:
+              - generic [ref=f13e636]:
+                - generic [ref=f13e637]: Thomas R.
+                - generic [ref=f13e638]: Grossiste, Bordeaux
+              - generic [ref=f13e639]: Lemon Haze
+          - figure "Julie M. Concept-store, Toulouse Strawberry OG" [ref=f13e640]:
+            - generic [ref=f13e641]:
+              - img [ref=f13e642]
+              - img [ref=f13e644]
+              - img [ref=f13e646]
+              - img [ref=f13e648]
+              - img [ref=f13e650]
+            - blockquote [ref=f13e652]: « Expédition sous 48 h avec toute la paperasse export. Ma compta ne m’a jamais autant remerciée. »
+            - generic [ref=f13e653]:
+              - generic [ref=f13e654]:
+                - generic [ref=f13e655]: Julie M.
+                - generic [ref=f13e656]: Concept-store, Toulouse
+              - generic [ref=f13e657]: Strawberry OG
+          - figure "Paul G. Boutique en ligne, Rennes Small Buds Mix" [ref=f13e658]:
+            - generic [ref=f13e659]:
+              - img [ref=f13e660]
+              - img [ref=f13e662]
+              - img [ref=f13e664]
+              - img [ref=f13e666]
+              - img [ref=f13e668]
+            - blockquote [ref=f13e670]: « Premier échantillon offert, on a validé la qualité en main avant de s’engager. Sérieux. »
+            - generic [ref=f13e671]:
+              - generic [ref=f13e672]:
+                - generic [ref=f13e673]: Paul G.
+                - generic [ref=f13e674]: Boutique en ligne, Rennes
+              - generic [ref=f13e675]: Small Buds Mix
+    - generic [ref=f13e678]:
+      - generic [ref=f13e679]:
+        - generic [ref=f13e680]: Contact
+        - heading "Parlons de votre prochain lot." [level=2] [ref=f13e681]
+        - paragraph [ref=f13e682]: Une question sur un lot, un COA ou un volume ? Notre équipe répond en direct, du lundi au vendredi. Premier échantillon offert pour tester la qualité en main.
+        - generic [ref=f13e683]:
+          - link "Discuter sur WhatsApp" [ref=f13e684] [cursor=pointer]:
+            - /url: https://wa.me/33600000000
+            - img [ref=f13e685]
+            - text: Discuter sur WhatsApp
+          - link "Nous écrire" [ref=f13e687] [cursor=pointer]:
+            - /url: mailto:pro@goodvibes.eu
+            - img [ref=f13e688]
+            - text: Nous écrire
+      - generic [ref=f13e691]:
+        - link "WhatsApp +33 6 00 00 00 00" [ref=f13e692] [cursor=pointer]:
+          - /url: https://wa.me/33600000000
+          - img [ref=f13e694]
+          - generic [ref=f13e697]:
+            - generic [ref=f13e698]: WhatsApp
+            - strong [ref=f13e699]: +33 6 00 00 00 00
+        - link "E-mail pro@goodvibes.eu" [ref=f13e700] [cursor=pointer]:
+          - /url: mailto:pro@goodvibes.eu
+          - img [ref=f13e702]
+          - generic [ref=f13e705]:
+            - generic [ref=f13e706]: E-mail
+            - strong [ref=f13e707]: pro@goodvibes.eu
+        - link "Téléphone +33 1 23 45 67 89" [ref=f13e708] [cursor=pointer]:
+          - /url: tel:+33123456789
+          - img [ref=f13e710]
+          - generic [ref=f13e713]:
+            - generic [ref=f13e714]: Téléphone
+            - strong [ref=f13e715]: +33 1 23 45 67 89
+  - contentinfo [ref=f13e716]:
+    - generic [ref=f13e717]:
+      - generic [ref=f13e718]:
+        - link "Good Vibes" [ref=f13e719] [cursor=pointer]:
+          - /url: "#/"
+          - img [ref=f13e721]
+          - generic [ref=f13e723]: Good Vibes
+        - generic [ref=f13e724]:
+          - link "WhatsApp" [ref=f13e725] [cursor=pointer]:
+            - /url: https://wa.me/33600000000
+            - img [ref=f13e726]
+          - link "Instagram" [ref=f13e728] [cursor=pointer]:
+            - /url: https://instagram.com
+            - img [ref=f13e729]
+          - link "E-mail" [ref=f13e731] [cursor=pointer]:
+            - /url: mailto:pro@goodvibes.eu
+            - img [ref=f13e732]
+      - generic [ref=f13e735]:
+        - generic [ref=f13e736]:
+          - paragraph [ref=f13e737]: © 2026 Good Vibes
+          - paragraph [ref=f13e738]: Réservé aux professionnels · 18+ · Prix de gros HT
+        - generic [ref=f13e739]:
+          - generic [ref=f13e740]:
+            - link "Accueil" [ref=f13e741] [cursor=pointer]:
+              - /url: "#/"
+            - link "Boutique" [ref=f13e742] [cursor=pointer]:
+              - /url: "#/shop"
+            - link "À propos" [ref=f13e743] [cursor=pointer]:
+              - /url: "#/a-propos"
+            - link "Contact" [ref=f13e744] [cursor=pointer]:
+              - /url: "#/contact"
+            - link "Votre devis" [ref=f13e745] [cursor=pointer]:
+              - /url: "#/cart"
+          - generic [ref=f13e746]:
+            - link "Confidentialité" [ref=f13e747] [cursor=pointer]:
+              - /url: "#/confidentialite"
+            - link "CGV" [ref=f13e748] [cursor=pointer]:
+              - /url: "#/cgv"
+  - button "Discuter sur WhatsApp" [ref=f13e749] [cursor=pointer]: ✆

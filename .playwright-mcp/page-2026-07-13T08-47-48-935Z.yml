@@ -1,0 +1,193 @@
+- generic [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - link "WEWANTWEED" [ref=f1e4] [cursor=pointer]:
+        - /url: https://wewantweed.fr/
+      - link "WhatsApp" [ref=f1e7] [cursor=pointer]:
+        - /url: https://wa.me/33648091511
+  - button "Basculer le thème clair / sombre" [ref=f1e8] [cursor=pointer]
+  - main [ref=f1e12]:
+    - generic [ref=f1e13]:
+      - complementary [ref=f1e14]:
+        - generic [ref=f1e15]:
+          - paragraph [ref=f1e16]: Parcourir
+          - searchbox "Rechercher un lot, une génétique…" [ref=f1e21]
+        - generic [ref=f1e22]:
+          - paragraph [ref=f1e23]: Catégories
+          - list [ref=f1e24]:
+            - listitem [ref=f1e25]:
+              - button "Tous les lots 8" [ref=f1e26] [cursor=pointer]:
+                - generic [ref=f1e27]: Tous les lots
+                - generic [ref=f1e29]: "8"
+            - listitem [ref=f1e30]:
+              - button "Indoor 3" [ref=f1e31] [cursor=pointer]:
+                - generic [ref=f1e32]: Indoor
+                - generic [ref=f1e34]: "3"
+            - listitem [ref=f1e35]:
+              - button "Greenhouse 3" [ref=f1e36] [cursor=pointer]:
+                - generic [ref=f1e37]: Greenhouse
+                - generic [ref=f1e39]: "3"
+            - listitem [ref=f1e40]:
+              - button "Outdoor 2" [ref=f1e41] [cursor=pointer]:
+                - generic [ref=f1e42]: Outdoor
+                - generic [ref=f1e44]: "2"
+        - generic [ref=f1e46] [cursor=pointer]:
+          - checkbox "Avec vidéo uniquement" [ref=f1e47]
+          - text: Avec vidéo uniquement
+      - generic [ref=f1e49]:
+        - generic [ref=f1e50]:
+          - text: Catalogue en gros
+          - heading "Tous nos lots · 2026" [level=1] [ref=f1e51]
+          - generic [ref=f1e52]: 8 lots · Prix HT · FDP 20€ · Panachage possible
+        - generic [ref=f1e53]:
+          - button "Vue Reels" [ref=f1e54] [cursor=pointer]
+          - button "↺ Réinitialiser" [ref=f1e57] [cursor=pointer]
+        - generic [ref=f1e58]:
+          - article [ref=f1e59]:
+            - generic [ref=f1e60]:
+              - link "Voir la fiche Gorilla Glue" [ref=f1e61] [cursor=pointer]:
+                - /url: https://wewantweed.fr/produit/gorilla-glue/
+                - img "Gorilla Glue — fleur CBD en gros" [ref=f1e62]
+              - generic [ref=f1e63]: Drop
+              - button "Voir la vidéo de Gorilla Glue" [active] [ref=f1e64] [cursor=pointer]
+            - generic [ref=f1e67]:
+              - generic [ref=f1e68]:
+                - link "Gorilla Glue" [ref=f1e69] [cursor=pointer]:
+                  - /url: https://wewantweed.fr/produit/gorilla-glue/
+                - generic [ref=f1e70]: THC < 0,3%
+              - paragraph [ref=f1e71]: Têtes moyennes, denses · Terreux, pin, résine
+              - generic [ref=f1e72]:
+                - generic [ref=f1e73]: À partir de 320 €
+                - link "Voir le lot Gorilla Glue" [ref=f1e74] [cursor=pointer]:
+                  - /url: https://wewantweed.fr/produit/gorilla-glue/
+                  - text: →
+          - article [ref=f1e75]:
+            - generic [ref=f1e76]:
+              - link "Voir la fiche Amnesia Haze" [ref=f1e77] [cursor=pointer]:
+                - /url: https://wewantweed.fr/produit/amnesia-haze/
+                - img "Amnesia Haze — fleur CBD en gros" [ref=f1e78]
+              - generic [ref=f1e79]: Nouveau
+              - button "Voir la vidéo de Amnesia Haze" [ref=f1e80] [cursor=pointer]
+            - generic [ref=f1e83]:
+              - generic [ref=f1e84]:
+                - link "Amnesia Haze" [ref=f1e85] [cursor=pointer]:
+                  - /url: https://wewantweed.fr/produit/amnesia-haze/
+                - generic [ref=f1e86]: THC < 0,3%
+              - paragraph [ref=f1e87]: Têtes aérées, allongées · Agrumes, citron, sativa
+              - generic [ref=f1e88]:
+                - generic [ref=f1e89]: À partir de 300 €
+                - link "Voir le lot Amnesia Haze" [ref=f1e90] [cursor=pointer]:
+                  - /url: https://wewantweed.fr/produit/amnesia-haze/
+                  - text: →
+          - article [ref=f1e91]:
+            - generic [ref=f1e92]:
+              - link "Voir la fiche Purple Punch" [ref=f1e93] [cursor=pointer]:
+                - /url: https://wewantweed.fr/produit/purple-punch/
+                - img "Purple Punch — fleur CBD en gros" [ref=f1e94]
+              - generic [ref=f1e95]: Drop
+              - button "Voir la vidéo de Purple Punch" [ref=f1e96] [cursor=pointer]
+            - generic [ref=f1e99]:
+              - generic [ref=f1e100]:
+                - link "Purple Punch" [ref=f1e101] [cursor=pointer]:
+                  - /url: https://wewantweed.fr/produit/purple-punch/
+                - generic [ref=f1e102]: THC < 0,3%
+              - paragraph [ref=f1e103]: Compacte, petites têtes · Raisin, fruits rouges, sucré
+              - generic [ref=f1e104]:
+                - generic [ref=f1e105]: À partir de 350 €
+                - link "Voir le lot Purple Punch" [ref=f1e106] [cursor=pointer]:
+                  - /url: https://wewantweed.fr/produit/purple-punch/
+                  - text: →
+          - article [ref=f1e107]:
+            - generic [ref=f1e108]:
+              - link "Voir la fiche OG Kush" [ref=f1e109] [cursor=pointer]:
+                - /url: https://wewantweed.fr/produit/og-kush/
+                - img "OG Kush — fleur CBD en gros" [ref=f1e110]
+              - button "Voir la vidéo de OG Kush" [ref=f1e111] [cursor=pointer]
+            - generic [ref=f1e114]:
+              - generic [ref=f1e115]:
+                - link "OG Kush" [ref=f1e116] [cursor=pointer]:
+                  - /url: https://wewantweed.fr/produit/og-kush/
+                - generic [ref=f1e117]: THC < 0,3%
+              - paragraph [ref=f1e118]: Têtes moyennes, serrées · Pin, diesel, terreux
+              - generic [ref=f1e119]:
+                - generic [ref=f1e120]: À partir de 310 €
+                - link "Voir le lot OG Kush" [ref=f1e121] [cursor=pointer]:
+                  - /url: https://wewantweed.fr/produit/og-kush/
+                  - text: →
+          - article [ref=f1e122]:
+            - generic [ref=f1e123]:
+              - link "Voir la fiche Lemon Haze" [ref=f1e124] [cursor=pointer]:
+                - /url: https://wewantweed.fr/produit/lemon-haze/
+                - img "Lemon Haze — fleur CBD en gros" [ref=f1e125]
+              - generic [ref=f1e126]: Nouveau
+              - button "Voir la vidéo de Lemon Haze" [ref=f1e127] [cursor=pointer]
+            - generic [ref=f1e130]:
+              - generic [ref=f1e131]:
+                - link "Lemon Haze" [ref=f1e132] [cursor=pointer]:
+                  - /url: https://wewantweed.fr/produit/lemon-haze/
+                - generic [ref=f1e133]: THC < 0,3%
+              - paragraph [ref=f1e134]: Têtes moyennes, résineuses · Citron, agrumes, encens
+              - generic [ref=f1e135]:
+                - generic [ref=f1e136]: À partir de 290 €
+                - link "Voir le lot Lemon Haze" [ref=f1e137] [cursor=pointer]:
+                  - /url: https://wewantweed.fr/produit/lemon-haze/
+                  - text: →
+          - article [ref=f1e138]:
+            - generic [ref=f1e139]:
+              - link "Voir la fiche White Widow" [ref=f1e140] [cursor=pointer]:
+                - /url: https://wewantweed.fr/produit/white-widow/
+                - img "White Widow — fleur CBD en gros" [ref=f1e141]
+              - button "Voir la vidéo de White Widow" [ref=f1e142] [cursor=pointer]
+            - generic [ref=f1e145]:
+              - generic [ref=f1e146]:
+                - link "White Widow" [ref=f1e147] [cursor=pointer]:
+                  - /url: https://wewantweed.fr/produit/white-widow/
+                - generic [ref=f1e148]: THC < 0,3%
+              - paragraph [ref=f1e149]: Têtes compactes, givrées · Terreux, boisé, épicé
+              - generic [ref=f1e150]:
+                - generic [ref=f1e151]: À partir de 330 €
+                - link "Voir le lot White Widow" [ref=f1e152] [cursor=pointer]:
+                  - /url: https://wewantweed.fr/produit/white-widow/
+                  - text: →
+          - article [ref=f1e153]:
+            - generic [ref=f1e154]:
+              - link "Voir la fiche Critical Mango" [ref=f1e155] [cursor=pointer]:
+                - /url: https://wewantweed.fr/produit/critical-mango/
+                - img "Critical Mango — fleur CBD en gros" [ref=f1e156]
+              - generic [ref=f1e157]: Drop
+              - button "Voir la vidéo de Critical Mango" [ref=f1e158] [cursor=pointer]
+            - generic [ref=f1e161]:
+              - generic [ref=f1e162]:
+                - link "Critical Mango" [ref=f1e163] [cursor=pointer]:
+                  - /url: https://wewantweed.fr/produit/critical-mango/
+                - generic [ref=f1e164]: THC < 0,3%
+              - paragraph [ref=f1e165]: Grosses têtes aérées · Mangue, fruits tropicaux, sucré
+              - generic [ref=f1e166]:
+                - generic [ref=f1e167]: À partir de 260 €
+                - link "Voir le lot Critical Mango" [ref=f1e168] [cursor=pointer]:
+                  - /url: https://wewantweed.fr/produit/critical-mango/
+                  - text: →
+          - article [ref=f1e169]:
+            - generic [ref=f1e170]:
+              - link "Voir la fiche Blueberry Kush" [ref=f1e171] [cursor=pointer]:
+                - /url: https://wewantweed.fr/produit/blueberry-kush/
+                - img "Blueberry Kush — fleur CBD en gros" [ref=f1e172]
+              - generic [ref=f1e173]: Nouveau
+              - button "Voir la vidéo de Blueberry Kush" [ref=f1e174] [cursor=pointer]
+            - generic [ref=f1e177]:
+              - generic [ref=f1e178]:
+                - link "Blueberry Kush" [ref=f1e179] [cursor=pointer]:
+                  - /url: https://wewantweed.fr/produit/blueberry-kush/
+                - generic [ref=f1e180]: THC < 0,3%
+              - paragraph [ref=f1e181]: Têtes denses, violacées · Myrtille, fruits rouges, sucré
+              - generic [ref=f1e182]:
+                - generic [ref=f1e183]: À partir de 340 €
+                - link "Voir le lot Blueberry Kush" [ref=f1e184] [cursor=pointer]:
+                  - /url: https://wewantweed.fr/produit/blueberry-kush/
+                  - text: →
+  - button "Fermer" [ref=f1e190] [cursor=pointer]: ✕
+  - contentinfo [ref=f1e185]:
+    - generic [ref=f1e186]:
+      - text: © 2026 WeWantWeed — Vente en gros réservée aux professionnels (SIRET requis).
+      - link "Retour à l'accueil" [ref=f1e187] [cursor=pointer]:
+        - /url: https://wewantweed.fr/

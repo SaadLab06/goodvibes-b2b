@@ -1,0 +1,150 @@
+- generic [ref=f3e3]:
+  - banner [ref=f3e4]:
+    - generic [ref=f3e5]:
+      - link "Good Vibes" [ref=f3e6] [cursor=pointer]:
+        - /url: /
+        - img [ref=f3e8]
+        - generic [ref=f3e10]: Good Vibes
+      - navigation [ref=f3e11]:
+        - link "Accueil" [ref=f3e12] [cursor=pointer]:
+          - /url: /
+        - link "Boutique" [ref=f3e13] [cursor=pointer]:
+          - /url: /shop
+      - button "Votre devis" [ref=f3e15] [cursor=pointer]:
+        - img [ref=f3e16]
+        - generic [ref=f3e18]: Votre devis
+  - generic [ref=f3e20]:
+    - img "Champ de fleurs CBD — catalogue Good Vibes" [ref=f3e21]:
+      - generic [ref=f3e23]:
+        - heading "Le catalogue, au kilo." [level=1] [ref=f3e24]:
+          - text: Le catalogue,
+          - text: au kilo.
+        - paragraph [ref=f3e25]: Fleurs CBD en gros · lots certifiés · livraison UE
+    - navigation "Fil d'Ariane" [ref=f3e26]:
+      - link "Accueil" [ref=f3e27] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f3e28]: /
+      - generic [ref=f3e29]: Boutique
+    - paragraph [ref=f3e30]:
+      - strong [ref=f3e31]: 1 lot
+      - text: · au kilo
+    - generic [ref=f3e32]:
+      - complementary "Filtres du catalogue" [ref=f3e33]:
+        - generic [ref=f3e35]:
+          - generic [ref=f3e36]: 🔍
+          - searchbox "Rechercher des lots…" [ref=f3e37]
+        - generic [ref=f3e38]:
+          - generic [ref=f3e39]: Catégorie
+          - generic [ref=f3e40]:
+            - button "Tous 10" [ref=f3e41] [cursor=pointer]:
+              - text: Tous
+              - generic [ref=f3e42]: "10"
+            - button "Indoor 2" [ref=f3e43] [cursor=pointer]:
+              - text: Indoor
+              - generic [ref=f3e44]: "2"
+            - button "Glasshouse-Lamps 1" [ref=f3e45] [cursor=pointer]:
+              - text: Glasshouse-Lamps
+              - generic [ref=f3e46]: "1"
+            - button "Glasshouse 1" [ref=f3e47] [cursor=pointer]:
+              - text: Glasshouse
+              - generic [ref=f3e48]: "1"
+            - button "Greenhouse 2" [ref=f3e49] [cursor=pointer]:
+              - text: Greenhouse
+              - generic [ref=f3e50]: "2"
+            - button "Outdoor 1" [ref=f3e51] [cursor=pointer]:
+              - text: Outdoor
+              - generic [ref=f3e52]: "1"
+            - button "Kief 1" [ref=f3e53] [cursor=pointer]:
+              - text: Kief
+              - generic [ref=f3e54]: "1"
+            - button "Small Buds 1" [ref=f3e55] [cursor=pointer]:
+              - text: Small Buds
+              - generic [ref=f3e56]: "1"
+            - button "Trim 1" [pressed] [ref=f3e57] [cursor=pointer]:
+              - text: Trim
+              - generic [ref=f3e58]: "1"
+        - generic [ref=f3e59]:
+          - generic [ref=f3e60]: Prix / kg
+          - generic [ref=f3e61]:
+            - generic [ref=f3e62]:
+              - generic [ref=f3e63]: Min
+              - slider "Prix minimum par kilo" [ref=f3e64] [cursor=pointer]: "99"
+              - generic [ref=f3e65]: €99
+            - generic [ref=f3e66]:
+              - generic [ref=f3e67]: Max
+              - slider "Prix maximum par kilo" [ref=f3e68] [cursor=pointer]: "810"
+              - generic [ref=f3e69]: €810
+        - generic [ref=f3e71] [cursor=pointer]:
+          - switch [ref=f3e72]
+          - text: Masquer les lots en promo
+        - generic [ref=f3e74]:
+          - generic [ref=f3e75]: Trier
+          - combobox "Trier les lots" [ref=f3e76] [cursor=pointer]:
+            - option "En vedette" [selected]
+            - 'option "Prix : croissant"'
+            - 'option "Prix : décroissant"'
+            - option "Nom A–Z"
+      - generic [ref=f3e77]:
+        - generic [ref=f3e78]:
+          - group "Mode d'affichage" [ref=f3e79]:
+            - button "Vue grille" [pressed] [ref=f3e80] [cursor=pointer]:
+              - img [ref=f3e81]
+            - button "Vue liste" [ref=f3e83] [cursor=pointer]:
+              - img [ref=f3e84]
+          - generic [ref=f3e86]:
+            - text: "Trier :"
+            - strong [ref=f3e87]: En vedette
+        - article [ref=f3e89] [cursor=pointer]:
+          - generic [ref=f3e90]:
+            - img "Machine Trim — fleur CBD" [ref=f3e91]
+            - generic [ref=f3e93]: Nouveau
+            - button "Ajouter aux favoris" [ref=f3e94]:
+              - img [ref=f3e95]
+          - generic [ref=f3e97]:
+            - generic [ref=f3e98]: Trim
+            - heading "Machine Trim" [level=3] [ref=f3e99]
+            - generic [ref=f3e100]:
+              - generic [ref=f3e101]: €99 /kg
+              - generic [ref=f3e102]: €110
+              - generic [ref=f3e103]: −10 %
+            - paragraph [ref=f3e104]: dès 25 kg · en gros uniquement
+            - button "Commander Machine Trim" [ref=f3e105]: Commander
+  - contentinfo [ref=f3e106]:
+    - generic [ref=f3e107]:
+      - generic [ref=f3e108]:
+        - link "Good Vibes" [ref=f3e109] [cursor=pointer]:
+          - /url: /
+          - img [ref=f3e111]
+          - generic [ref=f3e113]: Good Vibes
+        - generic [ref=f3e114]:
+          - link "WhatsApp" [ref=f3e115] [cursor=pointer]:
+            - /url: https://wa.me/33600000000
+            - img [ref=f3e116]
+          - link "Instagram" [ref=f3e118] [cursor=pointer]:
+            - /url: https://instagram.com
+            - img [ref=f3e119]
+          - link "E-mail" [ref=f3e121] [cursor=pointer]:
+            - /url: mailto:pro@goodvibes.eu
+            - img [ref=f3e122]
+      - generic [ref=f3e125]:
+        - generic [ref=f3e126]:
+          - paragraph [ref=f3e127]: © 2026 Good Vibes
+          - paragraph [ref=f3e128]: Réservé aux professionnels · 18+ · Prix de gros HT
+        - generic [ref=f3e129]:
+          - generic [ref=f3e130]:
+            - link "Accueil" [ref=f3e131] [cursor=pointer]:
+              - /url: /
+            - link "Boutique" [ref=f3e132] [cursor=pointer]:
+              - /url: /shop
+            - link "Votre devis" [ref=f3e133] [cursor=pointer]:
+              - /url: /cart
+            - link "Finaliser le devis" [ref=f3e134] [cursor=pointer]:
+              - /url: /checkout
+          - generic [ref=f3e135]:
+            - link "Mentions légales" [ref=f3e136] [cursor=pointer]:
+              - /url: /shop
+            - link "Confidentialité" [ref=f3e137] [cursor=pointer]:
+              - /url: /shop
+            - link "CGV" [ref=f3e138] [cursor=pointer]:
+              - /url: /shop
+  - button "Discuter sur WhatsApp" [ref=f3e139] [cursor=pointer]: ✆

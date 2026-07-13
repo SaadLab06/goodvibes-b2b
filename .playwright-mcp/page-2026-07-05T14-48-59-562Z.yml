@@ -1,0 +1,467 @@
+- generic [ref=f2e3]:
+  - banner [ref=f2e4]:
+    - generic [ref=f2e5]:
+      - img [ref=f2e6]
+      - generic [ref=f2e12]: GoodVibes
+    - button "CBD" [ref=f2e13] [cursor=pointer]: CBD
+    - generic [ref=f2e15]:
+      - button "Reels view" [ref=f2e16] [cursor=pointer]:
+        - img [ref=f2e17]
+        - generic [ref=f2e19]: Reels view
+      - button [ref=f2e20] [cursor=pointer]:
+        - img [ref=f2e21]
+  - generic [ref=f2e25]:
+    - complementary [ref=f2e26]:
+      - generic [ref=f2e27]:
+        - generic [ref=f2e28]: BROWSE
+        - button [ref=f2e30] [cursor=pointer]:
+          - img [ref=f2e31]
+      - generic [ref=f2e33]:
+        - generic [ref=f2e34]: Search
+        - generic [ref=f2e35]:
+          - img [ref=f2e36]
+          - textbox "Search by name, genetics..." [ref=f2e39]
+      - generic [ref=f2e40]:
+        - generic [ref=f2e41]: In stock only
+        - button "In stock only" [ref=f2e42] [cursor=pointer]
+      - generic [ref=f2e44]:
+        - generic [ref=f2e45]: Categories
+        - navigation [ref=f2e46]:
+          - button "All products" [ref=f2e47] [cursor=pointer]: All products
+          - button "Indoor" [ref=f2e49] [cursor=pointer]: Indoor
+          - button "Glasshouse-Lamps" [ref=f2e51] [cursor=pointer]: Glasshouse-Lamps
+          - button "Glasshouse" [ref=f2e53] [cursor=pointer]: Glasshouse
+          - button "Greenhouse" [ref=f2e55] [cursor=pointer]: Greenhouse
+          - button "Outdoor" [ref=f2e57] [cursor=pointer]: Outdoor
+          - button "Kief" [ref=f2e59] [cursor=pointer]: Kief
+          - button "Small Buds" [ref=f2e61] [cursor=pointer]: Small Buds
+          - button "Trim" [ref=f2e63] [cursor=pointer]: Trim
+      - button "Switch to Reels view" [ref=f2e65] [cursor=pointer]:
+        - img [ref=f2e66]
+        - generic [ref=f2e68]: Switch to Reels view
+      - generic [ref=f2e69]:
+        - generic [ref=f2e70]: L
+        - generic [ref=f2e71]:
+          - generic [ref=f2e72]: lukasz@cbdoo.shop
+          - generic [ref=f2e73]: Reseller
+        - img [ref=f2e74]
+    - main [ref=f2e76]:
+      - generic [ref=f2e77]:
+        - generic [ref=f2e78]:
+          - heading "Wholesale Catalog · 2026 · CBD Products" [level=1] [ref=f2e79]:
+            - text: Wholesale Catalog
+            - emphasis [ref=f2e80]: · 2026
+            - text: · CBD Products
+          - paragraph [ref=f2e81]:
+            - text: 31 products
+            - generic [ref=f2e83]: · Updated 18m ago
+        - button "Reset" [ref=f2e84] [cursor=pointer]:
+          - img [ref=f2e85]
+          - text: Reset
+      - generic [ref=f2e88]:
+        - article [ref=f2e89]:
+          - button "Indoor GFI" [ref=f2e90] [cursor=pointer]:
+            - generic [ref=f2e91]: Indoor
+            - generic [ref=f2e92]: GFI
+            - img [ref=f2e95]
+          - generic [ref=f2e97]:
+            - heading "GFI *" [level=3] [ref=f2e98]
+            - generic [ref=f2e99]:
+              - generic [ref=f2e100]:
+                - emphasis [ref=f2e101]: From
+                - text: 1550,00 €/kg
+              - button "Open GFI *" [ref=f2e102] [cursor=pointer]:
+                - img [ref=f2e103]
+        - article [ref=f2e105]:
+          - button "Indoor CIN X" [ref=f2e106] [cursor=pointer]:
+            - generic [ref=f2e107]: Indoor
+            - generic [ref=f2e108]: CIN X
+            - img [ref=f2e111]
+          - generic [ref=f2e113]:
+            - heading "Cin X" [level=3] [ref=f2e114]
+            - generic [ref=f2e115]:
+              - generic [ref=f2e116]:
+                - emphasis [ref=f2e117]: From
+                - text: 1550,00 €/kg
+              - button "Open Cin X" [ref=f2e118] [cursor=pointer]:
+                - img [ref=f2e119]
+        - article [ref=f2e121]:
+          - button "Indoor COSMIC COOKIE" [ref=f2e122] [cursor=pointer]:
+            - generic [ref=f2e123]: Indoor
+            - generic [ref=f2e124]: COSMIC COOKIE
+            - img [ref=f2e127]
+          - generic [ref=f2e129]:
+            - heading "Cosmic Cookie" [level=3] [ref=f2e130]
+            - generic [ref=f2e131]:
+              - generic [ref=f2e132]:
+                - emphasis [ref=f2e133]: From
+                - text: 1550,00 €/kg
+              - button "Open Cosmic Cookie" [ref=f2e134] [cursor=pointer]:
+                - img [ref=f2e135]
+        - article [ref=f2e137]:
+          - button "Indoor GFI 1" [ref=f2e138] [cursor=pointer]:
+            - generic [ref=f2e139]: Indoor
+            - generic [ref=f2e140]: GFI 1
+            - img [ref=f2e143]
+          - generic [ref=f2e145]:
+            - heading "GFI 1" [level=3] [ref=f2e146]
+            - generic [ref=f2e147]:
+              - generic [ref=f2e148]:
+                - emphasis [ref=f2e149]: From
+                - text: 1550,00 €/kg
+              - button "Open GFI 1" [ref=f2e150] [cursor=pointer]:
+                - img [ref=f2e151]
+        - article [ref=f2e153]:
+          - button "Indoor AMNESIA HYDROPONIC" [ref=f2e154] [cursor=pointer]:
+            - generic [ref=f2e155]: Indoor
+            - generic [ref=f2e156]: AMNESIA HYDROPONIC
+            - img [ref=f2e159]
+          - generic [ref=f2e161]:
+            - heading "Amnesia Hydroponic" [level=3] [ref=f2e162]
+            - generic [ref=f2e163]:
+              - generic [ref=f2e164]:
+                - emphasis [ref=f2e165]: From
+                - text: 1350,00 €/kg
+              - button "Open Amnesia Hydroponic" [ref=f2e166] [cursor=pointer]:
+                - img [ref=f2e167]
+        - article [ref=f2e169]:
+          - button "Indoor PAYTON" [ref=f2e170] [cursor=pointer]:
+            - generic [ref=f2e171]: Indoor
+            - generic [ref=f2e172]: PAYTON
+            - img [ref=f2e175]
+          - generic [ref=f2e177]:
+            - heading "Payton" [level=3] [ref=f2e178]
+            - generic [ref=f2e179]:
+              - generic [ref=f2e180]:
+                - emphasis [ref=f2e181]: From
+                - text: 1550,00 €/kg
+              - button "Open Payton" [ref=f2e182] [cursor=pointer]:
+                - img [ref=f2e183]
+        - article [ref=f2e185]:
+          - button "Indoor ROCK CANDY" [ref=f2e186] [cursor=pointer]:
+            - generic [ref=f2e187]: Indoor
+            - generic [ref=f2e188]: ROCK CANDY
+            - img [ref=f2e191]
+          - generic [ref=f2e193]:
+            - heading "Rock Candy" [level=3] [ref=f2e194]
+            - generic [ref=f2e195]:
+              - generic [ref=f2e196]:
+                - emphasis [ref=f2e197]: From
+                - text: 1550,00 €/kg
+              - button "Open Rock Candy" [ref=f2e198] [cursor=pointer]:
+                - img [ref=f2e199]
+        - article [ref=f2e201]:
+          - button "Indoor SKYDWELLER" [ref=f2e202] [cursor=pointer]:
+            - generic [ref=f2e203]: Indoor
+            - generic [ref=f2e204]: SKYDWELLER
+            - img [ref=f2e207]
+          - generic [ref=f2e209]:
+            - heading "Skydweller" [level=3] [ref=f2e210]
+            - generic [ref=f2e211]:
+              - generic [ref=f2e212]:
+                - emphasis [ref=f2e213]: From
+                - text: 1550,00 €/kg
+              - button "Open Skydweller" [ref=f2e214] [cursor=pointer]:
+                - img [ref=f2e215]
+        - article [ref=f2e217]:
+          - button "Indoor ZUSHI" [ref=f2e218] [cursor=pointer]:
+            - generic [ref=f2e219]: Indoor
+            - generic [ref=f2e220]: ZUSHI
+            - img [ref=f2e223]
+          - generic [ref=f2e225]:
+            - heading "Zushi" [level=3] [ref=f2e226]
+            - generic [ref=f2e227]:
+              - generic [ref=f2e228]:
+                - emphasis [ref=f2e229]: From
+                - text: 1350,00 €/kg
+              - button "Open Zushi" [ref=f2e230] [cursor=pointer]:
+                - img [ref=f2e231]
+        - article [ref=f2e233]:
+          - button "Indoor ORANGE MAGIC" [ref=f2e234] [cursor=pointer]:
+            - generic [ref=f2e235]: Indoor
+            - generic [ref=f2e236]: ORANGE MAGIC
+            - img [ref=f2e239]
+          - generic [ref=f2e241]:
+            - heading "Orange Magic" [level=3] [ref=f2e242]
+            - generic [ref=f2e243]:
+              - generic [ref=f2e244]:
+                - emphasis [ref=f2e245]: From
+                - text: 1350,00 €/kg
+              - button "Open Orange Magic" [ref=f2e246] [cursor=pointer]:
+                - img [ref=f2e247]
+        - article [ref=f2e249]:
+          - button "Indoor SWIZZLERS" [ref=f2e250] [cursor=pointer]:
+            - generic [ref=f2e251]: Indoor
+            - generic [ref=f2e252]: SWIZZLERS
+            - img [ref=f2e255]
+          - generic [ref=f2e257]:
+            - heading "Swizzlers" [level=3] [ref=f2e258]
+            - generic [ref=f2e259]:
+              - generic [ref=f2e260]:
+                - emphasis [ref=f2e261]: From
+                - text: 1550,00 €/kg
+              - button "Open Swizzlers" [ref=f2e262] [cursor=pointer]:
+                - img [ref=f2e263]
+        - article [ref=f2e265]:
+          - button "Indoor BUBBA" [ref=f2e266] [cursor=pointer]:
+            - generic [ref=f2e267]: Indoor
+            - generic [ref=f2e268]: BUBBA
+            - img [ref=f2e271]
+          - generic [ref=f2e273]:
+            - heading "Bubba" [level=3] [ref=f2e274]
+            - generic [ref=f2e275]:
+              - generic [ref=f2e276]:
+                - emphasis [ref=f2e277]: From
+                - text: 1550,00 €/kg
+              - button "Open Bubba" [ref=f2e278] [cursor=pointer]:
+                - img [ref=f2e279]
+        - article [ref=f2e281]:
+          - button "Indoor CBG INDOOR AD" [ref=f2e282] [cursor=pointer]:
+            - generic [ref=f2e283]: Indoor
+            - generic [ref=f2e284]: CBG INDOOR AD
+            - img [ref=f2e287]
+          - generic [ref=f2e289]:
+            - heading "CBG Indoor AD" [level=3] [ref=f2e290]
+            - generic [ref=f2e291]:
+              - generic [ref=f2e292]:
+                - emphasis [ref=f2e293]: From
+                - text: 1500,00 €/kg
+              - button "Open CBG Indoor AD" [ref=f2e294] [cursor=pointer]:
+                - img [ref=f2e295]
+        - article [ref=f2e297]:
+          - button "Indoor MOBWIFE" [ref=f2e298] [cursor=pointer]:
+            - generic [ref=f2e299]: Indoor
+            - generic [ref=f2e300]: MOBWIFE
+            - img [ref=f2e303]
+          - generic [ref=f2e305]:
+            - heading "Mobwife" [level=3] [ref=f2e306]
+            - generic [ref=f2e307]:
+              - generic [ref=f2e308]:
+                - emphasis [ref=f2e309]: From
+                - text: 1500,00 €/kg
+              - button "Open Mobwife" [ref=f2e310] [cursor=pointer]:
+                - img [ref=f2e311]
+        - article [ref=f2e313]:
+          - button "Glasshouse-Lamps MAC 1" [ref=f2e314] [cursor=pointer]:
+            - generic [ref=f2e315]: Glasshouse-Lamps
+            - generic [ref=f2e316]: MAC 1
+            - img [ref=f2e319]
+          - generic [ref=f2e321]:
+            - heading "Mac 1" [level=3] [ref=f2e322]
+            - generic [ref=f2e323]:
+              - generic [ref=f2e324]:
+                - emphasis [ref=f2e325]: From
+                - text: 900,00 €/kg
+              - button "Open Mac 1" [ref=f2e326] [cursor=pointer]:
+                - img [ref=f2e327]
+        - article [ref=f2e329]:
+          - button "Glasshouse-Lamps GELATO 33" [ref=f2e330] [cursor=pointer]:
+            - generic [ref=f2e331]: Glasshouse-Lamps
+            - generic [ref=f2e332]: GELATO 33
+            - img [ref=f2e335]
+          - generic [ref=f2e337]:
+            - heading "Gelato 33" [level=3] [ref=f2e338]
+            - generic [ref=f2e339]:
+              - generic [ref=f2e340]:
+                - emphasis [ref=f2e341]: From
+                - text: 900,00 €/kg
+              - button "Open Gelato 33" [ref=f2e342] [cursor=pointer]:
+                - img [ref=f2e343]
+        - article [ref=f2e345]:
+          - button "Glasshouse BLUE GELATO 41" [ref=f2e346] [cursor=pointer]:
+            - generic [ref=f2e347]: Glasshouse
+            - generic [ref=f2e348]: BLUE GELATO 41
+            - img [ref=f2e351]
+          - generic [ref=f2e353]:
+            - heading "Blue Gelato 41" [level=3] [ref=f2e354]
+            - generic [ref=f2e355]:
+              - generic [ref=f2e356]:
+                - emphasis [ref=f2e357]: From
+                - text: 750,00 €/kg
+              - button "Open Blue Gelato 41" [ref=f2e358] [cursor=pointer]:
+                - img [ref=f2e359]
+        - article [ref=f2e361]:
+          - button "Greenhouse SSSC" [ref=f2e362] [cursor=pointer]:
+            - generic [ref=f2e363]: Greenhouse
+            - generic [ref=f2e364]: SSSC
+            - img [ref=f2e367]
+          - generic [ref=f2e369]:
+            - heading "SSSC" [level=3] [ref=f2e370]
+            - generic [ref=f2e371]:
+              - generic [ref=f2e372]:
+                - emphasis [ref=f2e373]: From
+                - text: 750,00 €/kg
+              - button "Open SSSC" [ref=f2e374] [cursor=pointer]:
+                - img [ref=f2e375]
+        - article [ref=f2e377]:
+          - button "Greenhouse WHITE WIDOW" [ref=f2e378] [cursor=pointer]:
+            - generic [ref=f2e379]: Greenhouse
+            - generic [ref=f2e380]: WHITE WIDOW
+            - img [ref=f2e383]
+          - generic [ref=f2e385]:
+            - heading "White Widow" [level=3] [ref=f2e386]
+            - generic [ref=f2e387]:
+              - generic [ref=f2e388]:
+                - emphasis [ref=f2e389]: From
+                - text: 800,00 €/kg
+              - button "Open White Widow" [ref=f2e390] [cursor=pointer]:
+                - img [ref=f2e391]
+        - article [ref=f2e393]:
+          - button "Greenhouse GREEN CRACK" [ref=f2e394] [cursor=pointer]:
+            - generic [ref=f2e395]: Greenhouse
+            - generic [ref=f2e396]: GREEN CRACK
+            - img [ref=f2e399]
+          - generic [ref=f2e401]:
+            - heading "Green Crack" [level=3] [ref=f2e402]
+            - generic [ref=f2e403]:
+              - generic [ref=f2e404]:
+                - emphasis [ref=f2e405]: From
+                - text: 450,00 €/kg
+              - button "Open Green Crack" [ref=f2e406] [cursor=pointer]:
+                - img [ref=f2e407]
+        - article [ref=f2e409]:
+          - button "Outdoor LIFTER L." [ref=f2e410] [cursor=pointer]:
+            - generic [ref=f2e411]: Outdoor
+            - generic [ref=f2e412]: LIFTER L.
+            - img [ref=f2e415]
+          - generic [ref=f2e417]:
+            - heading "Lifter L." [level=3] [ref=f2e418]
+            - generic [ref=f2e419]:
+              - generic [ref=f2e420]:
+                - emphasis [ref=f2e421]: From
+                - text: 475,00 €/kg
+              - button "Open Lifter L." [ref=f2e422] [cursor=pointer]:
+                - img [ref=f2e423]
+        - article [ref=f2e425]:
+          - button "Outdoor CBG" [ref=f2e426] [cursor=pointer]:
+            - generic [ref=f2e427]: Outdoor
+            - generic [ref=f2e428]: CBG
+            - img [ref=f2e431]
+          - generic [ref=f2e433]:
+            - heading "CBG" [level=3] [ref=f2e434]
+            - generic [ref=f2e435]:
+              - generic [ref=f2e436]:
+                - emphasis [ref=f2e437]: From
+                - text: 350,00 €/kg
+              - button "Open CBG" [ref=f2e438] [cursor=pointer]:
+                - img [ref=f2e439]
+        - article [ref=f2e441]:
+          - button "Kief USA KIEF CBG" [ref=f2e442] [cursor=pointer]:
+            - generic [ref=f2e443]: Kief
+            - generic [ref=f2e444]: USA KIEF CBG
+            - img [ref=f2e447]
+          - generic [ref=f2e449]:
+            - heading "USA Kief CBG" [level=3] [ref=f2e450]
+            - generic [ref=f2e451]:
+              - generic [ref=f2e452]:
+                - emphasis [ref=f2e453]: From
+                - text: 170,00 €/kg
+              - button "Open USA Kief CBG" [ref=f2e454] [cursor=pointer]:
+                - img [ref=f2e455]
+        - article [ref=f2e457]:
+          - button "Kief USA KIEF CBD 2" [ref=f2e458] [cursor=pointer]:
+            - generic [ref=f2e459]: Kief
+            - generic [ref=f2e460]: USA KIEF CBD 2
+            - img [ref=f2e463]
+          - generic [ref=f2e465]:
+            - heading "USA Kief CBD 2" [level=3] [ref=f2e466]
+            - generic [ref=f2e467]:
+              - generic [ref=f2e468]:
+                - emphasis [ref=f2e469]: From
+                - text: 170,00 €/kg
+              - button "Open USA Kief CBD 2" [ref=f2e470] [cursor=pointer]:
+                - img [ref=f2e471]
+        - article [ref=f2e473]:
+          - button "Kief USA KIEF CBD 1" [ref=f2e474] [cursor=pointer]:
+            - generic [ref=f2e475]: Kief
+            - generic [ref=f2e476]: USA KIEF CBD 1
+            - img [ref=f2e479]
+          - generic [ref=f2e481]:
+            - heading "USA Kief CBD 1" [level=3] [ref=f2e482]
+            - generic [ref=f2e483]:
+              - generic [ref=f2e484]:
+                - emphasis [ref=f2e485]: From
+                - text: 170,00 €/kg
+              - button "Open USA Kief CBD 1" [ref=f2e486] [cursor=pointer]:
+                - img [ref=f2e487]
+        - article [ref=f2e489]:
+          - button "Small Buds SMALL CBG" [ref=f2e490] [cursor=pointer]:
+            - generic [ref=f2e491]: Small Buds
+            - generic [ref=f2e492]: SMALL CBG
+            - img [ref=f2e495]
+          - generic [ref=f2e497]:
+            - heading "Small CBG" [level=3] [ref=f2e498]
+            - generic [ref=f2e499]:
+              - generic [ref=f2e500]:
+                - emphasis [ref=f2e501]: From
+                - text: 350,00 €/kg
+              - button "Open Small CBG" [ref=f2e502] [cursor=pointer]:
+                - img [ref=f2e503]
+        - article [ref=f2e505]:
+          - button "Small Buds SMALL BLUEBERRY" [ref=f2e506] [cursor=pointer]:
+            - generic [ref=f2e507]: Small Buds
+            - generic [ref=f2e508]: SMALL BLUEBERRY
+            - img [ref=f2e511]
+          - generic [ref=f2e513]:
+            - heading "Small Blueberry" [level=3] [ref=f2e514]
+            - generic [ref=f2e515]:
+              - generic [ref=f2e516]:
+                - emphasis [ref=f2e517]: From
+                - text: 250,00 €/kg
+              - button "Open Small Blueberry" [ref=f2e518] [cursor=pointer]:
+                - img [ref=f2e519]
+        - article [ref=f2e521]:
+          - button "Small Buds SMALL SOUR DIESEL" [ref=f2e522] [cursor=pointer]:
+            - generic [ref=f2e523]: Small Buds
+            - generic [ref=f2e524]: SMALL SOUR DIESEL
+            - img [ref=f2e527]
+          - generic [ref=f2e529]:
+            - heading "Small Sour Diesel" [level=3] [ref=f2e530]
+            - generic [ref=f2e531]:
+              - generic [ref=f2e532]:
+                - emphasis [ref=f2e533]: From
+                - text: 300,00 €/kg
+              - button "Open Small Sour Diesel" [ref=f2e534] [cursor=pointer]:
+                - img [ref=f2e535]
+        - article [ref=f2e537]:
+          - button "Small Buds SMALL SPECIAL QUEEN" [ref=f2e538] [cursor=pointer]:
+            - generic [ref=f2e539]: Small Buds
+            - generic [ref=f2e540]: SMALL SPECIAL QUEEN
+            - img [ref=f2e543]
+          - generic [ref=f2e545]:
+            - heading "Small Special Queen" [level=3] [ref=f2e546]
+            - generic [ref=f2e547]:
+              - generic [ref=f2e548]:
+                - emphasis [ref=f2e549]: From
+                - text: 300,00 €/kg
+              - button "Open Small Special Queen" [ref=f2e550] [cursor=pointer]:
+                - img [ref=f2e551]
+        - article [ref=f2e553]:
+          - button "Small Buds SMALL RUNTZ" [ref=f2e554] [cursor=pointer]:
+            - generic [ref=f2e555]: Small Buds
+            - generic [ref=f2e556]: SMALL RUNTZ
+            - img [ref=f2e559]
+          - generic [ref=f2e561]:
+            - heading "Small Runtz" [level=3] [ref=f2e562]
+            - generic [ref=f2e563]:
+              - generic [ref=f2e564]:
+                - emphasis [ref=f2e565]: From
+                - text: 300,00 €/kg
+              - button "Open Small Runtz" [ref=f2e566] [cursor=pointer]:
+                - img [ref=f2e567]
+        - article [ref=f2e569]:
+          - button "Trim TRIM" [ref=f2e570] [cursor=pointer]:
+            - generic [ref=f2e571]: Trim
+            - generic [ref=f2e572]: TRIM
+            - img [ref=f2e575]
+          - generic [ref=f2e577]:
+            - heading "Trim" [level=3] [ref=f2e578]
+            - generic [ref=f2e579]:
+              - generic [ref=f2e580]:
+                - emphasis [ref=f2e581]: From
+                - text: 100,00 €/kg
+              - button "Open Trim" [ref=f2e582] [cursor=pointer]:
+                - img [ref=f2e583]
+  - link "WhatsApp" [ref=f2e585] [cursor=pointer]:
+    - /url: https://wa.me/393000000000
+    - img [ref=f2e586]

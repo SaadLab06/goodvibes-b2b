@@ -1,0 +1,40 @@
+/* ==========================================================================
+   Good Vibes — spacing, radii, elevation, z-index, motion
+   ========================================================================== */
+:root {
+  /* ---- space ---- */
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.5rem;
+  --space-6:  2rem;
+  --space-7:  3rem;
+  --space-8:  4rem;
+  --space-section: clamp(3rem, 6vw, 5rem);
+  --space-gutter:  clamp(1rem, 3vw, 2rem);
+  --container-max: 1240px;
+
+  /* ---- radii ---- */
+  --radius-pill:  999px;
+  --radius-btn:   12px;
+  --radius-input: 11px;
+  --radius-card:  16px;
+  --radius-modal: 20px;
+
+  /* ---- elevation: one soft green-tinted shadow ---- */
+  --shadow-soft: 0 8px 24px -8px rgba(31, 93, 58, 0.18);
+  --shadow-lift: 0 16px 40px -12px rgba(31, 93, 58, 0.24); /* modals/drawer */
+
+  /* ---- z-index ---- */
+  --z-header:  100; /* @kind other */
+  --z-float:   150; /* @kind other */ /* WhatsApp float */
+  --z-drawer:  200; /* @kind other */
+  --z-modal:   300; /* @kind other */
+
+  /* ---- motion ---- */
+  --motion-fast: 150ms; /* @kind other */
+  --motion-base: 250ms; /* @kind other */
+  --ease-out:    cubic-bezier(0.22, 1, 0.36, 1); /* @kind other */
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1); /* @kind other */ /* playful pops */
+}

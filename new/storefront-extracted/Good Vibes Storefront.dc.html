@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/b2b-cbdoo-53366974-ae41-4b9d-8ea3-3c6940dfc5e0/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/b2b-cbdoo-53366974-ae41-4b9d-8ea3-3c6940dfc5e0/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/b2b-cbdoo-53366974-ae41-4b9d-8ea3-3c6940dfc5e0/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/b2b-cbdoo-53366974-ae41-4b9d-8ea3-3c6940dfc5e0/tokens/layout.css">
+  <link rel="stylesheet" href="_ds/b2b-cbdoo-53366974-ae41-4b9d-8ea3-3c6940dfc5e0/styles.css">
+  <script src="_ds/b2b-cbdoo-53366974-ae41-4b9d-8ea3-3c6940dfc5e0/_ds_bundle.js"></script>
+  <style>
+    *{box-sizing:border-box;}
+    html{scroll-behavior:smooth;}
+    body{margin:0; background:var(--color-bg); font-family:var(--font-sans); color:var(--color-ink); -webkit-font-smoothing:antialiased;}
+    @keyframes gvUp{from{opacity:0; transform:translateY(14px);} to{opacity:1; transform:none;}}
+    @keyframes gvFade{from{opacity:0;} to{opacity:1;}}
+    @media (prefers-reduced-motion: reduce){ *{animation-duration:0.001ms !important; animation-iteration-count:1 !important;} html{scroll-behavior:auto;} }
+  </style>
+</helmet>
+<div style="background:var(--color-bg); min-height:100vh; font-family:var(--font-sans); color:var(--color-ink);">
+
+  <!-- ============ AGE / TRADE GATE ============ -->
+  <sc-if value="{{ gateOverlay }}" hint-placeholder-val="{{ true }}">
+    <div style="position:fixed; inset:0; background:rgba(20,35,27,0.55); z-index:400; display:grid; place-items:center; padding:var(--space-5); animation:gvFade 0.25s var(--ease-out) both;">
+      <sc-if value="{{ showGate }}" hint-placeholder-val="{{ true }}">
+        <x-import component-from-global-scope="B2BCBDOO_533669.AgeGate" on-confirm="{{ onEnter }}" on-leave="{{ onLeave }}" hint-size="440px,360px"></x-import>
+      </sc-if>
+      <sc-if value="{{ showLeft }}" hint-placeholder-val="{{ false }}">
+        <div style="max-width:440px; background:var(--color-surface); border-radius:var(--radius-modal); box-shadow:var(--shadow-lift); padding:var(--space-6); text-align:center;">
+          <span aria-hidden="true" style="width:38px; height:38px; border-radius:var(--radius-btn); background:var(--color-brand); color:var(--color-ink-inverse); display:inline-flex; align-items:center; justify-content:center; font-weight:var(--weight-black); font-size:var(--text-md); margin:0 auto var(--space-4);">GV</span>
+          <h3 style="margin:0 0 var(--space-2); color:var(--color-brand); font-weight:var(--weight-black); font-size:var(--text-xl);">Trade buyers only</h3>
+          <p style="color:var(--color-ink-muted); font-size:var(--text-sm); margin-bottom:var(--space-5);">No problem — Good Vibes is a wholesale catalogue for registered EU businesses. Come back when you're buying for a business, 18+.</p>
+          <x-import component-from-global-scope="B2BCBDOO_533669.Button" variant="secondary" on-click="{{ onReenter }}" hint-size="auto,40px">Back to the gate</x-import>
+        </div>
+      </sc-if>
+    </div>
+  </sc-if>
+
+  <!-- ============ HEADER ============ -->
+  <x-import component-from-global-scope="B2BCBDOO_533669.Header" style="display:contents" quote-count="{{ quoteCount }}" on-quote="{{ onOpenDrawer }}" hint-size="100%,72px"></x-import>
+
+  <!-- ============ TOP: HERO + FEATURES + CATALOGUE ============ -->
+  <main style="max-width:var(--container-max); margin:0 auto; padding:var(--space-6) var(--space-gutter) var(--space-8); display:flex; flex-direction:column; gap:var(--space-8);">
+
+    <x-import component-from-global-scope="B2BCBDOO_533669.Hero"
+      headline="Premium CBD flower," accent="priced per kilo," headline-tail="ready to ship."
+      sub="Browse live lots, build your quote in kilos, and get volume pricing straight over WhatsApp. Every lot ships with its certificate of analysis."
+      primary-label="Browse the catalogue"
+      badge="{{ heroBadge }}"
+      on-primary="{{ onHero }}" on-secondary="{{ onHero }}"
+      hint-size="100%,520px"></x-import>
+
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px,1fr)); gap:var(--space-5);">
+      <x-import component-from-global-scope="B2BCBDOO_533669.FeatureCard" icon="🧾" title="COA on every lot" hint-size="100%,240px">Each batch ships with its certificate of analysis — cannabinoid content and a traceable batch code.</x-import>
+      <x-import component-from-global-scope="B2BCBDOO_533669.FeatureCard" icon="⚖️" title="Priced per kilo" hint-size="100%,240px">Transparent volume tiers unlock a better per-kg price as your quote grows. No haggling.</x-import>
+      <x-import component-from-global-scope="B2BCBDOO_533669.FeatureCard" icon="🚚" title="48h EU dispatch" hint-size="100%,240px">Quotes confirmed fast and shipped across the EU with full documents.</x-import>
+    </div>
+
+    <section id="catalogue" style="display:flex; flex-direction:column; gap:var(--space-5); scroll-margin-top:90px;">
+      <x-import component-from-global-scope="B2BCBDOO_533669.SectionHead"
+        kicker="The catalogue" title="This week's lots, straight from the farm"
+        intro="Greenhouse, glasshouse and indoor CBD flower — batch-tested and photographed as-is. Prices are per kilo, excl. VAT; volume tiers unlock as your quote grows."
+        hint-size="100%,120px"></x-import>
+
+      <div style="display:flex; flex-wrap:wrap; align-items:center; gap:var(--space-3); background:var(--color-surface); border:1px solid var(--color-line); border-radius:var(--radius-card); padding:var(--space-3) var(--space-4); box-shadow:var(--shadow-soft);">
+        <sc-for list="{{ cats }}" as="cat" hint-placeholder-count="8">
+          <x-import component-from-global-scope="B2BCBDOO_533669.Chip" selected="{{ cat.selected }}" count="{{ cat.count }}" on-click="{{ cat.onClick }}" hint-size="auto,36px">{{ cat.label }}</x-import>
+        </sc-for>
+        <x-import component-from-global-scope="B2BCBDOO_533669.Switch" on="{{ inStock }}" on-change="{{ onToggleInStock }}" hint-size="auto,24px">In stock only</x-import>
+        <div style="margin-left:auto;">
+          <x-import component-from-global-scope="B2BCBDOO_533669.SearchInput" value="{{ search }}" on-change="{{ onSearch }}" hint-size="220px,44px"></x-import>
+        </div>
+      </div>
+
+      <sc-if value="{{ hasResults }}" hint-placeholder-val="{{ true }}">
+        <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(262px,1fr)); gap:var(--space-5);">
+          <sc-for list="{{ lots }}" as="lot" hint-placeholder-count="8">
+            <div style="animation:gvUp 0.5s var(--ease-out) {{ lot.delayS }} both;">
+              <x-import component-from-global-scope="B2BCBDOO_533669.ProductCard"
+                name="{{ lot.name }}" tagline="{{ lot.tagline }}" category="{{ lot.category }}"
+                stock="{{ lot.stock }}" stock-label="{{ lot.stockLabel }}"
+                price="{{ lot.price }}" was-price="{{ lot.wasPrice }}" offer="{{ lot.offer }}"
+                tier-hint="{{ lot.tierHint }}" saved="{{ lot.saved }}"
+                on-details="{{ lot.onDetails }}" on-add="{{ lot.onAdd }}" on-toggle-save="{{ lot.onToggleSave }}"
+                hint-size="100%,432px"></x-import>
+            </div>
+          </sc-for>
+        </div>
+      </sc-if>
+      <sc-if value="{{ noResults }}" hint-placeholder-val="{{ false }}">
+        <div style="display:flex; flex-direction:column; align-items:center; gap:var(--space-3); padding:var(--space-6); background:var(--color-surface); border:1px solid var(--color-line); border-radius:var(--radius-card);">
+          <x-import component-from-global-scope="B2BCBDOO_533669.EmptyState" glyph="🔍" title="No lots match your filters" hint-size="100%,160px">No live lots fit that search right now. Clear your filters to see the full catalogue.</x-import>
+          <x-import component-from-global-scope="B2BCBDOO_533669.Button" variant="secondary" on-click="{{ onClearFilters }}" hint-size="auto,40px">Clear filters</x-import>
+        </div>
+      </sc-if>
+    </section>
+  </main>
+
+  <!-- ===== CATEGORY GRID (mint band) ===== -->
+  <section style="background:var(--color-bg-mint); padding:var(--space-section) 0; margin-top:var(--space-6);">
+    <div style="max-width:var(--container-max); margin:0 auto; padding:0 var(--space-gutter); display:flex; flex-direction:column; gap:var(--space-6);">
+      <x-import component-from-global-scope="B2BCBDOO_533669.SectionHead" center="{{ true }}" kicker="Sorted your way" title="A catalogue of botanicals, sorted your way" intro="Choose from live wholesale lots across every grow type — each batch tested and photographed as-is." hint-size="100%,140px"></x-import>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(158px,1fr)); gap:var(--space-4);">
+        <sc-for list="{{ services }}" as="svc" hint-placeholder-count="6">
+          <x-import component-from-global-scope="B2BCBDOO_533669.ServiceCard" icon="{{ svc.icon }}" label="{{ svc.label }}" count="{{ svc.count }}" on-click="{{ svc.onClick }}" hint-size="100%,184px"></x-import>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW TO ORDER / PROCESS (cream band) ===== -->
+  <section id="how-it-works" style="background:var(--color-bg-cream); padding:var(--space-section) 0; scroll-margin-top:82px;">
+    <div style="max-width:var(--container-max); margin:0 auto; padding:0 var(--space-gutter); display:flex; flex-direction:column; gap:var(--space-7);">
+      <x-import component-from-global-scope="B2BCBDOO_533669.SectionHead" kicker="How to order" title="From quote to EU delivery in four steps" intro="No card checkout — just a quote, a quick confirmation on WhatsApp, then an invoice. Here's the whole flow." hint-size="100%,140px"></x-import>
+      <div style="position:relative;">
+        <div style="position:absolute; top:1.5rem; left:12%; right:12%; height:2px; background:var(--color-line); z-index:0;"></div>
+        <div style="position:relative; z-index:1; display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:var(--space-5);">
+          <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:var(--space-3);">
+            <div style="width:3rem; height:3rem; border-radius:var(--radius-pill); background:var(--color-brand-strong); color:var(--color-ink-inverse); display:flex; align-items:center; justify-content:center; font-weight:var(--weight-black); font-size:var(--text-md); flex:none; font-feature-settings:var(--font-tnum); box-shadow:0 0 0 4px var(--color-accent-gold-soft);">1</div>
+            <b style="color:var(--color-brand); font-size:var(--text-md);">Build your quote</b>
+            <p style="margin:0; color:var(--color-ink-muted); font-size:var(--text-sm); max-width:24ch;">Add lots in kilos. Volume tiers unlock a better per-kg price as your quote grows.</p>
+          </div>
+          <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:var(--space-3);">
+            <div style="width:3rem; height:3rem; border-radius:var(--radius-pill); background:var(--color-brand); color:var(--color-ink-inverse); display:flex; align-items:center; justify-content:center; font-weight:var(--weight-black); font-size:var(--text-md); flex:none; font-feature-settings:var(--font-tnum);">2</div>
+            <b style="color:var(--color-brand); font-size:var(--text-md);">We confirm + COA</b>
+            <p style="margin:0; color:var(--color-ink-muted); font-size:var(--text-sm); max-width:24ch;">Our team checks availability, confirms volume pricing and sends the certificate of analysis for each batch.</p>
+          </div>
+          <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:var(--space-3);">
+            <div style="width:3rem; height:3rem; border-radius:var(--radius-pill); background:var(--color-brand); color:var(--color-ink-inverse); display:flex; align-items:center; justify-content:center; font-weight:var(--weight-black); font-size:var(--text-md); flex:none; font-feature-settings:var(--font-tnum);">3</div>
+            <b style="color:var(--color-brand); font-size:var(--text-md);">Approve &amp; pay by invoice</b>
+            <p style="margin:0; color:var(--color-ink-muted); font-size:var(--text-sm); max-width:24ch;">Approve the quote. Pay by bank transfer or on agreed net terms. No card checkout, ever.</p>
+          </div>
+          <div style="display:flex; flex-direction:column; align-items:center; text-align:center; gap:var(--space-3);">
+            <div style="width:3rem; height:3rem; border-radius:var(--radius-pill); background:var(--color-brand); color:var(--color-ink-inverse); display:flex; align-items:center; justify-content:center; font-weight:var(--weight-black); font-size:var(--text-md); flex:none; font-feature-settings:var(--font-tnum);">4</div>
+            <b style="color:var(--color-brand); font-size:var(--text-md);">We ship, EU-wide</b>
+            <p style="margin:0; color:var(--color-ink-muted); font-size:var(--text-sm); max-width:24ch;">Dispatched with full documents — typically within 48h of a confirmed quote.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY US / TRUST ===== -->
+  <section id="why" style="scroll-margin-top:82px;">
+    <div style="max-width:var(--container-max); margin:0 auto; padding:var(--space-section) var(--space-gutter); display:flex; flex-direction:column; gap:var(--space-6);">
+      <x-import component-from-global-scope="B2BCBDOO_533669.SectionHead" kicker="Why Good Vibes" title="Wholesale you can actually rely on" intro="Four things trade buyers tell us keep them reordering — and none of them are hype." hint-size="100%,140px"></x-import>
+      <div style="display:grid; grid-template-columns:0.9fr 1.1fr; gap:var(--space-6); align-items:stretch;">
+        <div style="background:var(--color-bg-mint); border-radius:var(--radius-card); padding:var(--space-6); display:flex; flex-direction:column; gap:var(--space-3); justify-content:center;">
+          <div style="display:flex; align-items:baseline; gap:var(--space-3);">
+            <span style="font-size:var(--text-display); font-weight:var(--weight-black); color:var(--color-brand); line-height:1; font-feature-settings:var(--font-tnum);">4.9</span>
+            <span aria-hidden="true" style="color:var(--color-accent-gold); font-size:var(--text-xl); letter-spacing:2px;">★★★★★</span>
+          </div>
+          <b style="color:var(--color-ink); font-size:var(--text-md);">Rated by 120+ EU trade buyers</b>
+          <p style="color:var(--color-ink-muted); font-size:var(--text-sm); margin:0;">Retailers and wholesalers reorder Good Vibes for consistency, documents, and a straight answer on WhatsApp.</p>
+          <div style="display:flex; gap:var(--space-2); flex-wrap:wrap; margin-top:var(--space-2);">
+            <x-import component-from-global-scope="B2BCBDOO_533669.Badge" tone="neutral" hint-size="auto,26px">Since 2019</x-import>
+            <x-import component-from-global-scope="B2BCBDOO_533669.Badge" tone="stock-in" hint-size="auto,26px">98% reorder rate</x-import>
+          </div>
+        </div>
+        <div style="display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:var(--space-4);">
+          <div style="background:var(--color-surface); border:1px solid var(--color-line); border-radius:var(--radius-card); padding:var(--space-5); display:flex; flex-direction:column; gap:var(--space-2); box-shadow:var(--shadow-soft);">
+            <div aria-hidden="true" style="width:52px; height:52px; border-radius:var(--radius-btn); background:radial-gradient(circle at 30% 25%, var(--color-brand-soft), var(--color-brand-wash)); display:flex; align-items:center; justify-content:center; font-size:var(--text-lg);">🧾</div>
+            <b style="color:var(--color-brand);">A lab report on every batch</b>
+            <span style="color:var(--color-ink-muted); font-size:var(--text-sm);">A COA with cannabinoid content and a batch code, ready before dispatch.</span>
+          </div>
+          <div style="background:var(--color-surface); border:1px solid var(--color-line); border-radius:var(--radius-card); padding:var(--space-5); display:flex; flex-direction:column; gap:var(--space-2); box-shadow:var(--shadow-soft);">
+            <div aria-hidden="true" style="width:52px; height:52px; border-radius:var(--radius-btn); background:radial-gradient(circle at 30% 25%, var(--color-brand-soft), var(--color-brand-wash)); display:flex; align-items:center; justify-content:center; font-size:var(--text-lg);">⚖️</div>
+            <b style="color:var(--color-brand);">Honest volume pricing</b>
+            <span style="color:var(--color-ink-muted); font-size:var(--text-sm);">Transparent per-kg tiers. The more you order, the better the price — no games.</span>
+          </div>
+          <div style="background:var(--color-surface); border:1px solid var(--color-line); border-radius:var(--radius-card); padding:var(--space-5); display:flex; flex-direction:column; gap:var(--space-2); box-shadow:var(--shadow-soft);">
+            <div aria-hidden="true" style="width:52px; height:52px; border-radius:var(--radius-btn); background:radial-gradient(circle at 30% 25%, var(--color-brand-soft), var(--color-brand-wash)); display:flex; align-items:center; justify-content:center; font-size:var(--text-lg);">✅</div>
+            <b style="color:var(--color-brand);">EU compliant</b>
+            <span style="color:var(--color-ink-muted); font-size:var(--text-sm);">Trade-only, 18+, shipped with the documents each border needs.</span>
+          </div>
+          <div style="background:var(--color-surface); border:1px solid var(--color-line); border-radius:var(--radius-card); padding:var(--space-5); display:flex; flex-direction:column; gap:var(--space-2); box-shadow:var(--shadow-soft);">
+            <div aria-hidden="true" style="width:52px; height:52px; border-radius:var(--radius-btn); background:radial-gradient(circle at 30% 25%, var(--color-brand-soft), var(--color-brand-wash)); display:flex; align-items:center; justify-content:center; font-size:var(--text-lg);">✆</div>
+            <b style="color:var(--color-brand);">A human on WhatsApp</b>
+            <span style="color:var(--color-ink-muted); font-size:var(--text-sm);">Talk to a real person who knows the lots. Quotes confirmed fast.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS (mint band) ===== -->
+  <section style="background:var(--color-bg-mint); padding:var(--space-section) 0;">
+    <div style="max-width:var(--container-max); margin:0 auto; padding:0 var(--space-gutter); display:flex; flex-direction:column; gap:var(--space-6);">
+      <x-import component-from-global-scope="B2BCBDOO_533669.SectionHead" kicker="Trusted by the trade" title="Shelves stay stocked, quotes stay simple" hint-size="100%,110px"></x-import>
+      <div style="display:flex; flex-wrap:wrap; gap:var(--space-5); align-items:flex-start;">
+        <sc-for list="{{ testimonials }}" as="t" hint-placeholder-count="2">
+          <x-import component-from-global-scope="B2BCBDOO_533669.Testimonial" quote="{{ t.quote }}" avatars="{{ t.avatars }}" attribution="{{ t.attribution }}" hint-size="420px,180px"></x-import>
+        </sc-for>
+        <x-import component-from-global-scope="B2BCBDOO_533669.Alert" hint-size="360px,64px">Lot GH-0724 moves fast — quotes are held for 24 hours only.</x-import>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" style="scroll-margin-top:82px;">
+    <div style="max-width:var(--container-max); margin:0 auto; padding:var(--space-section) var(--space-gutter);">
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:var(--space-7); align-items:center;">
+        <div style="display:flex; flex-direction:column; gap:var(--space-4);">
+          <x-import component-from-global-scope="B2BCBDOO_533669.SectionHead" kicker="Who we are" title="A small EU farm-gate, run by people who answer" hint-size="100%,130px"></x-import>
+          <p style="margin:0; color:var(--color-ink-muted); font-size:var(--text-md); line-height:var(--leading-normal);">Good Vibes started in 2019 as a farm-gate for EU shops tired of guessing what they'd get. We grow and source CBD flower, test every batch, and photograph lots as-is — what you see is what ships.</p>
+          <p style="margin:0; color:var(--color-ink-muted); font-size:var(--text-md); line-height:var(--leading-normal);">No consumer storefront, no hype: just wholesale flower, priced per kilo, with the documents to back it up.</p>
+          <div style="display:flex; gap:var(--space-6); flex-wrap:wrap; margin-top:var(--space-2);">
+            <div><div style="font-size:var(--text-2xl); font-weight:var(--weight-black); color:var(--color-brand); font-feature-settings:var(--font-tnum);">2019</div><div style="color:var(--color-ink-muted); font-size:var(--text-sm);">farm-gate since</div></div>
+            <div><div style="font-size:var(--text-2xl); font-weight:var(--weight-black); color:var(--color-brand); font-feature-settings:var(--font-tnum);">20+</div><div style="color:var(--color-ink-muted); font-size:var(--text-sm);">EU countries shipped</div></div>
+            <div><div style="font-size:var(--text-2xl); font-weight:var(--weight-black); color:var(--color-brand); font-feature-settings:var(--font-tnum);">100%</div><div style="color:var(--color-ink-muted); font-size:var(--text-sm);">batch-tested</div></div>
+          </div>
+        </div>
+        <div style="aspect-ratio:4/3; border-radius:var(--radius-modal); background:var(--color-brand-soft); border:1px solid var(--color-line); box-shadow:var(--shadow-soft); display:flex; align-items:center; justify-content:center; color:var(--color-brand); font-weight:var(--weight-bold);">[ our greenhouse ]</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SAMPLES (pale-gold band) ===== -->
+  <section id="samples" style="background:var(--gold-50); padding:var(--space-section) 0; scroll-margin-top:82px;">
+    <div style="max-width:var(--container-max); margin:0 auto; padding:0 var(--space-gutter);">
+      <div style="display:grid; grid-template-columns:1.15fr 0.85fr; gap:var(--space-6); align-items:center;">
+        <div style="display:flex; flex-direction:column; gap:var(--space-4);">
+          <x-import component-from-global-scope="B2BCBDOO_533669.SectionHead" kicker="Samples" title="Test before you order" hint-size="100%,120px"></x-import>
+          <p style="margin:0; color:var(--color-ink-muted); font-size:var(--text-md); line-height:var(--leading-normal);">Order a sample pack — small quantities of any live lot, shipped with COAs, so you can check quality, smell and trim before you commit to volume.</p>
+          <p style="margin:0; color:var(--color-ink-faint); font-size:var(--text-sm);">Samples billed at cost and credited against your first volume order.</p>
+          <div><x-import component-from-global-scope="B2BCBDOO_533669.Button" variant="primary" size="lg" pill="{{ true }}" on-click="{{ onSample }}" hint-size="auto,48px">Request a sample pack</x-import></div>
+        </div>
+        <div style="background:var(--color-surface); border:1px solid var(--color-line); border-radius:var(--radius-card); padding:var(--space-5); box-shadow:var(--shadow-soft); display:flex; flex-direction:column; gap:var(--space-3);">
+          <b style="color:var(--color-brand); font-size:var(--text-md);">In your sample pack</b>
+          <div style="display:flex; gap:var(--space-3); align-items:center; color:var(--color-ink); font-size:var(--text-sm);"><span aria-hidden="true" style="color:var(--color-brand-strong); font-weight:var(--weight-black);">✓</span> 3 × 50 g of any live lots</div>
+          <div style="display:flex; gap:var(--space-3); align-items:center; color:var(--color-ink); font-size:var(--text-sm);"><span aria-hidden="true" style="color:var(--color-brand-strong); font-weight:var(--weight-black);">✓</span> A COA for each sample</div>
+          <div style="display:flex; gap:var(--space-3); align-items:center; color:var(--color-ink); font-size:var(--text-sm);"><span aria-hidden="true" style="color:var(--color-brand-strong); font-weight:var(--weight-black);">✓</span> Your trade price sheet</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COMPARISON ===== -->
+  <section id="compare" style="scroll-margin-top:82px;">
+    <div style="max-width:var(--container-max); margin:0 auto; padding:var(--space-section) var(--space-gutter); display:flex; flex-direction:column; gap:var(--space-6);">
+      <x-import component-from-global-scope="B2BCBDOO_533669.SectionHead" center="{{ true }}" kicker="The honest comparison" title="Good Vibes vs a generic supplier" intro="What actually changes when you buy from a farm-gate that answers its phone." hint-size="100%,140px"></x-import>
+      <div style="background:var(--color-surface); border:1px solid var(--color-line); border-radius:var(--radius-card); box-shadow:var(--shadow-soft); overflow:hidden;">
+        <table style="width:100%; border-collapse:collapse; font-family:var(--font-sans); font-size:var(--text-sm);">
+          <thead>
+            <tr>
+              <th style="text-align:left; padding:var(--space-4); border-bottom:1px solid var(--color-line); color:var(--color-ink-faint); font-size:var(--text-xs); text-transform:uppercase; letter-spacing:0.06em; font-weight:var(--weight-bold);">What matters</th>
+              <th style="text-align:left; padding:var(--space-4); border-bottom:1px solid var(--color-line); background:var(--color-brand-wash); color:var(--color-brand); font-weight:var(--weight-black); font-size:var(--text-md);">Good Vibes</th>
+              <th style="text-align:left; padding:var(--space-4); border-bottom:1px solid var(--color-line); color:var(--color-ink-muted); font-weight:var(--weight-bold); font-size:var(--text-md);">Generic supplier</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="padding:var(--space-4); border-bottom:1px solid var(--color-line); font-weight:var(--weight-semibold); color:var(--color-ink);">COA per batch</td>
+              <td style="padding:var(--space-4); border-bottom:1px solid var(--color-line); background:var(--color-brand-wash); color:var(--color-ink);"><span aria-hidden="true" style="color:var(--color-brand-strong); font-weight:var(--weight-black);">✓</span> Always, before dispatch</td>
+              <td style="padding:var(--space-4); border-bottom:1px solid var(--color-line); color:var(--color-ink-muted);"><span aria-hidden="true" style="color:var(--color-ink-faint);">✕</span> Sometimes, on request</td>
+            </tr>
+            <tr>
+              <td style="padding:var(--space-4); border-bottom:1px solid var(--color-line); font-weight:var(--weight-semibold); color:var(--color-ink);">Per-kg volume pricing</td>
+              <td style="padding:var(--space-4); border-bottom:1px solid var(--color-line); background:var(--color-brand-wash); color:var(--color-ink);"><span aria-hidden="true" style="color:var(--color-brand-strong); font-weight:var(--weight-black);">✓</span> Transparent tiers</td>
+              <td style="padding:var(--space-4); border-bottom:1px solid var(--color-line); color:var(--color-ink-muted);"><span aria-hidden="true" style="color:var(--color-ink-faint);">✕</span> Opaque, ask every time</td>
+            </tr>
+            <tr>
+              <td style="padding:var(--space-4); border-bottom:1px solid var(--color-line); font-weight:var(--weight-semibold); color:var(--color-ink);">EU compliance documents</td>
+              <td style="padding:var(--space-4); border-bottom:1px solid var(--color-line); background:var(--color-brand-wash); color:var(--color-ink);"><span aria-hidden="true" style="color:var(--color-brand-strong); font-weight:var(--weight-black);">✓</span> Included</td>
+              <td style="padding:var(--space-4); border-bottom:1px solid var(--color-line); color:var(--color-ink-muted);"><span aria-hidden="true" style="color:var(--color-ink-faint);">✕</span> Patchy</td>
+            </tr>
+            <tr>
+              <td style="padding:var(--space-4); border-bottom:1px solid var(--color-line); font-weight:var(--weight-semibold); color:var(--color-ink);">Dispatch time</td>
+              <td style="padding:var(--space-4); border-bottom:1px solid var(--color-line); background:var(--color-brand-wash); color:var(--color-ink); font-feature-settings:var(--font-tnum);"><span aria-hidden="true" style="color:var(--color-brand-strong); font-weight:var(--weight-black);">✓</span> ~48h on confirmed quotes</td>
+              <td style="padding:var(--space-4); border-bottom:1px solid var(--color-line); color:var(--color-ink-muted); font-feature-settings:var(--font-tnum);"><span aria-hidden="true" style="color:var(--color-ink-faint);">✕</span> 1–2 weeks</td>
+            </tr>
+            <tr>
+              <td style="padding:var(--space-4); border-bottom:1px solid var(--color-line); font-weight:var(--weight-semibold); color:var(--color-ink);">Someone on WhatsApp</td>
+              <td style="padding:var(--space-4); border-bottom:1px solid var(--color-line); background:var(--color-brand-wash); color:var(--color-ink);"><span aria-hidden="true" style="color:var(--color-brand-strong); font-weight:var(--weight-black);">✓</span> Direct line to a human</td>
+              <td style="padding:var(--space-4); border-bottom:1px solid var(--color-line); color:var(--color-ink-muted);"><span aria-hidden="true" style="color:var(--color-ink-faint);">✕</span> Ticket / slow email</td>
+            </tr>
+            <tr>
+              <td style="padding:var(--space-4); font-weight:var(--weight-semibold); color:var(--color-ink);">Consistency across reorders</td>
+              <td style="padding:var(--space-4); background:var(--color-brand-wash); color:var(--color-ink);"><span aria-hidden="true" style="color:var(--color-brand-strong); font-weight:var(--weight-black);">✓</span> Batch-matched</td>
+              <td style="padding:var(--space-4); color:var(--color-ink-muted);"><span aria-hidden="true" style="color:var(--color-ink-faint);">✕</span> Varies lot to lot</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROMO ===== -->
+  <div style="max-width:var(--container-max); margin:0 auto; padding:0 var(--space-gutter) var(--space-4);">
+    <x-import component-from-global-scope="B2BCBDOO_533669.PromoBanner" code="GOODSTART15" hint-size="100%,110px">
+      <b style="font-size:var(--text-lg);">First wholesale order? <span style="color:var(--color-accent-gold);">Save 15%</span> on 10 kg+</b>
+      <br/><span>Free EU shipping over €2,500 — mention the code when our team confirms your quote.</span>
+    </x-import>
+  </div>
+
+  <!-- ===== CONTACT (mint band) ===== -->
+  <section id="contact" style="background:var(--color-bg-mint); padding:var(--space-section) 0; scroll-margin-top:82px;">
+    <div style="max-width:var(--container-max); margin:0 auto; padding:0 var(--space-gutter); display:flex; flex-direction:column; gap:var(--space-6);">
+      <x-import component-from-global-scope="B2BCBDOO_533669.SectionHead" center="{{ true }}" kicker="Contact" title="Talk to us" intro="Registered trade buyers only. Build a quote and we'll take it from there on WhatsApp." hint-size="100%,140px"></x-import>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px,1fr)); gap:var(--space-5);">
+        <div style="background:var(--color-surface); border:1px solid var(--color-line); border-radius:var(--radius-card); padding:var(--space-5); display:flex; flex-direction:column; gap:var(--space-3); box-shadow:var(--shadow-soft);">
+          <div aria-hidden="true" style="width:52px; height:52px; border-radius:var(--radius-btn); background:radial-gradient(circle at 30% 25%, var(--color-brand-soft), var(--color-brand-wash)); display:flex; align-items:center; justify-content:center; font-size:var(--text-lg);">✆</div>
+          <b style="color:var(--color-brand); font-size:var(--text-md);">WhatsApp</b>
+          <span style="color:var(--color-ink-muted); font-size:var(--text-sm); flex:1;">The fastest way to a confirmed quote and COA.</span>
+          <x-import component-from-global-scope="B2BCBDOO_533669.Button" variant="whatsapp" on-click="{{ onSample }}" hint-size="auto,40px">Chat on WhatsApp</x-import>
+        </div>
+        <div style="background:var(--color-surface); border:1px solid var(--color-line); border-radius:var(--radius-card); padding:var(--space-5); display:flex; flex-direction:column; gap:var(--space-3); box-shadow:var(--shadow-soft);">
+          <div aria-hidden="true" style="width:52px; height:52px; border-radius:var(--radius-btn); background:radial-gradient(circle at 30% 25%, var(--color-brand-soft), var(--color-brand-wash)); display:flex; align-items:center; justify-content:center; font-size:var(--text-lg);">✉️</div>
+          <b style="color:var(--color-brand); font-size:var(--text-md);">Email</b>
+          <span style="color:var(--color-ink-muted); font-size:var(--text-sm); flex:1;">For price lists, COAs and account setup.</span>
+          <a href="mailto:trade@goodvibes.eu" style="color:var(--color-brand); font-weight:var(--weight-bold); font-size:var(--text-sm); text-decoration:none;">trade@goodvibes.eu</a>
+        </div>
+        <div style="background:var(--color-surface); border:1px solid var(--color-line); border-radius:var(--radius-card); padding:var(--space-5); display:flex; flex-direction:column; gap:var(--space-3); box-shadow:var(--shadow-soft);">
+          <div aria-hidden="true" style="width:52px; height:52px; border-radius:var(--radius-btn); background:radial-gradient(circle at 30% 25%, var(--color-brand-soft), var(--color-brand-wash)); display:flex; align-items:center; justify-content:center; font-size:var(--text-lg);">🕐</div>
+          <b style="color:var(--color-brand); font-size:var(--text-md);">Direct line</b>
+          <span style="color:var(--color-ink-muted); font-size:var(--text-sm); flex:1;">Mon–Fri · 9–18 CET · EU trade only.</span>
+          <span style="color:var(--color-brand); font-weight:var(--weight-bold); font-size:var(--text-sm); font-feature-settings:var(--font-tnum);">+00 000 000 000</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <div style="max-width:var(--container-max); margin:0 auto; padding:var(--space-7) var(--space-gutter) var(--space-6);">
+    <x-import component-from-global-scope="B2BCBDOO_533669.Footer" columns="{{ footerColumns }}" hint-size="100%,300px"></x-import>
+    <div style="display:flex; flex-wrap:wrap; gap:var(--space-4); align-items:center; justify-content:space-between; padding:var(--space-4) var(--space-2) 0;">
+      <div style="display:flex; gap:var(--space-4); flex-wrap:wrap; align-items:center;">
+        <button type="button" onClick="{{ onOpenTerms }}" style="background:none; border:0; color:var(--color-ink-muted); font-family:var(--font-sans); font-size:var(--text-xs); font-weight:var(--weight-semibold); cursor:pointer; padding:0;">Terms (B2B)</button>
+        <button type="button" onClick="{{ onOpenPrivacy }}" style="background:none; border:0; color:var(--color-ink-muted); font-family:var(--font-sans); font-size:var(--text-xs); font-weight:var(--weight-semibold); cursor:pointer; padding:0;">Privacy</button>
+        <button type="button" onClick="{{ onOpenCompliance }}" style="background:none; border:0; color:var(--color-ink-muted); font-family:var(--font-sans); font-size:var(--text-xs); font-weight:var(--weight-semibold); cursor:pointer; padding:0;">Legal notice</button>
+      </div>
+      <div style="color:var(--color-ink-faint); font-size:var(--text-xs); display:flex; gap:var(--space-2); align-items:center;">
+        <span>Shipping across the EU</span>
+        <span aria-hidden="true" style="font-size:var(--text-sm);">🇫🇷 🇩🇪 🇪🇸 🇮🇹 🇳🇱 🇧🇪</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== MOBILE PASS BOARD ===== -->
+  <sc-if value="{{ showBoard }}" hint-placeholder-val="{{ true }}">
+  <section style="background:var(--neutral-50); border-top:1px solid var(--color-line); padding:var(--space-section) 0;">
+    <div style="max-width:var(--container-max); margin:0 auto; padding:0 var(--space-gutter); display:flex; flex-direction:column; gap:var(--space-6);">
+      <x-import component-from-global-scope="B2BCBDOO_533669.SectionHead" kicker="Responsive" title="The mobile pass" intro="Hero, catalogue, product detail and the quote drawer — the same light, green-forward system on a phone." hint-size="100%,140px"></x-import>
+      <div style="display:flex; gap:var(--space-6); overflow-x:auto; padding:var(--space-3) var(--space-1) var(--space-5); align-items:flex-start;">
+
+        <!-- FRAME 1: HERO -->
+        <div style="flex:none; display:flex; flex-direction:column; align-items:center; gap:var(--space-3);">
+          <div style="width:380px; background:var(--neutral-900); border-radius:44px; padding:12px; box-shadow:var(--shadow-lift);">
+            <div style="border-radius:33px; overflow:hidden; background:var(--color-bg); height:760px; display:flex; flex-direction:column;">
+              <div style="flex:1; overflow-y:auto;">
+                <x-import component-from-global-scope="B2BCBDOO_533669.Header" links="{{ mNav }}" hint-size="100%,64px"></x-import>
+                <div style="padding:var(--space-4);">
+                  <x-import component-from-global-scope="B2BCBDOO_533669.Hero" dc-props="{{ mHeroProps }}" headline="Premium CBD flower," accent="priced per kilo," headline-tail="ready to ship." sub="Build your quote in kilos and get volume pricing over WhatsApp." primary-label="Browse the catalogue" badge="{{ heroBadge }}" hint-size="100%,560px"></x-import>
+                </div>
+              </div>
+            </div>
+          </div>
+          <span style="color:var(--color-ink-muted); font-size:var(--text-sm); font-weight:var(--weight-bold);">Hero</span>
+        </div>
+
+        <!-- FRAME 2: CATALOGUE -->
+        <div style="flex:none; display:flex; flex-direction:column; align-items:center; gap:var(--space-3);">
+          <div style="width:380px; background:var(--neutral-900); border-radius:44px; padding:12px; box-shadow:var(--shadow-lift);">
+            <div style="border-radius:33px; overflow:hidden; background:var(--color-bg); height:760px; display:flex; flex-direction:column;">
+              <div style="flex:1; overflow-y:auto;">
+                <x-import component-from-global-scope="B2BCBDOO_533669.Header" links="{{ mNav }}" quote-count="2" hint-size="100%,64px"></x-import>
+                <div style="padding:var(--space-4); display:flex; flex-direction:column; gap:var(--space-4);">
+                  <div style="font-weight:var(--weight-black); color:var(--color-brand); font-size:var(--text-lg); letter-spacing:-0.01em;">This week's lots</div>
+                  <div style="display:flex; flex-wrap:wrap; gap:var(--space-2);">
+                    <x-import component-from-global-scope="B2BCBDOO_533669.Chip" selected="{{ true }}" count="10" hint-size="auto,34px">All</x-import>
+                    <x-import component-from-global-scope="B2BCBDOO_533669.Chip" hint-size="auto,34px">Indoor</x-import>
+                    <x-import component-from-global-scope="B2BCBDOO_533669.Chip" hint-size="auto,34px">Greenhouse</x-import>
+                    <x-import component-from-global-scope="B2BCBDOO_533669.Chip" hint-size="auto,34px">Outdoor</x-import>
+                  </div>
+                  <sc-for list="{{ mobileLots }}" as="ml" hint-placeholder-count="2">
+                    <x-import component-from-global-scope="B2BCBDOO_533669.ProductCard" name="{{ ml.name }}" tagline="{{ ml.tagline }}" category="{{ ml.category }}" stock="{{ ml.stock }}" stock-label="{{ ml.stockLabel }}" price="{{ ml.price }}" was-price="{{ ml.wasPrice }}" offer="{{ ml.offer }}" tier-hint="{{ ml.tierHint }}" hint-size="100%,420px"></x-import>
+                  </sc-for>
+                </div>
+              </div>
+            </div>
+          </div>
+          <span style="color:var(--color-ink-muted); font-size:var(--text-sm); font-weight:var(--weight-bold);">Catalogue</span>
+        </div>
+
+        <!-- FRAME 3: PRODUCT DETAIL -->
+        <div style="flex:none; display:flex; flex-direction:column; align-items:center; gap:var(--space-3);">
+          <div style="width:380px; background:var(--neutral-900); border-radius:44px; padding:12px; box-shadow:var(--shadow-lift);">
+            <div style="border-radius:33px; overflow:hidden; background:var(--color-bg-mint); height:760px; display:flex; flex-direction:column;">
+              <div style="flex:1; overflow-y:auto;">
+                <x-import component-from-global-scope="B2BCBDOO_533669.ProductModal" dc-props="{{ mModalProps }}" name="{{ mModalName }}" from-price="{{ mModalFrom }}" attrs="{{ mModalAttrs }}" description="{{ mModalDesc }}" tiers="{{ mModalTiers }}" active-tier-index="{{ mModalActive }}" qty="{{ mModalQty }}" line-subtotal="{{ mModalSubtotal }}" hint-size="100%,760px"></x-import>
+              </div>
+            </div>
+          </div>
+          <span style="color:var(--color-ink-muted); font-size:var(--text-sm); font-weight:var(--weight-bold);">Product detail</span>
+        </div>
+
+        <!-- FRAME 4: QUOTE DRAWER -->
+        <div style="flex:none; display:flex; flex-direction:column; align-items:center; gap:var(--space-3);">
+          <div style="width:380px; background:var(--neutral-900); border-radius:44px; padding:12px; box-shadow:var(--shadow-lift);">
+            <div style="border-radius:33px; overflow:hidden; background:var(--color-surface); height:760px; display:flex; flex-direction:column;">
+              <x-import component-from-global-scope="B2BCBDOO_533669.QuoteDrawer" dc-props="{{ mDrawerProps }}" items="{{ mDrawerItems }}" total="{{ mDrawerTotal }}" hint-size="100%,760px"></x-import>
+            </div>
+          </div>
+          <span style="color:var(--color-ink-muted); font-size:var(--text-sm); font-weight:var(--weight-bold);">Quote drawer</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  </sc-if>
+
+  <!-- ============ WHATSAPP FLOAT ============ -->
+  <x-import component-from-global-scope="B2BCBDOO_533669.WhatsAppFloat" fixed="{{ true }}" on-click="{{ onOpenDrawer }}" hint-size="56px,56px"></x-import>
+
+  <!-- ============ PRODUCT MODAL ============ -->
+  <sc-if value="{{ modalOpen }}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{ onCloseModal }}" style="position:fixed; inset:0; background:rgba(20,35,27,0.45); z-index:var(--z-modal); display:grid; place-items:center; padding:var(--space-5); animation:gvFade 0.2s var(--ease-out) both;">
+      <div onClick="{{ stop }}" style="width:min(860px,100%);">
+        <x-import component-from-global-scope="B2BCBDOO_533669.ProductModal"
+          name="{{ modalName }}" from-price="{{ modalFrom }}" attrs="{{ modalAttrs }}"
+          description="{{ modalDesc }}" tiers="{{ modalTiers }}" active-tier-index="{{ modalActive }}"
+          qty="{{ modalQty }}" line-subtotal="{{ modalSubtotal }}"
+          on-decrease="{{ onModalDec }}" on-increase="{{ onModalInc }}" on-add="{{ onModalAdd }}"
+          hint-size="860px,460px"></x-import>
+      </div>
+    </div>
+  </sc-if>
+
+  <!-- ============ QUOTE DRAWER ============ -->
+  <sc-if value="{{ drawerOpen }}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{ onCloseDrawer }}" style="position:fixed; inset:0; background:rgba(20,35,27,0.45); z-index:var(--z-drawer); display:flex; justify-content:flex-end; align-items:flex-start; padding:var(--space-4); animation:gvFade 0.2s var(--ease-out) both;">
+      <div onClick="{{ stop }}" style="display:flex; flex-direction:column; gap:var(--space-2); width:380px; max-height:100%;">
+        <sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+          <aside style="background:var(--color-surface); border-radius:var(--radius-modal); box-shadow:var(--shadow-lift); padding:var(--space-6); display:flex; flex-direction:column; gap:var(--space-4); align-items:center; text-align:center;">
+            <div style="width:64px; height:64px; border-radius:var(--radius-pill); background:var(--color-brand-wash); display:grid; place-items:center; font-size:var(--text-2xl);">🌿</div>
+            <h3 style="margin:0; color:var(--color-brand); font-weight:var(--weight-black);">Quote sent to WhatsApp</h3>
+            <p style="margin:0; color:var(--color-ink-muted); font-size:var(--text-sm);">Our team will confirm availability, volume pricing and shipping shortly. No card needed.</p>
+            <x-import component-from-global-scope="B2BCBDOO_533669.Badge" tone="stock-in" hint-size="auto,28px">Estimated {{ total }}</x-import>
+            <button type="button" onClick="{{ onStartNew }}" style="margin-top:var(--space-2); border:0; background:none; color:var(--color-ink-muted); cursor:pointer; font-family:var(--font-sans); font-size:var(--text-sm);">Start a new quote</button>
+          </aside>
+        </sc-if>
+        <sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+          <x-import component-from-global-scope="B2BCBDOO_533669.QuoteDrawer"
+            items="{{ drawerItems }}" total="{{ total }}"
+            on-close="{{ onCloseDrawer }}" on-change-qty="{{ onChangeQty }}" on-remove="{{ onRemove }}"
+            on-send="{{ onSend }}" on-browse="{{ onBrowse }}"
+            hint-size="380px,560px"></x-import>
+          <sc-if value="{{ canClear }}" hint-placeholder-val="{{ false }}">
+            <button type="button" onClick="{{ onClear }}" style="align-self:center; background:var(--color-surface); border:1px solid var(--color-line); color:var(--color-ink-muted); border-radius:var(--radius-pill); padding:0.5rem 1.1rem; font-family:var(--font-sans); font-size:var(--text-sm); font-weight:var(--weight-semibold); cursor:pointer;">Clear quote</button>
+          </sc-if>
+        </sc-if>
+      </div>
+    </div>
+  </sc-if>
+
+  <!-- ============ LEGAL DIALOG ============ -->
+  <sc-if value="{{ legalOpen }}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{ onCloseLegal }}" style="position:fixed; inset:0; background:rgba(20,35,27,0.45); z-index:350; display:grid; place-items:center; padding:var(--space-5); animation:gvFade 0.2s var(--ease-out) both;">
+      <div onClick="{{ stop }}" style="width:min(560px,100%);">
+        <x-import component-from-global-scope="B2BCBDOO_533669.LegalDialog" title="{{ legalTitle }}" paragraphs="{{ legalParas }}" on-close="{{ onCloseLegal }}" hint-size="560px,320px"></x-import>
+      </div>
+    </div>
+  </sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;showMobileBoard&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Storefront&quot;}, &quot;startAtGate&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: false, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Storefront&quot;}, &quot;addStepKg&quot;: {&quot;editor&quot;: &quot;int&quot;, &quot;default&quot;: 5, &quot;min&quot;: 1, &quot;max&quot;: 50, &quot;unit&quot;: &quot;kg&quot;, &quot;tsType&quot;: &quot;number&quot;, &quot;section&quot;: &quot;Storefront&quot;}}">
+class Component extends DCLogic {
+  state = {
+    entered: false,
+    left: false,
+    filter: "All",
+    inStock: false,
+    search: "",
+    saved: {},
+    items: [],
+    drawer: false,
+    sent: false,
+    modalName: null,
+    modalQty: 5,
+    legal: null,
+  };
+
+  componentDidMount() {
+    if (this.props.startAtGate) return;
+    try { if (localStorage.getItem("gv_entered") === "1") this.setState({ entered: true }); } catch (e) {}
+  }
+  componentDidUpdate(prev) {
+    if (this.props.startAtGate && !prev.startAtGate) this.setState({ entered: false, left: false });
+  }
+
+  LOTS = [
+    { name: "Harlequin \u211623", tagline: "Balanced, citrus-forward greenhouse", category: "Greenhouse", stock: "in", stockLabel: "In stock", wasNum: 420, feat: 2, tierHint: "at 10 kg + \u00B7 from \u20AC357/kg at 25 kg", colour: "deep green", smell: "citrus & pine", size: "medium-dense", take: "our everyday workhorse", desc: "Slow-dried, hand-trimmed greenhouse flower with even, mid-density buds that break down clean.", batch: "GH-0724" },
+    { name: "Gorilla Glue CBD", tagline: "Dense, resinous top-shelf indoor", category: "Indoor", stock: "low", stockLabel: "Low \u00B7 6 kg left", wasNum: 610, feat: 1, tierHint: "at 5 kg + \u00B7 premium indoor", colour: "frosted olive", smell: "pine & diesel", size: "dense, chunky", take: "the connoisseur pick", desc: "Indoor-grown flower with a heavy trichome coat. Small-batch and photographed as-is.", batch: "IN-0718" },
+    { name: "Lemon Haze", tagline: "Bright, zesty sun-grown", category: "Outdoor", stock: "in", stockLabel: "In stock", wasNum: 340, feat: 2, tierHint: "at 10 kg + \u00B7 best value per kilo", colour: "pale lime", smell: "sharp lemon", size: "airy, open", take: "best value per kilo", desc: "Sun-grown outdoor flower with a bright citrus nose. Great value in volume for pre-rolls.", batch: "OD-0705" },
+    { name: "Amnesia CBD", tagline: "Clearance lot \u2014 moving fast", category: "Greenhouse", stock: "sale", stockLabel: "Sale \u00B7 last 8 kg", wasNum: 330, feat: 2, saleUnit: 260, saleOffer: "save 21%", tierHint: "while stocks last", colour: "golden green", smell: "earthy haze", size: "medium", take: "grab it while it lasts", desc: "End-of-batch clearance. Fully tested, same documents \u2014 the last of the lot at a reduced per-kg price.", batch: "GH-0699" },
+    { name: "Purple Kush", tagline: "Sweet, earthy indoor flower", category: "Indoor", stock: "in", stockLabel: "In stock", wasNum: 620, feat: 2, tierHint: "at 10 kg +", colour: "violet-tipped", smell: "grape & soil", size: "dense", take: "a shelf favourite", desc: "Deep-toned indoor flower with violet accents and a sweet, earthy profile. Consistent across reorders.", batch: "IN-0721" },
+    { name: "Strawberry OG", tagline: "Fruity glasshouse, hand-trimmed", category: "Glasshouse", stock: "in", stockLabel: "In stock", wasNum: 440, feat: 2, tierHint: "at 10 kg +", colour: "red-hair green", smell: "ripe strawberry", size: "medium-dense", take: "crowd-pleaser", desc: "Glasshouse-grown with a fruit-forward nose and tidy trim. A dependable mid-tier all-rounder.", batch: "GL-0712" },
+    { name: "Critical Lamp", tagline: "Lamp-assisted, dense & frosty", category: "Glasshouse-Lamps", stock: "low", stockLabel: "Low \u00B7 9 kg left", wasNum: 520, feat: 1, tierHint: "at 5 kg +", colour: "bright green", smell: "sweet skunk", size: "dense", take: "indoor look, glasshouse price", desc: "Glasshouse flower finished under lamps for indoor-style density at a friendlier per-kg.", batch: "GLL-0716" },
+    { name: "Small Buds Mix", tagline: "Bulk small buds \u2014 great for pre-rolls", category: "Small Buds", stock: "in", stockLabel: "In stock", wasNum: 215, feat: 3, tierHint: "at 25 kg + \u00B7 bulk base", colour: "mixed green", smell: "mild herbal", size: "small, tight", take: "pre-roll & bulk base", desc: "Sorted small buds from across our lots. Ideal for pre-rolls and volume blends.", batch: "SB-0702" },
+    { name: "Sift Kief 60\u00B5", tagline: "Dry-sift kief, 60 micron", category: "Kief", stock: "in", stockLabel: "In stock", wasNum: 900, feat: 1, tierHint: "at 5 kg + \u00B7 for makers", colour: "pale gold", smell: "concentrated floral", size: "fine powder", take: "for makers & extractors", desc: "Dry-sift kief at 60 micron. Clean, pale and consistent \u2014 built for makers. COA per batch.", batch: "KF-0688" },
+    { name: "Machine Trim", tagline: "Clean trim, bulk only", category: "Trim", stock: "in", stockLabel: "In stock", wasNum: 110, feat: 3, tierHint: "at 25 kg + \u00B7 bulk only", colour: "green", smell: "grassy", size: "loose trim", take: "extraction feedstock", desc: "Clean, dry machine trim for extraction. Sold in bulk from 50 kg. Documents included.", batch: "TR-0690" },
+  ];
+
+  CATORDER = ["All", "Indoor", "Glasshouse-Lamps", "Glasshouse", "Greenhouse", "Outdoor", "Kief", "Small Buds", "Trim"];
+
+  LEGAL = {
+    terms: { title: "Terms of sale (B2B)", paragraphs: [
+      "Good Vibes sells CBD flower to registered businesses within the EU only. By requesting a quote you confirm you are a trade buyer aged 18 or over. This site is not an offer to consumers.",
+      "All prices are per kilogram and exclude VAT. Quotes are estimates; final pricing, availability and lead times are confirmed by our team before any order is placed. Quotes are typically held for 24 hours.",
+      "Payment is by bank transfer on proforma invoice, or on agreed net terms for approved accounts. There is no card checkout. Goods remain our property until payment is received in full.",
+      "Orders ship across the EU with a certificate of analysis and required documents for each batch. Claims for shortages or transit damage must be raised within 7 days of delivery.",
+      "This is a placeholder summary for review and is not legal advice. Governing law and full conditions to be confirmed.",
+    ] },
+    privacy: { title: "Privacy", paragraphs: [
+      "We collect only the business contact details you provide \u2014 company name, contact name, email and phone \u2014 to prepare quotes, confirm orders and arrange delivery.",
+      "We do not sell to consumers and do not process consumer data. Order and invoice records are retained as required by tax and trade regulations.",
+      "You can ask us to access, correct or delete your business contact data at any time by contacting our team.",
+      "This is a placeholder summary for review. A full privacy notice and data-controller details to be confirmed.",
+    ] },
+    compliance: { title: "Legal notice & compliance", paragraphs: [
+      "Good Vibes supplies CBD flower to registered businesses within the EU. All products comply with applicable EU regulations on hemp-derived goods.",
+      "A certificate of analysis is provided per batch, stating cannabinoid content and confirming testing. Batch codes are shown on every lot.",
+      "Nothing on this site constitutes an offer to consumers, and no therapeutic, medical or health claims are made about any product.",
+      "Trade buyers only \u00B7 18+. Wholesale prices exclude VAT.",
+    ] },
+  };
+
+  euro(n) { return "\u20AC" + Math.round(n).toLocaleString("en-US"); }
+  tierNums(base) { return [base, Math.round(base * 0.95), Math.round(base * 0.90), Math.round(base * 0.85)]; }
+  tiersFor(base) {
+    const n = this.tierNums(base);
+    const q = ["1\u20134 kg", "5\u20139 kg", "10\u201324 kg", "25 kg +"];
+    const s = ["\u2014", "save 5%", "save 10%", "save 15%"];
+    return q.map((qq, i) => ({ qty: qq, price: this.euro(n[i]), save: s[i] }));
+  }
+  unitFor(l) { return l.saleUnit != null ? l.saleUnit : this.tierNums(l.wasNum)[l.feat]; }
+  offerFor(l) { return l.saleOffer || ["", "save 5%", "save 10%", "save 15%"][l.feat]; }
+  activeTier(q) { return q >= 25 ? 3 : q >= 10 ? 2 : q >= 5 ? 1 : 0; }
+
+  scrollTo(id) {
+    const el = document.getElementById(id);
+    if (el) { const y = el.getBoundingClientRect().top + window.pageYOffset - 80; window.scrollTo({ top: y, behavior: "smooth" }); }
+  }
+  enter() { try { localStorage.setItem("gv_entered", "1"); } catch (e) {} this.setState({ entered: true, left: false }); }
+
+  addLine(lot, qty) {
+    this.setState((s) => {
+      const i = s.items.findIndex((p) => p.name === lot.name);
+      let items;
+      if (i >= 0) { items = s.items.slice(); items[i] = { name: items[i].name, unit: items[i].unit, qty: items[i].qty + qty }; }
+      else items = s.items.concat([{ name: lot.name, qty: qty, unit: lot.unit }]);
+      return { items: items };
+    });
+  }
+
+  renderVals() {
+    const S = this.state;
+    const q = S.search.trim().toLowerCase();
+    const shown = this.LOTS.filter((l) =>
+      (S.filter === "All" || l.category === S.filter) &&
+      (!S.inStock || l.stock !== "sale") &&
+      (q === "" || (l.name + " " + l.tagline + " " + l.category).toLowerCase().indexOf(q) >= 0)
+    );
+    const lots = shown.map((l, i) => {
+      const unit = this.unitFor(l);
+      const priced = Object.assign({}, l, { unit: unit });
+      return Object.assign({}, l, {
+        unit: unit,
+        price: this.euro(unit),
+        wasPrice: this.euro(l.wasNum),
+        offer: this.offerFor(l),
+        saved: !!S.saved[l.name],
+        delayS: (i * 0.06).toFixed(2) + "s",
+        onDetails: () => this.setState({ modalName: l.name, modalQty: 5 }),
+        onAdd: () => { this.addLine(priced, this.props.addStepKg || 5); this.setState({ drawer: true }); },
+        onToggleSave: () => this.setState((st) => { const sv = Object.assign({}, st.saved); sv[l.name] = !sv[l.name]; return { saved: sv }; }),
+      });
+    });
+    const cats = this.CATORDER.map((c) => ({
+      label: c,
+      count: c === "All" ? this.LOTS.length : this.LOTS.filter((l) => l.category === c).length,
+      selected: S.filter === c,
+      onClick: () => this.setState({ filter: c }),
+    }));
+
+    const mLot = S.modalName ? this.LOTS.find((l) => l.name === S.modalName) : null;
+    const modalOpen = !!mLot;
+
+    const total = S.items.reduce((a, it) => a + it.qty * it.unit, 0);
+    const drawerItems = S.items.map((it) => ({ name: it.name, qty: it.qty, unitPrice: this.euro(it.unit), lineTotal: this.euro(it.qty * it.unit) }));
+
+    const catCount = (c) => this.LOTS.filter((l) => l.category === c).length;
+    const svc = (icon, label, cat) => { const n = catCount(cat); return { icon: icon, label: label, count: n + " lot" + (n === 1 ? "" : "s") + " live", onClick: (e) => { if (e && e.preventDefault) e.preventDefault(); this.setState({ filter: cat }); this.scrollTo("catalogue"); } }; };
+    const services = [svc("\uD83C\uDF3F", "Greenhouse", "Greenhouse"), svc("\uD83D\uDCA1", "Indoor", "Indoor"), svc("\u2600\uFE0F", "Outdoor", "Outdoor"), svc("\uD83C\uDFE1", "Glasshouse", "Glasshouse"), svc("\u2728", "Kief", "Kief"), svc("\u2702\uFE0F", "Trim", "Trim")];
+
+    const disp = (l) => { const u = this.unitFor(l); return { name: l.name, tagline: l.tagline, category: l.category, stock: l.stock, stockLabel: l.stockLabel, tierHint: l.tierHint, price: this.euro(u), wasPrice: this.euro(l.wasNum), offer: this.offerFor(l) }; };
+    const d0 = this.LOTS[0], d1 = this.LOTS[1], d2 = this.LOTS[2];
+    const du0 = this.unitFor(d0), du2 = this.unitFor(d2);
+
+    const legal = S.legal ? this.LEGAL[S.legal] : null;
+
+    return {
+      // gate
+      gateOverlay: !S.entered,
+      showGate: !S.entered && !S.left,
+      showLeft: !S.entered && S.left,
+      onEnter: () => this.enter(),
+      onLeave: () => this.setState({ left: true }),
+      onReenter: () => this.setState({ left: false }),
+
+      // header / drawer open
+      quoteCount: S.items.length || null,
+      onOpenDrawer: () => this.setState({ drawer: true }),
+
+      // hero
+      heroBadge: { title: "10 lots live", sub: "updated this morning" },
+      onHero: () => this.scrollTo("catalogue"),
+      services: services,
+      onSample: () => this.setState({ drawer: true }),
+      testimonials: [
+        { quote: "Consistent quality across reorders and the COA is always ready before the truck is. Our shelves are never empty.", avatars: ["MB", "JR", "+3"], attribution: "Marc B. \u2014 CBD shop chain, Lyon" },
+        { quote: "Clear per-kg tiers and a real person on WhatsApp. We build a quote, get it confirmed, pay by transfer. Simple.", avatars: ["SK", "AV", "+2"], attribution: "Sofia K. \u2014 wholesale distributor, Berlin" },
+      ],
+
+      // catalogue
+      cats, lots,
+      inStock: S.inStock,
+      onToggleInStock: () => this.setState((st) => ({ inStock: !st.inStock })),
+      search: S.search,
+      onSearch: (e) => this.setState({ search: e.target.value }),
+      hasResults: lots.length > 0,
+      noResults: lots.length === 0,
+      onClearFilters: () => this.setState({ filter: "All", inStock: false, search: "" }),
+
+      // footer / legal triggers
+      footerColumns: [
+        { title: "Catalogue", links: ["Greenhouse", "Indoor", "Outdoor", "Glasshouse", "All lots"] },
+        { title: "Company", links: ["How it works", "Why us", "About", "Samples", "Contact"] },
+        { title: "Legal", links: ["Terms (B2B)", "Privacy", "Legal notice"] },
+      ],
+      onOpenTerms: () => this.setState({ legal: "terms" }),
+      onOpenPrivacy: () => this.setState({ legal: "privacy" }),
+      onOpenCompliance: () => this.setState({ legal: "compliance" }),
+
+      // modal
+      modalOpen,
+      modalName: mLot ? mLot.name + " \u2014 " + mLot.category : "",
+      modalFrom: mLot ? this.euro(this.unitFor(mLot)) : "",
+      modalAttrs: mLot ? [
+        { label: "Colour", value: mLot.colour },
+        { label: "Smell", value: mLot.smell },
+        { label: "Size", value: mLot.size },
+        { label: "Our take", value: mLot.take },
+      ] : [],
+      modalDesc: mLot ? "Batch " + mLot.batch + ". " + mLot.desc + " COA available for download on every order." : "",
+      modalTiers: mLot ? this.tiersFor(mLot.wasNum) : [],
+      modalActive: this.activeTier(S.modalQty),
+      modalQty: S.modalQty,
+      modalSubtotal: mLot ? this.euro(S.modalQty * this.unitFor(mLot)) : "",
+      onModalDec: () => this.setState((st) => ({ modalQty: Math.max(1, st.modalQty - 1) })),
+      onModalInc: () => this.setState((st) => ({ modalQty: st.modalQty + 1 })),
+      onModalAdd: () => { if (mLot) { this.addLine(Object.assign({}, mLot, { unit: this.unitFor(mLot) }), this.state.modalQty); this.setState({ modalName: null, drawer: true }); } },
+      onCloseModal: () => this.setState({ modalName: null }),
+
+      // drawer
+      drawerOpen: S.drawer,
+      sent: S.sent,
+      notSent: !S.sent,
+      canClear: !S.sent && S.items.length > 0,
+      drawerItems,
+      total: this.euro(total),
+      onCloseDrawer: () => this.setState({ drawer: false }),
+      onChangeQty: (i, d) => this.setState((st) => ({ items: st.items.map((it, x) => x === i ? { name: it.name, unit: it.unit, qty: Math.max(1, it.qty + d) } : it) })),
+      onRemove: (i) => this.setState((st) => ({ items: st.items.filter((_, x) => x !== i) })),
+      onSend: () => { if (this.state.items.length) this.setState({ sent: true }); },
+      onStartNew: () => this.setState({ items: [], sent: false, drawer: false }),
+      onClear: () => this.setState({ items: [] }),
+      onBrowse: () => { this.setState({ drawer: false }); this.scrollTo("catalogue"); },
+
+      // legal
+      legalOpen: !!legal,
+      legalTitle: legal ? legal.title : "",
+      legalParas: legal ? legal.paragraphs : [],
+      onCloseLegal: () => this.setState({ legal: null }),
+
+      showBoard: this.props.showMobileBoard !== false,
+      mNav: [],
+      mobileLots: [disp(d0), disp(d1)],
+      mHeroProps: { style: { gridTemplateColumns: "1fr", padding: "var(--space-6) var(--space-5)", gap: "var(--space-5)", borderRadius: "0px" } },
+      mModalProps: { style: { gridTemplateColumns: "1fr", maxWidth: "100%", borderRadius: "0px", boxShadow: "none" } },
+      mDrawerProps: { style: { width: "100%", height: "100%", borderRadius: "0px", boxShadow: "none" } },
+      mModalName: d0.name + " \u2014 " + d0.category,
+      mModalFrom: this.euro(du0),
+      mModalAttrs: [{ label: "Colour", value: d0.colour }, { label: "Smell", value: d0.smell }, { label: "Size", value: d0.size }, { label: "Our take", value: d0.take }],
+      mModalDesc: "Batch " + d0.batch + ". " + d0.desc,
+      mModalTiers: this.tiersFor(d0.wasNum),
+      mModalActive: this.activeTier(10),
+      mModalQty: 10,
+      mModalSubtotal: this.euro(10 * du0),
+      mDrawerItems: [{ name: d0.name, qty: 10, unitPrice: this.euro(du0), lineTotal: this.euro(10 * du0) }, { name: d2.name, qty: 15, unitPrice: this.euro(du2), lineTotal: this.euro(15 * du2) }],
+      mDrawerTotal: this.euro(10 * du0 + 15 * du2),
+
+      // util
+      stop: (e) => e.stopPropagation(),
+    };
+  }
+}
+</script>
+</body>
+</html>

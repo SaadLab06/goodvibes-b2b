@@ -1,0 +1,57 @@
+- generic [ref=f3e3]:
+  - banner [ref=f3e4]:
+    - generic [ref=f3e5]:
+      - link "Good Vibes" [ref=f3e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f3e7]: GV
+        - generic [ref=f3e8]: Good Vibes
+      - navigation [ref=f3e9]:
+        - link "Home" [ref=f3e10] [cursor=pointer]:
+          - /url: /
+        - link "Shop" [ref=f3e11] [cursor=pointer]:
+          - /url: /shop
+      - button "Your quote" [ref=f3e296] [cursor=pointer]
+  - generic [ref=f3e297]:
+    - generic [ref=f3e298]: 🌿
+    - heading "Quote request received" [level=2] [ref=f3e299]
+    - paragraph [ref=f3e300]: Thanks Marc Bernard. Our team will confirm availability, volume pricing and shipping shortly — no card needed.
+    - generic [ref=f3e301]:
+      - generic [ref=f3e302]: Ref GV-839497
+      - generic [ref=f3e303]: Estimated €2,745
+    - button "Back to shop" [ref=f3e304] [cursor=pointer]
+  - contentinfo [ref=f3e144]:
+    - generic [ref=f3e145]:
+      - generic [ref=f3e146]:
+        - link "Good Vibes" [ref=f3e147] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f3e148]: GV
+          - generic [ref=f3e149]: Good Vibes
+        - paragraph [ref=f3e150]: EU wholesale CBD flower, priced per kilo. Trade-only, quote-based, shipped with documents.
+      - generic [ref=f3e151]:
+        - heading "Catalogue" [level=5] [ref=f3e152]
+        - list [ref=f3e153]:
+          - listitem [ref=f3e154]:
+            - link "All lots" [ref=f3e155] [cursor=pointer]:
+              - /url: /shop
+          - listitem [ref=f3e156]:
+            - link "Greenhouse" [ref=f3e157] [cursor=pointer]:
+              - /url: /shop?cat=Greenhouse
+          - listitem [ref=f3e158]:
+            - link "Indoor" [ref=f3e159] [cursor=pointer]:
+              - /url: /shop?cat=Indoor
+          - listitem [ref=f3e160]:
+            - link "Outdoor" [ref=f3e161] [cursor=pointer]:
+              - /url: /shop?cat=Outdoor
+      - generic [ref=f3e162]:
+        - heading "Ordering" [level=5] [ref=f3e163]
+        - list [ref=f3e164]:
+          - listitem [ref=f3e165]:
+            - link "Your quote" [ref=f3e166] [cursor=pointer]:
+              - /url: /cart
+          - listitem [ref=f3e167]:
+            - link "Checkout" [ref=f3e168] [cursor=pointer]:
+              - /url: /checkout
+    - generic [ref=f3e169]:
+      - generic [ref=f3e170]: © 2026 Good Vibes. Trade buyers only · 18+.
+      - generic [ref=f3e171]: Wholesale prices excl. VAT. No consumer sales.
+  - button "Chat on WhatsApp" [ref=f3e172] [cursor=pointer]: ✆

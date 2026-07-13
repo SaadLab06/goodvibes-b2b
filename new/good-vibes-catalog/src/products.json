@@ -1,0 +1,1397 @@
+[
+  {
+    "name": "GFI *",
+    "category": "Indoor",
+    "slug": "indoor",
+    "from": "1550,00",
+    "fromNum": 1550,
+    "inStock": true,
+    "stockKg": 56,
+    "img": "https://b2b.good-vibes.info/media/products/3040681173/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/3040681173/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "195,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 195
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "1750,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 1750
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "1650,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 1650
+      },
+      {
+        "qty": "30+ kg",
+        "price": "1550,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 1550
+      }
+    ]
+  },
+  {
+    "name": "Cin X",
+    "category": "Indoor",
+    "slug": "indoor",
+    "from": "1550,00",
+    "fromNum": 1550,
+    "inStock": true,
+    "stockKg": 3.5,
+    "img": "https://b2b.good-vibes.info/media/products/2977879643/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2977879643/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "195,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 195
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "1750,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 1750
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "1650,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 1650
+      },
+      {
+        "qty": "30+ kg",
+        "price": "1550,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 1550
+      }
+    ]
+  },
+  {
+    "name": "Cosmic Cookie",
+    "category": "Indoor",
+    "slug": "indoor",
+    "from": "1550,00",
+    "fromNum": 1550,
+    "inStock": false,
+    "stockKg": 0,
+    "img": "https://b2b.good-vibes.info/media/products/2885885786/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2885885786/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "195,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 195
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "1750,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 1750
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "1650,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 1650
+      },
+      {
+        "qty": "30+ kg",
+        "price": "1550,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 1550
+      }
+    ]
+  },
+  {
+    "name": "GFI 1",
+    "category": "Indoor",
+    "slug": "indoor",
+    "from": "1550,00",
+    "fromNum": 1550,
+    "inStock": false,
+    "stockKg": 0,
+    "img": "https://b2b.good-vibes.info/media/products/2885885788/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2885885788/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "195,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 195
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "1750,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 1750
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "1650,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 1650
+      },
+      {
+        "qty": "30+ kg",
+        "price": "1550,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 1550
+      }
+    ]
+  },
+  {
+    "name": "Amnesia Hydroponic",
+    "category": "Indoor",
+    "slug": "indoor",
+    "from": "1350,00",
+    "fromNum": 1350,
+    "inStock": true,
+    "stockKg": 33.4,
+    "img": "https://b2b.good-vibes.info/media/products/2910555774/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2910555774/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "175,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 175
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "1550,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 1550
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "1450,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 1450
+      },
+      {
+        "qty": "30+ kg",
+        "price": "1350,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 1350
+      }
+    ]
+  },
+  {
+    "name": "Payton",
+    "category": "Indoor",
+    "slug": "indoor",
+    "from": "1550,00",
+    "fromNum": 1550,
+    "inStock": true,
+    "stockKg": 2,
+    "img": "https://b2b.good-vibes.info/media/products/2885908761/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2885908761/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "195,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 195
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "1750,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 1750
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "1650,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 1650
+      },
+      {
+        "qty": "30+ kg",
+        "price": "1550,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 1550
+      }
+    ]
+  },
+  {
+    "name": "Rock Candy",
+    "category": "Indoor",
+    "slug": "indoor",
+    "from": "1550,00",
+    "fromNum": 1550,
+    "inStock": false,
+    "stockKg": 0,
+    "img": "https://b2b.good-vibes.info/media/products/2885908762/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2885908762/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "195,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 195
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "1750,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 1750
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "1650,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 1650
+      },
+      {
+        "qty": "30+ kg",
+        "price": "1550,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 1550
+      }
+    ]
+  },
+  {
+    "name": "Skydweller",
+    "category": "Indoor",
+    "slug": "indoor",
+    "from": "1550,00",
+    "fromNum": 1550,
+    "inStock": false,
+    "stockKg": 0,
+    "img": "https://b2b.good-vibes.info/media/products/2885908763/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2885908763/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "195,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 195
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "1750,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 1750
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "1650,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 1650
+      },
+      {
+        "qty": "30+ kg",
+        "price": "1550,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 1550
+      }
+    ]
+  },
+  {
+    "name": "Zushi",
+    "category": "Indoor",
+    "slug": "indoor",
+    "from": "1350,00",
+    "fromNum": 1350,
+    "inStock": true,
+    "stockKg": 38.5,
+    "img": "https://b2b.good-vibes.info/media/products/2919240259/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2919240259/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "175,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 175
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "1550,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 1550
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "1450,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 1450
+      },
+      {
+        "qty": "30+ kg",
+        "price": "1350,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 1350
+      }
+    ]
+  },
+  {
+    "name": "Orange Magic",
+    "category": "Indoor",
+    "slug": "indoor",
+    "from": "1350,00",
+    "fromNum": 1350,
+    "inStock": true,
+    "stockKg": 3.2,
+    "img": "https://b2b.good-vibes.info/media/products/2920135955/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2920135955/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "175,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 175
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "1550,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 1550
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "1450,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 1450
+      },
+      {
+        "qty": "30+ kg",
+        "price": "1350,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 1350
+      }
+    ]
+  },
+  {
+    "name": "Swizzlers",
+    "category": "Indoor",
+    "slug": "indoor",
+    "from": "1550,00",
+    "fromNum": 1550,
+    "inStock": true,
+    "stockKg": 5,
+    "img": "https://b2b.good-vibes.info/media/products/2930784362/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2930784362/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "195,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 195
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "1750,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 1750
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "1650,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 1650
+      },
+      {
+        "qty": "30+ kg",
+        "price": "1550,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 1550
+      }
+    ]
+  },
+  {
+    "name": "Bubba",
+    "category": "Indoor",
+    "slug": "indoor",
+    "from": "1550,00",
+    "fromNum": 1550,
+    "inStock": true,
+    "stockKg": 2.5,
+    "img": "https://b2b.good-vibes.info/media/products/2904420082/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2904420082/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "195,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 195
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "1750,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 1750
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "1650,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 1650
+      },
+      {
+        "qty": "30+ kg",
+        "price": "1550,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 1550
+      }
+    ]
+  },
+  {
+    "name": "CBG Indoor AD",
+    "category": "Indoor",
+    "slug": "indoor",
+    "from": "1500,00",
+    "fromNum": 1500,
+    "inStock": true,
+    "stockKg": 1,
+    "img": "https://b2b.good-vibes.info/media/products/2904430465/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2904430465/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "190,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 190
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "1700,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 1700
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "1600,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 1600
+      },
+      {
+        "qty": "30+ kg",
+        "price": "1500,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 1500
+      }
+    ]
+  },
+  {
+    "name": "Mobwife",
+    "category": "Indoor",
+    "slug": "indoor",
+    "from": "1500,00",
+    "fromNum": 1500,
+    "inStock": false,
+    "stockKg": 0,
+    "img": "https://b2b.good-vibes.info/media/products/2930791517/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2930791517/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "190,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 190
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "1700,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 1700
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "1600,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 1600
+      },
+      {
+        "qty": "30+ kg",
+        "price": "1500,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 1500
+      }
+    ]
+  },
+  {
+    "name": "Mac 1",
+    "category": "Glasshouse-Lamps",
+    "slug": "glasshouse-lamps",
+    "from": "900,00",
+    "fromNum": 900,
+    "inStock": true,
+    "stockKg": 0.2,
+    "img": "https://b2b.good-vibes.info/media/products/2885870447/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2885870447/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "130,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 130
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "1100,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 1100
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "1000,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 1000
+      },
+      {
+        "qty": "30+ kg",
+        "price": "900,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 900
+      }
+    ]
+  },
+  {
+    "name": "Gelato 33",
+    "category": "Glasshouse-Lamps",
+    "slug": "glasshouse-lamps",
+    "from": "900,00",
+    "fromNum": 900,
+    "inStock": false,
+    "stockKg": 0,
+    "img": "https://b2b.good-vibes.info/media/products/2885942194/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2885942194/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "130,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 130
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "1100,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 1100
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "1000,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 1000
+      },
+      {
+        "qty": "30+ kg",
+        "price": "900,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 900
+      }
+    ]
+  },
+  {
+    "name": "Blue Gelato 41",
+    "category": "Glasshouse",
+    "slug": "glasshouse",
+    "from": "750,00",
+    "fromNum": 750,
+    "inStock": true,
+    "stockKg": 0.7,
+    "img": "https://b2b.good-vibes.info/media/products/2885870437/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2885870437/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "115,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 115
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "950,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 950
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "850,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 850
+      },
+      {
+        "qty": "30+ kg",
+        "price": "750,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 750
+      }
+    ]
+  },
+  {
+    "name": "SSSC",
+    "category": "Greenhouse",
+    "slug": "greenhouse",
+    "from": "750,00",
+    "fromNum": 750,
+    "inStock": false,
+    "stockKg": 0,
+    "img": "https://b2b.good-vibes.info/media/products/2896901526/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2896901526/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "115,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 115
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "950,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 950
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "850,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 850
+      },
+      {
+        "qty": "30+ kg",
+        "price": "750,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 750
+      }
+    ]
+  },
+  {
+    "name": "White Widow",
+    "category": "Greenhouse",
+    "slug": "greenhouse",
+    "from": "800,00",
+    "fromNum": 800,
+    "inStock": true,
+    "stockKg": 2.4,
+    "img": "https://b2b.good-vibes.info/media/products/2885870438/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2885870438/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "120,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 120
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "1000,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 1000
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "900,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 900
+      },
+      {
+        "qty": "30+ kg",
+        "price": "800,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 800
+      }
+    ]
+  },
+  {
+    "name": "Green Crack",
+    "category": "Greenhouse",
+    "slug": "greenhouse",
+    "from": "450,00",
+    "fromNum": 450,
+    "inStock": true,
+    "stockKg": 22.6,
+    "img": "https://b2b.good-vibes.info/media/products/2921770210/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2921770210/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "85,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 85
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "650,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 650
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "550,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 550
+      },
+      {
+        "qty": "30+ kg",
+        "price": "450,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 450
+      }
+    ]
+  },
+  {
+    "name": "Lifter L.",
+    "category": "Outdoor",
+    "slug": "outdoor",
+    "from": "475,00",
+    "fromNum": 475,
+    "inStock": true,
+    "stockKg": 35,
+    "img": "https://b2b.good-vibes.info/media/products/2885908764/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2885908764/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "88,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 88
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "675,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 675
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "575,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 575
+      },
+      {
+        "qty": "30+ kg",
+        "price": "475,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 475
+      }
+    ]
+  },
+  {
+    "name": "CBG",
+    "category": "Outdoor",
+    "slug": "outdoor",
+    "from": "350,00",
+    "fromNum": 350,
+    "inStock": true,
+    "stockKg": 100,
+    "img": "https://b2b.good-vibes.info/media/products/2885908972/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2885908972/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "75,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 75
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "550,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 550
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "450,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 450
+      },
+      {
+        "qty": "30+ kg",
+        "price": "350,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 350
+      }
+    ]
+  },
+  {
+    "name": "USA Kief CBG",
+    "category": "Kief",
+    "slug": "kief",
+    "from": "170,00",
+    "fromNum": 170,
+    "inStock": true,
+    "stockKg": 5,
+    "img": "https://b2b.good-vibes.info/media/products/3033311609/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/3033311609/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "57,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 57
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "370,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 370
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "270,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 270
+      },
+      {
+        "qty": "30+ kg",
+        "price": "170,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 170
+      }
+    ]
+  },
+  {
+    "name": "USA Kief CBD 2",
+    "category": "Kief",
+    "slug": "kief",
+    "from": "170,00",
+    "fromNum": 170,
+    "inStock": true,
+    "stockKg": 10,
+    "img": "https://b2b.good-vibes.info/media/products/3036534109/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/3036534109/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "57,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 57
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "370,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 370
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "270,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 270
+      },
+      {
+        "qty": "30+ kg",
+        "price": "170,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 170
+      }
+    ]
+  },
+  {
+    "name": "USA Kief CBD 1",
+    "category": "Kief",
+    "slug": "kief",
+    "from": "170,00",
+    "fromNum": 170,
+    "inStock": true,
+    "stockKg": 10,
+    "img": "https://b2b.good-vibes.info/media/products/2927686257/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2927686257/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "57,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 57
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "370,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 370
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "270,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 270
+      },
+      {
+        "qty": "30+ kg",
+        "price": "170,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 170
+      }
+    ]
+  },
+  {
+    "name": "Small CBG",
+    "category": "Small Buds",
+    "slug": "small-buds",
+    "from": "350,00",
+    "fromNum": 350,
+    "inStock": true,
+    "stockKg": 120,
+    "img": "https://b2b.good-vibes.info/media/products/3040683801/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/3040683801/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "75,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 75
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "550,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 550
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "450,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 450
+      },
+      {
+        "qty": "30+ kg",
+        "price": "350,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 350
+      }
+    ]
+  },
+  {
+    "name": "Small Blueberry",
+    "category": "Small Buds",
+    "slug": "small-buds",
+    "from": "250,00",
+    "fromNum": 250,
+    "inStock": true,
+    "stockKg": 42,
+    "img": "https://b2b.good-vibes.info/media/products/3033382586/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/3033382586/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "65,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 65
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "450,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 450
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "350,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 350
+      },
+      {
+        "qty": "30+ kg",
+        "price": "250,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 250
+      }
+    ]
+  },
+  {
+    "name": "Small Sour Diesel",
+    "category": "Small Buds",
+    "slug": "small-buds",
+    "from": "300,00",
+    "fromNum": 300,
+    "inStock": true,
+    "stockKg": 21,
+    "img": "https://b2b.good-vibes.info/media/products/2885908973/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2885908973/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "70,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 70
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "500,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 500
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "400,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 400
+      },
+      {
+        "qty": "30+ kg",
+        "price": "300,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 300
+      }
+    ]
+  },
+  {
+    "name": "Small Special Queen",
+    "category": "Small Buds",
+    "slug": "small-buds",
+    "from": "300,00",
+    "fromNum": 300,
+    "inStock": true,
+    "stockKg": 7.8,
+    "img": "https://b2b.good-vibes.info/media/products/2885908974/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2885908974/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "70,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 70
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "500,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 500
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "400,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 400
+      },
+      {
+        "qty": "30+ kg",
+        "price": "300,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 300
+      }
+    ]
+  },
+  {
+    "name": "Small Runtz",
+    "category": "Small Buds",
+    "slug": "small-buds",
+    "from": "300,00",
+    "fromNum": 300,
+    "inStock": false,
+    "stockKg": 0,
+    "img": "https://b2b.good-vibes.info/media/products/2885908975/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2885908975/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "70,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 70
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "500,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 500
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "400,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 400
+      },
+      {
+        "qty": "30+ kg",
+        "price": "300,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 300
+      }
+    ]
+  },
+  {
+    "name": "Trim",
+    "category": "Trim",
+    "slug": "trim",
+    "from": "100,00",
+    "fromNum": 100,
+    "inStock": true,
+    "stockKg": 11,
+    "img": "https://b2b.good-vibes.info/media/products/2904400204/poster.jpg",
+    "video": "https://b2b.good-vibes.info/media/products/2904400204/video.mp4",
+    "tiers": [
+      {
+        "qty": "100 g",
+        "price": "50,00",
+        "unit": "",
+        "min": 0.1,
+        "max": 0.9,
+        "value": 50
+      },
+      {
+        "qty": "1 – 9 kg",
+        "price": "300,00",
+        "unit": "/kg",
+        "min": 1,
+        "max": 9,
+        "value": 300
+      },
+      {
+        "qty": "10 – 29 kg",
+        "price": "200,00",
+        "unit": "/kg",
+        "min": 10,
+        "max": 29,
+        "value": 200
+      },
+      {
+        "qty": "30+ kg",
+        "price": "100,00",
+        "unit": "/kg",
+        "min": 30,
+        "max": null,
+        "value": 100
+      }
+    ]
+  }
+]

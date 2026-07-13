@@ -1,0 +1,219 @@
+- generic [ref=f5e3]:
+  - banner [ref=f5e4]:
+    - generic [ref=f5e5]:
+      - link "Good Vibes" [ref=f5e6] [cursor=pointer]:
+        - /url: /
+        - img [ref=f5e8]
+        - generic [ref=f5e10]: Good Vibes
+      - navigation [ref=f5e11]:
+        - link "Accueil" [ref=f5e12] [cursor=pointer]:
+          - /url: /
+        - link "Boutique" [ref=f5e13] [cursor=pointer]:
+          - /url: /shop
+      - button "Votre devis" [ref=f5e15] [cursor=pointer]:
+        - img [ref=f5e16]
+        - generic [ref=f5e18]: Votre devis
+  - generic [ref=f5e20]:
+    - navigation "Fil d'Ariane" [ref=f5e21]:
+      - link "Accueil" [ref=f5e22] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f5e23]: /
+      - link "Boutique" [ref=f5e24] [cursor=pointer]:
+        - /url: /shop
+      - generic [ref=f5e25]: /
+      - generic [ref=f5e26]: Gorilla Glue CBD
+    - generic [ref=f5e27]:
+      - img "Gorilla Glue CBD, fleur CBD" [ref=f5e30]
+      - generic [ref=f5e35]:
+        - generic [ref=f5e36]: Indoor
+        - generic [ref=f5e37]:
+          - heading "Gorilla Glue CBD" [level=1] [ref=f5e38]
+          - paragraph [ref=f5e39]: Indoor top-shelf, dense et résineux
+        - generic [ref=f5e40]:
+          - img "5 étoiles sur 5" [ref=f5e41]:
+            - img [ref=f5e42]
+            - img [ref=f5e44]
+            - img [ref=f5e46]
+            - img [ref=f5e48]
+            - img [ref=f5e50]
+          - generic [ref=f5e52]: Lot noté et vérifié en interne
+        - paragraph [ref=f5e53]: Fleur cultivée en indoor, couverte d’une épaisse couche de trichomes. Petite série, photographiée telle quelle.
+        - generic [ref=f5e54]:
+          - generic [ref=f5e55]: €549/kg HT
+          - generic [ref=f5e56]: €610
+          - generic [ref=f5e57]: −10 %
+          - generic [ref=f5e59]: Stock faible · 6 kg restants
+        - generic [ref=f5e60]:
+          - generic [ref=f5e61]:
+            - button "Diminuer" [ref=f5e62] [cursor=pointer]: −
+            - generic [ref=f5e63]: 5 kg
+            - button "Augmenter" [ref=f5e64] [cursor=pointer]: +
+          - generic [ref=f5e65]:
+            - generic [ref=f5e66]: €2,745
+            - text: sous-total HT
+        - table [ref=f5e67]:
+          - rowgroup [ref=f5e68]:
+            - row "Quantité Prix / kg Remise" [ref=f5e69]:
+              - columnheader "Quantité" [ref=f5e70]
+              - columnheader "Prix / kg" [ref=f5e71]
+              - columnheader "Remise" [ref=f5e72]
+          - rowgroup [ref=f5e73]:
+            - row "1–4 kg €610 —" [ref=f5e74]:
+              - cell "1–4 kg" [ref=f5e75]
+              - cell "€610" [ref=f5e76]
+              - cell "—" [ref=f5e77]
+            - row "5–9 kg €580 save 5%" [ref=f5e78]:
+              - cell "5–9 kg" [ref=f5e79]
+              - cell "€580" [ref=f5e80]
+              - cell "save 5%" [ref=f5e81]
+            - row "10–24 kg €549 save 10%" [ref=f5e82]:
+              - cell "10–24 kg" [ref=f5e83]
+              - cell "€549" [ref=f5e84]
+              - cell "save 10%" [ref=f5e85]
+            - row "25 kg + €519 save 15%" [ref=f5e86]:
+              - cell "25 kg +" [ref=f5e87]
+              - cell "€519" [ref=f5e88]
+              - cell "save 15%" [ref=f5e89]
+        - generic [ref=f5e90]:
+          - button "Ajouter au devis" [ref=f5e91] [cursor=pointer]
+          - button "Voir le panier" [ref=f5e92] [cursor=pointer]
+        - generic [ref=f5e93]:
+          - generic [ref=f5e94]:
+            - img [ref=f5e95]
+            - generic [ref=f5e97]: COA par lot
+          - generic [ref=f5e98]:
+            - img [ref=f5e99]
+            - generic [ref=f5e101]: Conforme UE < 0,3 % THC
+          - generic [ref=f5e102]:
+            - img [ref=f5e103]
+            - generic [ref=f5e105]: Expédition 48 h
+          - generic [ref=f5e106]:
+            - img [ref=f5e107]
+            - generic [ref=f5e109]: Panachage libre
+        - generic [ref=f5e110]:
+          - generic [ref=f5e111]:
+            - button "Détails du lot" [expanded] [ref=f5e112] [cursor=pointer]:
+              - generic [ref=f5e113]: Détails du lot
+              - img [ref=f5e114]
+            - generic [ref=f5e117]:
+              - paragraph [ref=f5e118]: Fleur cultivée en indoor, couverte d’une épaisse couche de trichomes. Petite série, photographiée telle quelle.
+              - generic [ref=f5e119]:
+                - term [ref=f5e120]: Couleur
+                - definition [ref=f5e121]: olive givré
+                - term [ref=f5e122]: Odeur
+                - definition [ref=f5e123]: pin & diesel
+                - term [ref=f5e124]: Calibre
+                - definition [ref=f5e125]: dense, massive
+                - term [ref=f5e126]: Notre avis
+                - definition [ref=f5e127]: le choix des connaisseurs
+              - paragraph [ref=f5e128]: Lot IN-0718
+          - generic [ref=f5e129]:
+            - button "Analyse (COA)" [ref=f5e130] [cursor=pointer]:
+              - generic [ref=f5e131]: Analyse (COA)
+              - img [ref=f5e132]
+            - paragraph [ref=f5e135]: Un certificat d'analyse indépendant (COA) est joint à chaque commande pour ce lot exact. Il confirme la teneur en cannabinoides, l'absence de pesticides et la conformité aux normes européennes (THC < 0,3 %). Disponible en téléchargement depuis votre espace client après validation de la commande.
+          - generic [ref=f5e136]:
+            - button "Utilisation et conservation" [ref=f5e137] [cursor=pointer]:
+              - generic [ref=f5e138]: Utilisation et conservation
+              - img [ref=f5e139]
+            - paragraph [ref=f5e142]: Produit réservé aux professionnels du secteur CBD (revendeurs, transformateurs, marques). Conserver à l'abri de la lumière et de l'humidité, entre 15 et 20 degrés. Une fois le conditionnement ouvert, consommer de préférence dans les 6 mois pour préserver les arômes et les taux.
+          - generic [ref=f5e143]:
+            - button "Livraison et documents" [ref=f5e144] [cursor=pointer]:
+              - generic [ref=f5e145]: Livraison et documents
+              - img [ref=f5e146]
+            - paragraph [ref=f5e149]: Expédition sous 48 h ouvrées depuis nos entrepôts européens. Documents d'export disponibles sur demande. Le panachage de lots est possible pour toute commande de palier équivalent. Tous les prix sont indiqués hors taxes (HT).
+    - generic [ref=f5e150]:
+      - generic [ref=f5e151]:
+        - text: Autres lots de la ferme
+        - heading "Vous aimerez aussi" [level=2] [ref=f5e152]
+      - generic [ref=f5e153]:
+        - article [ref=f5e154]:
+          - generic [ref=f5e155]:
+            - img "Harlequin №23, fleur CBD" [ref=f5e156]
+            - generic [ref=f5e158]: Greenhouse
+            - generic [ref=f5e160]: En stock
+            - button "Lire la vidéo du lot" [ref=f5e161] [cursor=pointer]: ▶
+          - generic [ref=f5e162]:
+            - heading "Harlequin №23" [level=3] [ref=f5e163]
+            - paragraph [ref=f5e164]: Équilibré, greenhouse aux notes d’agrumes
+            - generic [ref=f5e165]:
+              - generic [ref=f5e166]: €378 / kg
+              - generic [ref=f5e167]: €420
+              - generic [ref=f5e168]: −10 %
+            - paragraph [ref=f5e169]: dès 10 kg · à partir de 357 €/kg dès 25 kg
+            - generic [ref=f5e170]:
+              - button "Détails" [ref=f5e171] [cursor=pointer]
+              - button "Ajouter au devis" [ref=f5e172] [cursor=pointer]
+        - article [ref=f5e173]:
+          - generic [ref=f5e174]:
+            - img "Lemon Haze, fleur CBD" [ref=f5e175]
+            - generic [ref=f5e177]: Outdoor
+            - generic [ref=f5e179]: En stock
+            - button "Lire la vidéo du lot" [ref=f5e180] [cursor=pointer]: ▶
+          - generic [ref=f5e181]:
+            - heading "Lemon Haze" [level=3] [ref=f5e182]
+            - paragraph [ref=f5e183]: Outdoor lumineux et zesté
+            - generic [ref=f5e184]:
+              - generic [ref=f5e185]: €306 / kg
+              - generic [ref=f5e186]: €340
+              - generic [ref=f5e187]: −10 %
+            - paragraph [ref=f5e188]: dès 10 kg · le meilleur rapport au kilo
+            - generic [ref=f5e189]:
+              - button "Détails" [ref=f5e190] [cursor=pointer]
+              - button "Ajouter au devis" [ref=f5e191] [cursor=pointer]
+        - article [ref=f5e192]:
+          - generic [ref=f5e193]:
+            - img "Amnesia CBD, fleur CBD" [ref=f5e194]
+            - generic [ref=f5e196]: Greenhouse
+            - generic [ref=f5e198]: Promo · 8 derniers kg
+            - button "Lire la vidéo du lot" [ref=f5e199] [cursor=pointer]: ▶
+          - generic [ref=f5e200]:
+            - heading "Amnesia CBD" [level=3] [ref=f5e201]
+            - paragraph [ref=f5e202]: Lot de déstockage — part vite
+            - generic [ref=f5e203]:
+              - generic [ref=f5e204]: €260 / kg
+              - generic [ref=f5e205]: €330
+              - generic [ref=f5e206]: −21 %
+            - paragraph [ref=f5e207]: jusqu’à épuisement des stocks
+            - generic [ref=f5e208]:
+              - button "Détails" [ref=f5e209] [cursor=pointer]
+              - button "Ajouter au devis" [ref=f5e210] [cursor=pointer]
+  - contentinfo [ref=f5e211]:
+    - generic [ref=f5e212]:
+      - generic [ref=f5e213]:
+        - link "Good Vibes" [ref=f5e214] [cursor=pointer]:
+          - /url: /
+          - img [ref=f5e216]
+          - generic [ref=f5e218]: Good Vibes
+        - generic [ref=f5e219]:
+          - link "WhatsApp" [ref=f5e220] [cursor=pointer]:
+            - /url: https://wa.me/33600000000
+            - img [ref=f5e221]
+          - link "Instagram" [ref=f5e223] [cursor=pointer]:
+            - /url: https://instagram.com
+            - img [ref=f5e224]
+          - link "E-mail" [ref=f5e226] [cursor=pointer]:
+            - /url: mailto:pro@goodvibes.eu
+            - img [ref=f5e227]
+      - generic [ref=f5e230]:
+        - generic [ref=f5e231]:
+          - paragraph [ref=f5e232]: © 2026 Good Vibes
+          - paragraph [ref=f5e233]: Réservé aux professionnels · 18+ · Prix de gros HT
+        - generic [ref=f5e234]:
+          - generic [ref=f5e235]:
+            - link "Accueil" [ref=f5e236] [cursor=pointer]:
+              - /url: /
+            - link "Boutique" [ref=f5e237] [cursor=pointer]:
+              - /url: /shop
+            - link "Votre devis" [ref=f5e238] [cursor=pointer]:
+              - /url: /cart
+            - link "Finaliser le devis" [ref=f5e239] [cursor=pointer]:
+              - /url: /checkout
+          - generic [ref=f5e240]:
+            - link "Mentions légales" [ref=f5e241] [cursor=pointer]:
+              - /url: /shop
+            - link "Confidentialité" [ref=f5e242] [cursor=pointer]:
+              - /url: /shop
+            - link "CGV" [ref=f5e243] [cursor=pointer]:
+              - /url: /shop
+  - button "Discuter sur WhatsApp" [ref=f5e244] [cursor=pointer]: ✆

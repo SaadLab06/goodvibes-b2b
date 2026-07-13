@@ -1,0 +1,282 @@
+- generic [ref=f4e3]:
+  - banner [ref=f4e4]:
+    - generic [ref=f4e5]:
+      - link "Good Vibes" [ref=f4e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f4e7]: GV
+        - generic [ref=f4e8]: Good Vibes
+      - navigation [ref=f4e9]:
+        - link "Home" [ref=f4e10] [cursor=pointer]:
+          - /url: /
+        - link "Shop" [ref=f4e11] [cursor=pointer]:
+          - /url: /shop
+      - button "Your quote" [ref=f4e12] [cursor=pointer]
+  - generic [ref=f4e14]:
+    - generic [ref=f4e15]:
+      - text: The catalogue
+      - heading "Every live lot, priced per kilo" [level=2] [ref=f4e16]
+    - generic [ref=f4e17]:
+      - complementary [ref=f4e18]:
+        - generic [ref=f4e19]:
+          - heading "Category" [level=3] [ref=f4e20]
+          - generic [ref=f4e21]:
+            - button "All 10" [ref=f4e22] [cursor=pointer]:
+              - text: All
+              - generic [ref=f4e23]: "10"
+            - button "Indoor 2" [ref=f4e24] [cursor=pointer]:
+              - text: Indoor
+              - generic [ref=f4e25]: "2"
+            - button "Glasshouse-Lamps 1" [ref=f4e26] [cursor=pointer]:
+              - text: Glasshouse-Lamps
+              - generic [ref=f4e27]: "1"
+            - button "Glasshouse 1" [ref=f4e28] [cursor=pointer]:
+              - text: Glasshouse
+              - generic [ref=f4e29]: "1"
+            - button "Greenhouse 2" [ref=f4e30] [cursor=pointer]:
+              - text: Greenhouse
+              - generic [ref=f4e31]: "2"
+            - button "Outdoor 1" [ref=f4e32] [cursor=pointer]:
+              - text: Outdoor
+              - generic [ref=f4e33]: "1"
+            - button "Kief 1" [ref=f4e34] [cursor=pointer]:
+              - text: Kief
+              - generic [ref=f4e35]: "1"
+            - button "Small Buds 1" [ref=f4e36] [cursor=pointer]:
+              - text: Small Buds
+              - generic [ref=f4e37]: "1"
+            - button "Trim 1" [ref=f4e38] [cursor=pointer]:
+              - text: Trim
+              - generic [ref=f4e39]: "1"
+        - generic [ref=f4e40] [cursor=pointer]:
+          - switch [ref=f4e41]
+          - text: Hide sale lots
+        - generic [ref=f4e43]:
+          - heading "Sort" [level=3] [ref=f4e44]
+          - combobox "Sort lots" [ref=f4e45] [cursor=pointer]:
+            - option "Featured" [selected]
+            - 'option "Price: low to high"'
+            - 'option "Price: high to low"'
+            - option "Name A–Z"
+      - generic [ref=f4e46]:
+        - generic [ref=f4e47]:
+          - generic [ref=f4e48]:
+            - generic [ref=f4e49]: 🔍
+            - searchbox "Search lots…" [ref=f4e50]
+          - generic [ref=f4e51]: 10 lots
+        - generic [ref=f4e52]:
+          - article [ref=f4e53]:
+            - generic [ref=f4e54]:
+              - generic [ref=f4e55]: 🌿
+              - generic [ref=f4e57]: Greenhouse
+              - generic [ref=f4e59]: In stock
+              - button "Play lot video" [ref=f4e60] [cursor=pointer]: ▶
+              - button "Save to wishlist" [ref=f4e61] [cursor=pointer]: ♥
+            - generic [ref=f4e62]:
+              - heading "Harlequin №23" [level=3] [ref=f4e63]
+              - paragraph [ref=f4e64]: Balanced, citrus-forward greenhouse
+              - generic [ref=f4e65]:
+                - generic [ref=f4e66]: €378 / kg
+                - generic [ref=f4e67]: €420
+                - generic [ref=f4e68]: save 10%
+              - paragraph [ref=f4e69]: at 10 kg + · from €357/kg at 25 kg
+              - generic [ref=f4e70]:
+                - button "Details" [ref=f4e71] [cursor=pointer]
+                - button "Add to quote" [ref=f4e72] [cursor=pointer]
+          - article [ref=f4e73]:
+            - generic [ref=f4e74]:
+              - generic [ref=f4e75]: 💡
+              - generic [ref=f4e77]: Indoor
+              - generic [ref=f4e79]: Low · 6 kg left
+              - button "Play lot video" [ref=f4e80] [cursor=pointer]: ▶
+              - button "Save to wishlist" [ref=f4e81] [cursor=pointer]: ♥
+            - generic [ref=f4e82]:
+              - heading "Gorilla Glue CBD" [level=3] [ref=f4e83]
+              - paragraph [ref=f4e84]: Dense, resinous top-shelf indoor
+              - generic [ref=f4e85]:
+                - generic [ref=f4e86]: €549 / kg
+                - generic [ref=f4e87]: €610
+                - generic [ref=f4e88]: save 10%
+              - paragraph [ref=f4e89]: at 5 kg + · premium indoor
+              - generic [ref=f4e90]:
+                - button "Details" [ref=f4e91] [cursor=pointer]
+                - button "Add to quote" [ref=f4e92] [cursor=pointer]
+          - article [ref=f4e93]:
+            - generic [ref=f4e94]:
+              - generic [ref=f4e95]: ☀️
+              - generic [ref=f4e97]: Outdoor
+              - generic [ref=f4e99]: In stock
+              - button "Play lot video" [ref=f4e100] [cursor=pointer]: ▶
+              - button "Save to wishlist" [ref=f4e101] [cursor=pointer]: ♥
+            - generic [ref=f4e102]:
+              - heading "Lemon Haze" [level=3] [ref=f4e103]
+              - paragraph [ref=f4e104]: Bright, zesty sun-grown
+              - generic [ref=f4e105]:
+                - generic [ref=f4e106]: €306 / kg
+                - generic [ref=f4e107]: €340
+                - generic [ref=f4e108]: save 10%
+              - paragraph [ref=f4e109]: at 10 kg + · best value per kilo
+              - generic [ref=f4e110]:
+                - button "Details" [ref=f4e111] [cursor=pointer]
+                - button "Add to quote" [ref=f4e112] [cursor=pointer]
+          - article [ref=f4e113]:
+            - generic [ref=f4e114]:
+              - generic [ref=f4e115]: 🌿
+              - generic [ref=f4e117]: Greenhouse
+              - generic [ref=f4e119]: Sale · last 8 kg
+              - button "Play lot video" [ref=f4e120] [cursor=pointer]: ▶
+              - button "Save to wishlist" [ref=f4e121] [cursor=pointer]: ♥
+            - generic [ref=f4e122]:
+              - heading "Amnesia CBD" [level=3] [ref=f4e123]
+              - paragraph [ref=f4e124]: Clearance lot — moving fast
+              - generic [ref=f4e125]:
+                - generic [ref=f4e126]: €260 / kg
+                - generic [ref=f4e127]: €330
+                - generic [ref=f4e128]: save 21%
+              - paragraph [ref=f4e129]: while stocks last
+              - generic [ref=f4e130]:
+                - button "Details" [ref=f4e131] [cursor=pointer]
+                - button "Add to quote" [ref=f4e132] [cursor=pointer]
+          - article [ref=f4e133]:
+            - generic [ref=f4e134]:
+              - generic [ref=f4e135]: 💡
+              - generic [ref=f4e137]: Indoor
+              - generic [ref=f4e139]: In stock
+              - button "Play lot video" [ref=f4e140] [cursor=pointer]: ▶
+              - button "Save to wishlist" [ref=f4e141] [cursor=pointer]: ♥
+            - generic [ref=f4e142]:
+              - heading "Purple Kush" [level=3] [ref=f4e143]
+              - paragraph [ref=f4e144]: Sweet, earthy indoor flower
+              - generic [ref=f4e145]:
+                - generic [ref=f4e146]: €558 / kg
+                - generic [ref=f4e147]: €620
+                - generic [ref=f4e148]: save 10%
+              - paragraph [ref=f4e149]: at 10 kg +
+              - generic [ref=f4e150]:
+                - button "Details" [ref=f4e151] [cursor=pointer]
+                - button "Add to quote" [ref=f4e152] [cursor=pointer]
+          - article [ref=f4e153]:
+            - generic [ref=f4e154]:
+              - generic [ref=f4e155]: 🏡
+              - generic [ref=f4e157]: Glasshouse
+              - generic [ref=f4e159]: In stock
+              - button "Play lot video" [ref=f4e160] [cursor=pointer]: ▶
+              - button "Save to wishlist" [ref=f4e161] [cursor=pointer]: ♥
+            - generic [ref=f4e162]:
+              - heading "Strawberry OG" [level=3] [ref=f4e163]
+              - paragraph [ref=f4e164]: Fruity glasshouse, hand-trimmed
+              - generic [ref=f4e165]:
+                - generic [ref=f4e166]: €396 / kg
+                - generic [ref=f4e167]: €440
+                - generic [ref=f4e168]: save 10%
+              - paragraph [ref=f4e169]: at 10 kg +
+              - generic [ref=f4e170]:
+                - button "Details" [ref=f4e171] [cursor=pointer]
+                - button "Add to quote" [ref=f4e172] [cursor=pointer]
+          - article [ref=f4e173]:
+            - generic [ref=f4e174]:
+              - generic [ref=f4e175]: 🔆
+              - generic [ref=f4e177]: Glasshouse-Lamps
+              - generic [ref=f4e179]: Low · 9 kg left
+              - button "Play lot video" [ref=f4e180] [cursor=pointer]: ▶
+              - button "Save to wishlist" [ref=f4e181] [cursor=pointer]: ♥
+            - generic [ref=f4e182]:
+              - heading "Critical Lamp" [level=3] [ref=f4e183]
+              - paragraph [ref=f4e184]: Lamp-assisted, dense & frosty
+              - generic [ref=f4e185]:
+                - generic [ref=f4e186]: €468 / kg
+                - generic [ref=f4e187]: €520
+                - generic [ref=f4e188]: save 10%
+              - paragraph [ref=f4e189]: at 5 kg +
+              - generic [ref=f4e190]:
+                - button "Details" [ref=f4e191] [cursor=pointer]
+                - button "Add to quote" [ref=f4e192] [cursor=pointer]
+          - article [ref=f4e193]:
+            - generic [ref=f4e194]:
+              - generic [ref=f4e195]: 🌱
+              - generic [ref=f4e197]: Small Buds
+              - generic [ref=f4e199]: In stock
+              - button "Play lot video" [ref=f4e200] [cursor=pointer]: ▶
+              - button "Save to wishlist" [ref=f4e201] [cursor=pointer]: ♥
+            - generic [ref=f4e202]:
+              - heading "Small Buds Mix" [level=3] [ref=f4e203]
+              - paragraph [ref=f4e204]: Bulk small buds — great for pre-rolls
+              - generic [ref=f4e205]:
+                - generic [ref=f4e206]: €194 / kg
+                - generic [ref=f4e207]: €215
+                - generic [ref=f4e208]: save 10%
+              - paragraph [ref=f4e209]: at 25 kg + · bulk base
+              - generic [ref=f4e210]:
+                - button "Details" [ref=f4e211] [cursor=pointer]
+                - button "Add to quote" [ref=f4e212] [cursor=pointer]
+          - article [ref=f4e213]:
+            - generic [ref=f4e214]:
+              - generic [ref=f4e215]: ✨
+              - generic [ref=f4e217]: Kief
+              - generic [ref=f4e219]: In stock
+              - button "Play lot video" [ref=f4e220] [cursor=pointer]: ▶
+              - button "Save to wishlist" [ref=f4e221] [cursor=pointer]: ♥
+            - generic [ref=f4e222]:
+              - heading "Sift Kief 60µ" [level=3] [ref=f4e223]
+              - paragraph [ref=f4e224]: Dry-sift kief, 60 micron
+              - generic [ref=f4e225]:
+                - generic [ref=f4e226]: €810 / kg
+                - generic [ref=f4e227]: €900
+                - generic [ref=f4e228]: save 10%
+              - paragraph [ref=f4e229]: at 5 kg + · for makers
+              - generic [ref=f4e230]:
+                - button "Details" [ref=f4e231] [cursor=pointer]
+                - button "Add to quote" [ref=f4e232] [cursor=pointer]
+          - article [ref=f4e233]:
+            - generic [ref=f4e234]:
+              - generic [ref=f4e235]: ✂️
+              - generic [ref=f4e237]: Trim
+              - generic [ref=f4e239]: In stock
+              - button "Play lot video" [ref=f4e240] [cursor=pointer]: ▶
+              - button "Save to wishlist" [ref=f4e241] [cursor=pointer]: ♥
+            - generic [ref=f4e242]:
+              - heading "Machine Trim" [level=3] [ref=f4e243]
+              - paragraph [ref=f4e244]: Clean trim, bulk only
+              - generic [ref=f4e245]:
+                - generic [ref=f4e246]: €99 / kg
+                - generic [ref=f4e247]: €110
+                - generic [ref=f4e248]: save 10%
+              - paragraph [ref=f4e249]: at 25 kg + · bulk only
+              - generic [ref=f4e250]:
+                - button "Details" [ref=f4e251] [cursor=pointer]
+                - button "Add to quote" [ref=f4e252] [cursor=pointer]
+  - contentinfo [ref=f4e254]:
+    - generic [ref=f4e255]:
+      - generic [ref=f4e256]:
+        - link "Good Vibes" [ref=f4e257] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f4e258]: GV
+          - generic [ref=f4e259]: Good Vibes
+        - paragraph [ref=f4e260]: EU wholesale CBD flower, priced per kilo. Trade-only, quote-based, shipped with documents.
+      - generic [ref=f4e261]:
+        - heading "Catalogue" [level=5] [ref=f4e262]
+        - list [ref=f4e263]:
+          - listitem [ref=f4e264]:
+            - link "All lots" [ref=f4e265] [cursor=pointer]:
+              - /url: /shop
+          - listitem [ref=f4e266]:
+            - link "Greenhouse" [ref=f4e267] [cursor=pointer]:
+              - /url: /shop?cat=Greenhouse
+          - listitem [ref=f4e268]:
+            - link "Indoor" [ref=f4e269] [cursor=pointer]:
+              - /url: /shop?cat=Indoor
+          - listitem [ref=f4e270]:
+            - link "Outdoor" [ref=f4e271] [cursor=pointer]:
+              - /url: /shop?cat=Outdoor
+      - generic [ref=f4e272]:
+        - heading "Ordering" [level=5] [ref=f4e273]
+        - list [ref=f4e274]:
+          - listitem [ref=f4e275]:
+            - link "Your quote" [ref=f4e276] [cursor=pointer]:
+              - /url: /cart
+          - listitem [ref=f4e277]:
+            - link "Checkout" [ref=f4e278] [cursor=pointer]:
+              - /url: /checkout
+    - generic [ref=f4e279]:
+      - generic [ref=f4e280]: © 2026 Good Vibes. Trade buyers only · 18+.
+      - generic [ref=f4e281]: Wholesale prices excl. VAT. No consumer sales.
+  - button "Chat on WhatsApp" [ref=f4e282] [cursor=pointer]: ✆

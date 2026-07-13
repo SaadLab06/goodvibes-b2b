@@ -1,0 +1,2852 @@
+[
+  {
+    "id": "c57def27-2799-46d8-aa7f-960aab9fa312",
+    "type": "INFUSED",
+    "category": "indoor",
+    "categories": [
+      {
+        "slug": "indoor",
+        "label": "Indoor"
+      }
+    ],
+    "name": "GFI *",
+    "genetics": null,
+    "stockKg": 56,
+    "available": true,
+    "image": "/media/products/3040681173/poster.jpg",
+    "video": "/media/products/3040681173/video.mp4",
+    "downloadVideo": "/media/products/3040681173/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/3040681173/video.mp4",
+        "posterUrl": "/media/products/3040681173/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 2500,
+        "unit": "100g",
+        "priceUnit": 250
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 2300
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 2200
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 2100
+      }
+    ]
+  },
+  {
+    "id": "138f8d3c-6261-4779-a4a8-e13bc86c3cba",
+    "type": "CBD",
+    "category": "indoor",
+    "categories": [
+      {
+        "slug": "indoor",
+        "label": "Indoor"
+      }
+    ],
+    "name": "GFI *",
+    "genetics": null,
+    "stockKg": 56,
+    "available": true,
+    "image": "/media/products/3040681173/poster.jpg",
+    "video": "/media/products/3040681173/video.mp4",
+    "downloadVideo": "/media/products/3040681173/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/3040681173/video.mp4",
+        "posterUrl": "/media/products/3040681173/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1950,
+        "unit": "100g",
+        "priceUnit": 195
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1750
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1650
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1550
+      }
+    ]
+  },
+  {
+    "id": "0bedc677-c3f1-4c63-8016-5a3dbfec6e40",
+    "type": "CBD",
+    "category": "indoor",
+    "categories": [
+      {
+        "slug": "indoor",
+        "label": "Indoor"
+      }
+    ],
+    "name": "Cin X",
+    "genetics": null,
+    "stockKg": 3.5,
+    "available": true,
+    "image": "/media/products/2977879643/poster.jpg",
+    "video": "/media/products/2977879643/video.mp4",
+    "downloadVideo": "/media/products/2977879643/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2977879643/video.mp4",
+        "posterUrl": "/media/products/2977879643/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1950,
+        "unit": "100g",
+        "priceUnit": 195
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1750
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1650
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1550
+      }
+    ]
+  },
+  {
+    "id": "8e5ac812-0d63-428a-8b8b-240e797711fa",
+    "type": "INFUSED",
+    "category": "indoor",
+    "categories": [
+      {
+        "slug": "indoor",
+        "label": "Indoor"
+      }
+    ],
+    "name": "Orange Magic",
+    "genetics": null,
+    "stockKg": 3.2,
+    "available": true,
+    "image": "/media/products/2920135955/poster.jpg",
+    "video": "/media/products/2920135955/video.mp4",
+    "downloadVideo": "/media/products/2920135955/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2920135955/video.mp4",
+        "posterUrl": "/media/products/2920135955/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 2300,
+        "unit": "100g",
+        "priceUnit": 230
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 2100
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 2000
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1900
+      }
+    ]
+  },
+  {
+    "id": "17cc85b7-40de-492e-ade5-eeeab8be956f",
+    "type": "CBD",
+    "category": "indoor",
+    "categories": [
+      {
+        "slug": "indoor",
+        "label": "Indoor"
+      }
+    ],
+    "name": "Cosmic Cookie",
+    "genetics": null,
+    "stockKg": 0,
+    "available": false,
+    "image": "/media/products/2885885786/poster.jpg",
+    "video": "/media/products/2885885786/video.mp4",
+    "downloadVideo": "/media/products/2885885786/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885885786/video.mp4",
+        "posterUrl": "/media/products/2885885786/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1950,
+        "unit": "100g",
+        "priceUnit": 195
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1750
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1650
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1550
+      }
+    ]
+  },
+  {
+    "id": "abcd5d0e-9e1c-4168-bfb4-b75c5db2a8e5",
+    "type": "INFUSED",
+    "category": "indoor",
+    "categories": [
+      {
+        "slug": "indoor",
+        "label": "Indoor"
+      }
+    ],
+    "name": "Swizzlers",
+    "genetics": null,
+    "stockKg": 5,
+    "available": true,
+    "image": "/media/products/2930784362/poster.jpg",
+    "video": "/media/products/2930784362/video.mp4",
+    "downloadVideo": "/media/products/2930784362/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2930784362/video.mp4",
+        "posterUrl": "/media/products/2930784362/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 2400,
+        "unit": "100g",
+        "priceUnit": 240
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 2200
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 2100
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 2000
+      }
+    ]
+  },
+  {
+    "id": "69488cc1-00ff-477c-a24a-24c3de6671dd",
+    "type": "CBD",
+    "category": "indoor",
+    "categories": [
+      {
+        "slug": "indoor",
+        "label": "Indoor"
+      }
+    ],
+    "name": "GFI 1",
+    "genetics": null,
+    "stockKg": 0,
+    "available": false,
+    "image": "/media/products/2885885788/poster.jpg",
+    "video": "/media/products/2885885788/video.mp4",
+    "downloadVideo": "/media/products/2885885788/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885885788/video.mp4",
+        "posterUrl": "/media/products/2885885788/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1950,
+        "unit": "100g",
+        "priceUnit": 195
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1750
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1650
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1550
+      }
+    ]
+  },
+  {
+    "id": "f4dc976d-0a95-40af-b29f-2c93d1d952ab",
+    "type": "CBD",
+    "category": "indoor",
+    "categories": [
+      {
+        "slug": "indoor",
+        "label": "Indoor"
+      }
+    ],
+    "name": "Amnesia Hydroponic",
+    "genetics": null,
+    "stockKg": 33.4,
+    "available": true,
+    "image": "/media/products/2910555774/poster.jpg",
+    "video": "/media/products/2910555774/video.mp4",
+    "downloadVideo": "/media/products/2910555774/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2910555774/video.mp4",
+        "posterUrl": "/media/products/2910555774/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1750,
+        "unit": "100g",
+        "priceUnit": 175
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1550
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1450
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1350
+      }
+    ]
+  },
+  {
+    "id": "8fee7c8b-39a8-44e1-a708-738b1eaf8ddb",
+    "type": "INFUSED",
+    "category": "indoor",
+    "categories": [
+      {
+        "slug": "indoor",
+        "label": "Indoor"
+      }
+    ],
+    "name": "Zushi",
+    "genetics": null,
+    "stockKg": 38.5,
+    "available": true,
+    "image": "/media/products/2919240259/poster.jpg",
+    "video": "/media/products/2919240259/video.mp4",
+    "downloadVideo": "/media/products/2919240259/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2919240259/video.mp4",
+        "posterUrl": "/media/products/2919240259/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 2300,
+        "unit": "100g",
+        "priceUnit": 230
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 2100
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 2000
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1900
+      }
+    ]
+  },
+  {
+    "id": "bc6d94a6-062b-4977-8ef0-532fc59a4970",
+    "type": "CBD",
+    "category": "indoor",
+    "categories": [
+      {
+        "slug": "indoor",
+        "label": "Indoor"
+      }
+    ],
+    "name": "Payton",
+    "genetics": null,
+    "stockKg": 2,
+    "available": true,
+    "image": "/media/products/2885908761/poster.jpg",
+    "video": "/media/products/2885908761/video.mp4",
+    "downloadVideo": "/media/products/2885908761/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885908761/video.mp4",
+        "posterUrl": "/media/products/2885908761/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1950,
+        "unit": "100g",
+        "priceUnit": 195
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1750
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1650
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1550
+      }
+    ]
+  },
+  {
+    "id": "9376806c-d78c-42a9-85cc-fe1352192a3b",
+    "type": "CBD",
+    "category": "indoor",
+    "categories": [
+      {
+        "slug": "indoor",
+        "label": "Indoor"
+      }
+    ],
+    "name": "Rock Candy",
+    "genetics": null,
+    "stockKg": 0,
+    "available": false,
+    "image": "/media/products/2885908762/poster.jpg",
+    "video": "/media/products/2885908762/video.mp4",
+    "downloadVideo": "/media/products/2885908762/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885908762/video.mp4",
+        "posterUrl": "/media/products/2885908762/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1950,
+        "unit": "100g",
+        "priceUnit": 195
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1750
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1650
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1550
+      }
+    ]
+  },
+  {
+    "id": "125dfe23-a005-447d-95e4-35facec08146",
+    "type": "CBD",
+    "category": "indoor",
+    "categories": [
+      {
+        "slug": "indoor",
+        "label": "Indoor"
+      }
+    ],
+    "name": "Skydweller",
+    "genetics": null,
+    "stockKg": 0,
+    "available": false,
+    "image": "/media/products/2885908763/poster.jpg",
+    "video": "/media/products/2885908763/video.mp4",
+    "downloadVideo": "/media/products/2885908763/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885908763/video.mp4",
+        "posterUrl": "/media/products/2885908763/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1950,
+        "unit": "100g",
+        "priceUnit": 195
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1750
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1650
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1550
+      }
+    ]
+  },
+  {
+    "id": "e93757ab-dd11-4306-bcf1-23665a416188",
+    "type": "CBD",
+    "category": "indoor",
+    "categories": [
+      {
+        "slug": "indoor",
+        "label": "Indoor"
+      }
+    ],
+    "name": "Zushi",
+    "genetics": null,
+    "stockKg": 38.5,
+    "available": true,
+    "image": "/media/products/2919240259/poster.jpg",
+    "video": "/media/products/2919240259/video.mp4",
+    "downloadVideo": "/media/products/2919240259/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2919240259/video.mp4",
+        "posterUrl": "/media/products/2919240259/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1750,
+        "unit": "100g",
+        "priceUnit": 175
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1550
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1450
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1350
+      }
+    ]
+  },
+  {
+    "id": "ea0abe33-291d-4d7d-928d-4af9bb71decf",
+    "type": "CBD",
+    "category": "indoor",
+    "categories": [
+      {
+        "slug": "indoor",
+        "label": "Indoor"
+      }
+    ],
+    "name": "Orange Magic",
+    "genetics": null,
+    "stockKg": 3.2,
+    "available": true,
+    "image": "/media/products/2920135955/poster.jpg",
+    "video": "/media/products/2920135955/video.mp4",
+    "downloadVideo": "/media/products/2920135955/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2920135955/video.mp4",
+        "posterUrl": "/media/products/2920135955/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1750,
+        "unit": "100g",
+        "priceUnit": 175
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1550
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1450
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1350
+      }
+    ]
+  },
+  {
+    "id": "b68d9994-153f-45c3-8753-fbf34dbbf199",
+    "type": "INFUSED",
+    "category": "indoor",
+    "categories": [
+      {
+        "slug": "indoor",
+        "label": "Indoor"
+      }
+    ],
+    "name": "Skydweller",
+    "genetics": null,
+    "stockKg": 0,
+    "available": false,
+    "image": "/media/products/2885908763/poster.jpg",
+    "video": "/media/products/2885908763/video.mp4",
+    "downloadVideo": "/media/products/2885908763/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885908763/video.mp4",
+        "posterUrl": "/media/products/2885908763/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 2500,
+        "unit": "100g",
+        "priceUnit": 250
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 2300
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 2200
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 2100
+      }
+    ]
+  },
+  {
+    "id": "58b63e02-e501-426e-b2ec-4eb5e5d2b3cd",
+    "type": "INFUSED",
+    "category": "indoor",
+    "categories": [
+      {
+        "slug": "indoor",
+        "label": "Indoor"
+      }
+    ],
+    "name": "Rock Candy",
+    "genetics": null,
+    "stockKg": 0,
+    "available": false,
+    "image": "/media/products/2885908762/poster.jpg",
+    "video": "/media/products/2885908762/video.mp4",
+    "downloadVideo": "/media/products/2885908762/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885908762/video.mp4",
+        "posterUrl": "/media/products/2885908762/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 2500,
+        "unit": "100g",
+        "priceUnit": 250
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 2300
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 2200
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 2100
+      }
+    ]
+  },
+  {
+    "id": "021ae12b-72c1-4e6f-909d-31cea3b357bd",
+    "type": "INFUSED",
+    "category": "indoor",
+    "categories": [
+      {
+        "slug": "indoor",
+        "label": "Indoor"
+      }
+    ],
+    "name": "Payton",
+    "genetics": null,
+    "stockKg": 2,
+    "available": true,
+    "image": "/media/products/2885908761/poster.jpg",
+    "video": "/media/products/2885908761/video.mp4",
+    "downloadVideo": "/media/products/2885908761/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885908761/video.mp4",
+        "posterUrl": "/media/products/2885908761/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 2500,
+        "unit": "100g",
+        "priceUnit": 250
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 2300
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 2200
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 2100
+      }
+    ]
+  },
+  {
+    "id": "45d26670-826a-4d11-b795-03e762befa76",
+    "type": "INFUSED",
+    "category": "indoor",
+    "categories": [
+      {
+        "slug": "indoor",
+        "label": "Indoor"
+      }
+    ],
+    "name": "GFI 1",
+    "genetics": null,
+    "stockKg": 0,
+    "available": false,
+    "image": "/media/products/2885885788/poster.jpg",
+    "video": "/media/products/2885885788/video.mp4",
+    "downloadVideo": "/media/products/2885885788/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885885788/video.mp4",
+        "posterUrl": "/media/products/2885885788/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 2500,
+        "unit": "100g",
+        "priceUnit": 250
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 2300
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 2200
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 2100
+      }
+    ]
+  },
+  {
+    "id": "8fc08866-b61d-48b6-87c6-f168ffa1ca59",
+    "type": "INFUSED",
+    "category": "indoor",
+    "categories": [
+      {
+        "slug": "indoor",
+        "label": "Indoor"
+      }
+    ],
+    "name": "Cosmic Cookie",
+    "genetics": null,
+    "stockKg": 0,
+    "available": false,
+    "image": "/media/products/2885885786/poster.jpg",
+    "video": "/media/products/2885885786/video.mp4",
+    "downloadVideo": "/media/products/2885885786/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885885786/video.mp4",
+        "posterUrl": "/media/products/2885885786/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 2500,
+        "unit": "100g",
+        "priceUnit": 250
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 2300
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 2200
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 2100
+      }
+    ]
+  },
+  {
+    "id": "5c457455-1781-400c-a4d9-9c5345018f6d",
+    "type": "INFUSED",
+    "category": "indoor",
+    "categories": [
+      {
+        "slug": "indoor",
+        "label": "Indoor"
+      }
+    ],
+    "name": "Purple Snowman",
+    "genetics": null,
+    "stockKg": 0,
+    "available": false,
+    "image": "/media/products/2885885781/poster.jpg",
+    "video": "/media/products/2885885781/video.mp4",
+    "downloadVideo": "/media/products/2885885781/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885885781/video.mp4",
+        "posterUrl": "/media/products/2885885781/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 2200,
+        "unit": "100g",
+        "priceUnit": 220
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 2000
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1900
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1800
+      }
+    ]
+  },
+  {
+    "id": "9cfcab02-48a5-41d1-a766-a6cd1c996417",
+    "type": "CBD",
+    "category": "indoor",
+    "categories": [
+      {
+        "slug": "indoor",
+        "label": "Indoor"
+      }
+    ],
+    "name": "Swizzlers",
+    "genetics": null,
+    "stockKg": 5,
+    "available": true,
+    "image": "/media/products/2930784362/poster.jpg",
+    "video": "/media/products/2930784362/video.mp4",
+    "downloadVideo": "/media/products/2930784362/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2930784362/video.mp4",
+        "posterUrl": "/media/products/2930784362/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1950,
+        "unit": "100g",
+        "priceUnit": 195
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1750
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1650
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1550
+      }
+    ]
+  },
+  {
+    "id": "aea58a13-e15d-4320-a6b1-a980c41c4eab",
+    "type": "INFUSED",
+    "category": "indoor",
+    "categories": [
+      {
+        "slug": "indoor",
+        "label": "Indoor"
+      }
+    ],
+    "name": "Amnesia Hydroponic",
+    "genetics": null,
+    "stockKg": 33.4,
+    "available": true,
+    "image": "/media/products/2910555774/poster.jpg",
+    "video": "/media/products/2910555774/video.mp4",
+    "downloadVideo": "/media/products/2910555774/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2910555774/video.mp4",
+        "posterUrl": "/media/products/2910555774/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 2300,
+        "unit": "100g",
+        "priceUnit": 230
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 2100
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 2000
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1900
+      }
+    ]
+  },
+  {
+    "id": "e1112c69-4ead-4661-bd29-41f3f2160a09",
+    "type": "CBD",
+    "category": "indoor",
+    "categories": [
+      {
+        "slug": "indoor",
+        "label": "Indoor"
+      }
+    ],
+    "name": "Bubba",
+    "genetics": null,
+    "stockKg": 2.5,
+    "available": true,
+    "image": "/media/products/2904420082/poster.jpg",
+    "video": "/media/products/2904420082/video.mp4",
+    "downloadVideo": "/media/products/2904420082/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2904420082/video.mp4",
+        "posterUrl": "/media/products/2904420082/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1950,
+        "unit": "100g",
+        "priceUnit": 195
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1750
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1650
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1550
+      }
+    ]
+  },
+  {
+    "id": "a578f298-bbb8-40ca-a38f-19741fa1db38",
+    "type": "CBD",
+    "category": "indoor",
+    "categories": [
+      {
+        "slug": "indoor",
+        "label": "Indoor"
+      }
+    ],
+    "name": "CBG Indoor AD",
+    "genetics": null,
+    "stockKg": 1,
+    "available": true,
+    "image": "/media/products/2904430465/poster.jpg",
+    "video": "/media/products/2904430465/video.mp4",
+    "downloadVideo": "/media/products/2904430465/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2904430465/video.mp4",
+        "posterUrl": "/media/products/2904430465/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1900,
+        "unit": "100g",
+        "priceUnit": 190
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1700
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1600
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1500
+      }
+    ]
+  },
+  {
+    "id": "050147ad-efb7-42f0-84eb-d204cdd02d86",
+    "type": "CBD",
+    "category": "indoor",
+    "categories": [
+      {
+        "slug": "indoor",
+        "label": "Indoor"
+      }
+    ],
+    "name": "Mobwife",
+    "genetics": null,
+    "stockKg": 0,
+    "available": false,
+    "image": "/media/products/2930791517/poster.jpg",
+    "video": "/media/products/2930791517/video.mp4",
+    "downloadVideo": "/media/products/2930791517/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2930791517/video.mp4",
+        "posterUrl": "/media/products/2930791517/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1900,
+        "unit": "100g",
+        "priceUnit": 190
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1700
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1600
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1500
+      }
+    ]
+  },
+  {
+    "id": "2f11a4ea-8aa0-4426-9098-a8c20cd00317",
+    "type": "INFUSED",
+    "category": "glasshouse-lamps",
+    "categories": [
+      {
+        "slug": "glasshouse-lamps",
+        "label": "Glasshouse-Lamps"
+      }
+    ],
+    "name": "Gelato 33",
+    "genetics": null,
+    "stockKg": 0,
+    "available": false,
+    "image": "/media/products/2885942194/poster.jpg",
+    "video": "/media/products/2885942194/video.mp4",
+    "downloadVideo": "/media/products/2885942194/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885942194/video.mp4",
+        "posterUrl": "/media/products/2885942194/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1700,
+        "unit": "100g",
+        "priceUnit": 170
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1500
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1400
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1300
+      }
+    ]
+  },
+  {
+    "id": "1422b36d-8407-4d1b-b891-8fa1eabf17e1",
+    "type": "CBD",
+    "category": "glasshouse-lamps",
+    "categories": [
+      {
+        "slug": "glasshouse-lamps",
+        "label": "Glasshouse-Lamps"
+      }
+    ],
+    "name": "Mac 1",
+    "genetics": null,
+    "stockKg": 0.2,
+    "available": true,
+    "image": "/media/products/2885870447/poster.jpg",
+    "video": "/media/products/2885870447/video.mp4",
+    "downloadVideo": "/media/products/2885870447/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885870447/video.mp4",
+        "posterUrl": "/media/products/2885870447/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1300,
+        "unit": "100g",
+        "priceUnit": 130
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1100
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1000
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 900
+      }
+    ]
+  },
+  {
+    "id": "4d92f92b-cced-4958-acde-466ae2494f94",
+    "type": "CBD",
+    "category": "glasshouse-lamps",
+    "categories": [
+      {
+        "slug": "glasshouse-lamps",
+        "label": "Glasshouse-Lamps"
+      }
+    ],
+    "name": "Gelato 33",
+    "genetics": null,
+    "stockKg": 0,
+    "available": false,
+    "image": "/media/products/2885942194/poster.jpg",
+    "video": "/media/products/2885942194/video.mp4",
+    "downloadVideo": "/media/products/2885942194/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885942194/video.mp4",
+        "posterUrl": "/media/products/2885942194/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1300,
+        "unit": "100g",
+        "priceUnit": 130
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1100
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1000
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 900
+      }
+    ]
+  },
+  {
+    "id": "b73a092d-1e02-45ca-a0ce-c9e2634688c6",
+    "type": "INFUSED",
+    "category": "glasshouse-lamps",
+    "categories": [
+      {
+        "slug": "glasshouse-lamps",
+        "label": "Glasshouse-Lamps"
+      }
+    ],
+    "name": "Ghost",
+    "genetics": null,
+    "stockKg": 1,
+    "available": true,
+    "image": "/media/products/2885870449/poster.jpg",
+    "video": "/media/products/2885870449/video.mp4",
+    "downloadVideo": "/media/products/2885870449/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885870449/video.mp4",
+        "posterUrl": "/media/products/2885870449/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 2000,
+        "unit": "100g",
+        "priceUnit": 200
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1800
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1700
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1600
+      }
+    ]
+  },
+  {
+    "id": "1c18d16e-5a3d-4b23-9b9d-9fb2a17f4f20",
+    "type": "INFUSED",
+    "category": "glasshouse-lamps",
+    "categories": [
+      {
+        "slug": "glasshouse-lamps",
+        "label": "Glasshouse-Lamps"
+      }
+    ],
+    "name": "Mac 1",
+    "genetics": null,
+    "stockKg": 0.2,
+    "available": true,
+    "image": "/media/products/2885870447/poster.jpg",
+    "video": "/media/products/2885870447/video.mp4",
+    "downloadVideo": "/media/products/2885870447/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885870447/video.mp4",
+        "posterUrl": "/media/products/2885870447/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1800,
+        "unit": "100g",
+        "priceUnit": 180
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1600
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1500
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1400
+      }
+    ]
+  },
+  {
+    "id": "73b9c607-ac92-4dfe-87a7-e6a6b1c7a357",
+    "type": "CBD",
+    "category": "glasshouse",
+    "categories": [
+      {
+        "slug": "glasshouse",
+        "label": "Glasshouse"
+      }
+    ],
+    "name": "Blue Gelato 41",
+    "genetics": null,
+    "stockKg": 0.7,
+    "available": true,
+    "image": "/media/products/2885870437/poster.jpg",
+    "video": "/media/products/2885870437/video.mp4",
+    "downloadVideo": "/media/products/2885870437/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885870437/video.mp4",
+        "posterUrl": "/media/products/2885870437/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1150,
+        "unit": "100g",
+        "priceUnit": 115
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 950
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 850
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 750
+      }
+    ]
+  },
+  {
+    "id": "306aa6c6-fbf0-4349-bbf8-beeeebd8e435",
+    "type": "INFUSED",
+    "category": "glasshouse",
+    "categories": [
+      {
+        "slug": "glasshouse",
+        "label": "Glasshouse"
+      }
+    ],
+    "name": "Blue Gelato 41",
+    "genetics": null,
+    "stockKg": 0.7,
+    "available": true,
+    "image": "/media/products/2885870437/poster.jpg",
+    "video": "/media/products/2885870437/video.mp4",
+    "downloadVideo": "/media/products/2885870437/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885870437/video.mp4",
+        "posterUrl": "/media/products/2885870437/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1400,
+        "unit": "100g",
+        "priceUnit": 140
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1200
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1100
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1000
+      }
+    ]
+  },
+  {
+    "id": "2aea6514-6b07-4d36-b4f1-e914c5a673c7",
+    "type": "INFUSED",
+    "category": "greenhouse",
+    "categories": [
+      {
+        "slug": "greenhouse",
+        "label": "Greenhouse"
+      }
+    ],
+    "name": "Green Crack",
+    "genetics": null,
+    "stockKg": 22.6,
+    "available": true,
+    "image": "/media/products/2921770210/poster.jpg",
+    "video": "/media/products/2921770210/video.mp4",
+    "downloadVideo": "/media/products/2921770210/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2921770210/video.mp4",
+        "posterUrl": "/media/products/2921770210/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1500,
+        "unit": "100g",
+        "priceUnit": 150
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1300
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1200
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1100
+      }
+    ]
+  },
+  {
+    "id": "255fe006-895a-4259-af05-34e7e3aed830",
+    "type": "CBD",
+    "category": "greenhouse",
+    "categories": [
+      {
+        "slug": "greenhouse",
+        "label": "Greenhouse"
+      }
+    ],
+    "name": "SSSC",
+    "genetics": null,
+    "stockKg": 0,
+    "available": false,
+    "image": "/media/products/2896901526/poster.jpg",
+    "video": "/media/products/2896901526/video.mp4",
+    "downloadVideo": "/media/products/2896901526/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2896901526/video.mp4",
+        "posterUrl": "/media/products/2896901526/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1150,
+        "unit": "100g",
+        "priceUnit": 115
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 950
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 850
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 750
+      }
+    ]
+  },
+  {
+    "id": "45efd79c-c1c9-48c0-aa58-899f38e9f8d3",
+    "type": "CBD",
+    "category": "greenhouse",
+    "categories": [
+      {
+        "slug": "greenhouse",
+        "label": "Greenhouse"
+      }
+    ],
+    "name": "White Widow",
+    "genetics": null,
+    "stockKg": 2.4,
+    "available": true,
+    "image": "/media/products/2885870438/poster.jpg",
+    "video": "/media/products/2885870438/video.mp4",
+    "downloadVideo": "/media/products/2885870438/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885870438/video.mp4",
+        "posterUrl": "/media/products/2885870438/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1200,
+        "unit": "100g",
+        "priceUnit": 120
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1000
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 900
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 800
+      }
+    ]
+  },
+  {
+    "id": "8ec57127-88e9-46a2-bbaa-3646f0fd0439",
+    "type": "CBD",
+    "category": "greenhouse",
+    "categories": [
+      {
+        "slug": "greenhouse",
+        "label": "Greenhouse"
+      }
+    ],
+    "name": "Green Crack",
+    "genetics": null,
+    "stockKg": 22.6,
+    "available": true,
+    "image": "/media/products/2921770210/poster.jpg",
+    "video": "/media/products/2921770210/video.mp4",
+    "downloadVideo": "/media/products/2921770210/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2921770210/video.mp4",
+        "posterUrl": "/media/products/2921770210/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 850,
+        "unit": "100g",
+        "priceUnit": 85
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 650
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 550
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 450
+      }
+    ]
+  },
+  {
+    "id": "e439c3e4-a9fa-4ab7-972d-84739949a80b",
+    "type": "INFUSED",
+    "category": "greenhouse",
+    "categories": [
+      {
+        "slug": "greenhouse",
+        "label": "Greenhouse"
+      }
+    ],
+    "name": "Cosmic Cookie",
+    "genetics": null,
+    "stockKg": 0,
+    "available": false,
+    "image": "/media/products/2885870440/poster.jpg",
+    "video": "/media/products/2885870440/video.mp4",
+    "downloadVideo": "/media/products/2885870440/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885870440/video.mp4",
+        "posterUrl": "/media/products/2885870440/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1600,
+        "unit": "100g",
+        "priceUnit": 160
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1400
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1300
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1200
+      }
+    ]
+  },
+  {
+    "id": "e944e591-1933-4bd4-bbb6-1b42172ff225",
+    "type": "INFUSED",
+    "category": "greenhouse",
+    "categories": [
+      {
+        "slug": "greenhouse",
+        "label": "Greenhouse"
+      }
+    ],
+    "name": "White Widow",
+    "genetics": null,
+    "stockKg": 2.4,
+    "available": true,
+    "image": "/media/products/2885870438/poster.jpg",
+    "video": "/media/products/2885870438/video.mp4",
+    "downloadVideo": "/media/products/2885870438/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885870438/video.mp4",
+        "posterUrl": "/media/products/2885870438/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1600,
+        "unit": "100g",
+        "priceUnit": 160
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1400
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1300
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1200
+      }
+    ]
+  },
+  {
+    "id": "f8fb677a-16da-4c49-a27b-7ca954c8530c",
+    "type": "INFUSED",
+    "category": "greenhouse",
+    "categories": [
+      {
+        "slug": "greenhouse",
+        "label": "Greenhouse"
+      }
+    ],
+    "name": "Candy Kush",
+    "genetics": null,
+    "stockKg": 0,
+    "available": false,
+    "image": "/media/products/2885870436/poster.jpg",
+    "video": "/media/products/2885870436/video.mp4",
+    "downloadVideo": "/media/products/2885870436/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885870436/video.mp4",
+        "posterUrl": "/media/products/2885870436/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1700,
+        "unit": "100g",
+        "priceUnit": 170
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1500
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1400
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1300
+      }
+    ]
+  },
+  {
+    "id": "cfcd23da-c130-44ca-a5c6-cf3fb7e41674",
+    "type": "INFUSED",
+    "category": "outdoor",
+    "categories": [
+      {
+        "slug": "outdoor",
+        "label": "Outdoor"
+      }
+    ],
+    "name": "CBG",
+    "genetics": null,
+    "stockKg": 100,
+    "available": true,
+    "image": "/media/products/2885908972/poster.jpg",
+    "video": "/media/products/2885908972/video.mp4",
+    "downloadVideo": "/media/products/2885908972/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885908972/video.mp4",
+        "posterUrl": "/media/products/2885908972/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1300,
+        "unit": "100g",
+        "priceUnit": 130
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1100
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1000
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 900
+      }
+    ]
+  },
+  {
+    "id": "98d3dfa4-176d-42fe-9814-e9f8775b2adf",
+    "type": "INFUSED",
+    "category": "outdoor",
+    "categories": [
+      {
+        "slug": "outdoor",
+        "label": "Outdoor"
+      }
+    ],
+    "name": "Lifter L.",
+    "genetics": null,
+    "stockKg": 35,
+    "available": true,
+    "image": "/media/products/2885908764/poster.jpg",
+    "video": "/media/products/2885908764/video.mp4",
+    "downloadVideo": "/media/products/2885908764/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885908764/video.mp4",
+        "posterUrl": "/media/products/2885908764/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1600,
+        "unit": "100g",
+        "priceUnit": 160
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1400
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1300
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 1200
+      }
+    ]
+  },
+  {
+    "id": "dc019869-bbf4-48bc-a83c-2648e96ab903",
+    "type": "CBD",
+    "category": "outdoor",
+    "categories": [
+      {
+        "slug": "outdoor",
+        "label": "Outdoor"
+      }
+    ],
+    "name": "Lifter L.",
+    "genetics": null,
+    "stockKg": 35,
+    "available": true,
+    "image": "/media/products/2885908764/poster.jpg",
+    "video": "/media/products/2885908764/video.mp4",
+    "downloadVideo": "/media/products/2885908764/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885908764/video.mp4",
+        "posterUrl": "/media/products/2885908764/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 880,
+        "unit": "100g",
+        "priceUnit": 88
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 675
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 575
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 475
+      }
+    ]
+  },
+  {
+    "id": "b5acaa9c-5caf-4ad7-b637-eb5554f87c75",
+    "type": "CBD",
+    "category": "outdoor",
+    "categories": [
+      {
+        "slug": "outdoor",
+        "label": "Outdoor"
+      }
+    ],
+    "name": "CBG",
+    "genetics": null,
+    "stockKg": 100,
+    "available": true,
+    "image": "/media/products/2885908972/poster.jpg",
+    "video": "/media/products/2885908972/video.mp4",
+    "downloadVideo": "/media/products/2885908972/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885908972/video.mp4",
+        "posterUrl": "/media/products/2885908972/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 750,
+        "unit": "100g",
+        "priceUnit": 75
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 550
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 450
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 350
+      }
+    ]
+  },
+  {
+    "id": "f8258cc7-2598-4152-940a-016e453b2909",
+    "type": "CBD",
+    "category": "kief",
+    "categories": [
+      {
+        "slug": "kief",
+        "label": "Kief"
+      }
+    ],
+    "name": "USA Kief CBG",
+    "genetics": null,
+    "stockKg": 5,
+    "available": true,
+    "image": "/media/products/3033311609/poster.jpg",
+    "video": "/media/products/3033311609/video.mp4",
+    "downloadVideo": "/media/products/3033311609/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/3033311609/video.mp4",
+        "posterUrl": "/media/products/3033311609/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 570,
+        "unit": "100g",
+        "priceUnit": 57
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 370
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 270
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 170
+      }
+    ]
+  },
+  {
+    "id": "260662bb-1461-4553-bd98-34bc3a6ea3e4",
+    "type": "CBD",
+    "category": "kief",
+    "categories": [
+      {
+        "slug": "kief",
+        "label": "Kief"
+      }
+    ],
+    "name": "USA Kief CBD 2",
+    "genetics": null,
+    "stockKg": 10,
+    "available": true,
+    "image": "/media/products/3036534109/poster.jpg",
+    "video": "/media/products/3036534109/video.mp4",
+    "downloadVideo": "/media/products/3036534109/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/3036534109/video.mp4",
+        "posterUrl": "/media/products/3036534109/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 570,
+        "unit": "100g",
+        "priceUnit": 57
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 370
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 270
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 170
+      }
+    ]
+  },
+  {
+    "id": "0aac0254-af3f-4cf6-8e68-3d38e3aecbb8",
+    "type": "CBD",
+    "category": "kief",
+    "categories": [
+      {
+        "slug": "kief",
+        "label": "Kief"
+      }
+    ],
+    "name": "USA Kief CBD 1",
+    "genetics": null,
+    "stockKg": 10,
+    "available": true,
+    "image": "/media/products/2927686257/poster.jpg",
+    "video": "/media/products/2927686257/video.mp4",
+    "downloadVideo": "/media/products/2927686257/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2927686257/video.mp4",
+        "posterUrl": "/media/products/2927686257/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 570,
+        "unit": "100g",
+        "priceUnit": 57
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 370
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 270
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 170
+      }
+    ]
+  },
+  {
+    "id": "cab04dbc-57a0-47be-b67a-81e42c2ee664",
+    "type": "INFUSED",
+    "category": "small-buds",
+    "categories": [
+      {
+        "slug": "small-buds",
+        "label": "Small Buds"
+      }
+    ],
+    "name": "Small CBG",
+    "genetics": null,
+    "stockKg": 120,
+    "available": true,
+    "image": "/media/products/3040683801/poster.jpg",
+    "video": "/media/products/3040683801/video.mp4",
+    "downloadVideo": "/media/products/3040683801/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/3040683801/video.mp4",
+        "posterUrl": "/media/products/3040683801/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1300,
+        "unit": "100g",
+        "priceUnit": 130
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1100
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1000
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 900
+      }
+    ]
+  },
+  {
+    "id": "9e141228-8313-49ea-97fc-3aaa98c5c4a7",
+    "type": "CBD",
+    "category": "small-buds",
+    "categories": [
+      {
+        "slug": "small-buds",
+        "label": "Small Buds"
+      }
+    ],
+    "name": "Small CBG",
+    "genetics": null,
+    "stockKg": 120,
+    "available": true,
+    "image": "/media/products/3040683801/poster.jpg",
+    "video": "/media/products/3040683801/video.mp4",
+    "downloadVideo": "/media/products/3040683801/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/3040683801/video.mp4",
+        "posterUrl": "/media/products/3040683801/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 750,
+        "unit": "100g",
+        "priceUnit": 75
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 550
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 450
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 350
+      }
+    ]
+  },
+  {
+    "id": "692205b3-f0ad-42e2-8810-29ce43075d6d",
+    "type": "CBD",
+    "category": "small-buds",
+    "categories": [
+      {
+        "slug": "small-buds",
+        "label": "Small Buds"
+      }
+    ],
+    "name": "Small Blueberry",
+    "genetics": null,
+    "stockKg": 42,
+    "available": true,
+    "image": "/media/products/3033382586/poster.jpg",
+    "video": "/media/products/3033382586/video.mp4",
+    "downloadVideo": "/media/products/3033382586/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/3033382586/video.mp4",
+        "posterUrl": "/media/products/3033382586/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 650,
+        "unit": "100g",
+        "priceUnit": 65
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 450
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 350
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 250
+      }
+    ]
+  },
+  {
+    "id": "416e9f1a-0544-4e56-b627-3130d173c77a",
+    "type": "INFUSED",
+    "category": "small-buds",
+    "categories": [
+      {
+        "slug": "small-buds",
+        "label": "Small Buds"
+      }
+    ],
+    "name": "Small Runtz",
+    "genetics": null,
+    "stockKg": 0,
+    "available": false,
+    "image": "/media/products/2885908975/poster.jpg",
+    "video": "/media/products/2885908975/video.mp4",
+    "downloadVideo": "/media/products/2885908975/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885908975/video.mp4",
+        "posterUrl": "/media/products/2885908975/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1150,
+        "unit": "100g",
+        "priceUnit": 115
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 950
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 850
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 750
+      }
+    ]
+  },
+  {
+    "id": "cf655460-1583-4c0c-942d-2230cc5372ed",
+    "type": "INFUSED",
+    "category": "small-buds",
+    "categories": [
+      {
+        "slug": "small-buds",
+        "label": "Small Buds"
+      }
+    ],
+    "name": "Small Special Queen",
+    "genetics": null,
+    "stockKg": 7.8,
+    "available": true,
+    "image": "/media/products/2885908974/poster.jpg",
+    "video": "/media/products/2885908974/video.mp4",
+    "downloadVideo": "/media/products/2885908974/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885908974/video.mp4",
+        "posterUrl": "/media/products/2885908974/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1300,
+        "unit": "100g",
+        "priceUnit": 130
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1100
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1000
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 900
+      }
+    ]
+  },
+  {
+    "id": "9c4f75a3-bd24-45c9-af3e-22d8a1db0800",
+    "type": "INFUSED",
+    "category": "small-buds",
+    "categories": [
+      {
+        "slug": "small-buds",
+        "label": "Small Buds"
+      }
+    ],
+    "name": "Small Sour Diesel",
+    "genetics": null,
+    "stockKg": 21,
+    "available": true,
+    "image": "/media/products/2885908973/poster.jpg",
+    "video": "/media/products/2885908973/video.mp4",
+    "downloadVideo": "/media/products/2885908973/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885908973/video.mp4",
+        "posterUrl": "/media/products/2885908973/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 1300,
+        "unit": "100g",
+        "priceUnit": 130
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 1100
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 1000
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 900
+      }
+    ]
+  },
+  {
+    "id": "62fe1906-7fe4-4f50-8d75-318d73a80e75",
+    "type": "CBD",
+    "category": "small-buds",
+    "categories": [
+      {
+        "slug": "small-buds",
+        "label": "Small Buds"
+      }
+    ],
+    "name": "Small Sour Diesel",
+    "genetics": null,
+    "stockKg": 21,
+    "available": true,
+    "image": "/media/products/2885908973/poster.jpg",
+    "video": "/media/products/2885908973/video.mp4",
+    "downloadVideo": "/media/products/2885908973/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885908973/video.mp4",
+        "posterUrl": "/media/products/2885908973/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 700,
+        "unit": "100g",
+        "priceUnit": 70
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 500
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 400
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 300
+      }
+    ]
+  },
+  {
+    "id": "2c0b203d-270d-4965-956b-9b55d32339dc",
+    "type": "CBD",
+    "category": "small-buds",
+    "categories": [
+      {
+        "slug": "small-buds",
+        "label": "Small Buds"
+      }
+    ],
+    "name": "Small Special Queen",
+    "genetics": null,
+    "stockKg": 7.8,
+    "available": true,
+    "image": "/media/products/2885908974/poster.jpg",
+    "video": "/media/products/2885908974/video.mp4",
+    "downloadVideo": "/media/products/2885908974/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885908974/video.mp4",
+        "posterUrl": "/media/products/2885908974/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 700,
+        "unit": "100g",
+        "priceUnit": 70
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 500
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 400
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 300
+      }
+    ]
+  },
+  {
+    "id": "d59ae3b5-71ba-4e73-9aea-38a83ac6de2f",
+    "type": "CBD",
+    "category": "small-buds",
+    "categories": [
+      {
+        "slug": "small-buds",
+        "label": "Small Buds"
+      }
+    ],
+    "name": "Small Runtz",
+    "genetics": null,
+    "stockKg": 0,
+    "available": false,
+    "image": "/media/products/2885908975/poster.jpg",
+    "video": "/media/products/2885908975/video.mp4",
+    "downloadVideo": "/media/products/2885908975/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2885908975/video.mp4",
+        "posterUrl": "/media/products/2885908975/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 700,
+        "unit": "100g",
+        "priceUnit": 70
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 500
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 400
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 300
+      }
+    ]
+  },
+  {
+    "id": "d389c288-4ffe-4f82-a8ba-d0592ec790b7",
+    "type": "INFUSED",
+    "category": "trim",
+    "categories": [
+      {
+        "slug": "trim",
+        "label": "Trim"
+      }
+    ],
+    "name": "Trim",
+    "genetics": null,
+    "stockKg": 11,
+    "available": true,
+    "image": "/media/products/2904400204/poster.jpg",
+    "video": "/media/products/2904400204/video.mp4",
+    "downloadVideo": "/media/products/2904400204/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2904400204/video.mp4",
+        "posterUrl": "/media/products/2904400204/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 850,
+        "unit": "100g",
+        "priceUnit": 85
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 650
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 550
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 450
+      }
+    ]
+  },
+  {
+    "id": "ef60bcc6-0dea-4d43-95d5-bebaec0ac0be",
+    "type": "CBD",
+    "category": "trim",
+    "categories": [
+      {
+        "slug": "trim",
+        "label": "Trim"
+      }
+    ],
+    "name": "Trim",
+    "genetics": null,
+    "stockKg": 11,
+    "available": true,
+    "image": "/media/products/2904400204/poster.jpg",
+    "video": "/media/products/2904400204/video.mp4",
+    "downloadVideo": "/media/products/2904400204/video.mp4",
+    "media": [
+      {
+        "kind": "video",
+        "url": "/media/products/2904400204/video.mp4",
+        "posterUrl": "/media/products/2904400204/poster.jpg",
+        "alt": null
+      }
+    ],
+    "tiers": [
+      {
+        "min": 0.1,
+        "max": 0.9,
+        "price": 500,
+        "unit": "100g",
+        "priceUnit": 50
+      },
+      {
+        "min": 1,
+        "max": 9,
+        "price": 300
+      },
+      {
+        "min": 10,
+        "max": 29,
+        "price": 200
+      },
+      {
+        "min": 30,
+        "max": null,
+        "price": 100
+      }
+    ]
+  }
+]

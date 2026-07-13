@@ -1,0 +1,15 @@
+/*
+Theme Name: WeWantWeed
+Theme URI: https://wewantweed.fr
+Author: WeWantWeed
+Description: WeWantWeed B2B CBD landing page (Nous fournissons ce qu'il manque dans votre catalogue). Single-page static theme — all markup and styling live in index.php; the page is rendered client-side by support.js + image-slot.js.
+Version: 1.7.0
+Requires at least: 5.0
+Tested up to: 6.7
+Requires PHP: 7.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: wewantweed
+*/
+
+/* ponytail: page styling is inline in index.php — this file is only the WP theme manifest. */

@@ -1,0 +1,61 @@
+- generic [ref=f2e3]:
+  - banner [ref=f2e4]:
+    - generic [ref=f2e5]:
+      - link "Good Vibes" [ref=f2e6] [cursor=pointer]:
+        - /url: /
+        - img [ref=f2e8]
+        - generic [ref=f2e10]: Good Vibes
+      - navigation [ref=f2e11]:
+        - link "Accueil" [ref=f2e12] [cursor=pointer]:
+          - /url: /
+        - link "Boutique" [ref=f2e13] [cursor=pointer]:
+          - /url: /shop
+      - button "Votre devis" [ref=f2e15] [cursor=pointer]:
+        - img [ref=f2e16]
+        - generic [ref=f2e18]: Votre devis
+  - generic [ref=f2e20]:
+    - heading "Votre devis" [level=2] [ref=f2e22]
+    - generic [ref=f2e23]:
+      - generic [ref=f2e24]: 🌿
+      - generic [ref=f2e25]: Votre devis est vide
+      - text: Ajoutez des lots en kilos et nous établirons le devis complet sur WhatsApp.
+      - button "Parcourir le catalogue" [ref=f2e27] [cursor=pointer]
+  - contentinfo [ref=f2e28]:
+    - generic [ref=f2e29]:
+      - generic [ref=f2e30]:
+        - link "Good Vibes" [ref=f2e31] [cursor=pointer]:
+          - /url: /
+          - img [ref=f2e33]
+          - generic [ref=f2e35]: Good Vibes
+        - generic [ref=f2e36]:
+          - link "WhatsApp" [ref=f2e37] [cursor=pointer]:
+            - /url: https://wa.me/33600000000
+            - img [ref=f2e38]
+          - link "Instagram" [ref=f2e40] [cursor=pointer]:
+            - /url: https://instagram.com
+            - img [ref=f2e41]
+          - link "E-mail" [ref=f2e43] [cursor=pointer]:
+            - /url: mailto:pro@goodvibes.eu
+            - img [ref=f2e44]
+      - generic [ref=f2e47]:
+        - generic [ref=f2e48]:
+          - paragraph [ref=f2e49]: © 2026 Good Vibes
+          - paragraph [ref=f2e50]: Réservé aux professionnels · 18+ · Prix de gros HT
+        - generic [ref=f2e51]:
+          - generic [ref=f2e52]:
+            - link "Accueil" [ref=f2e53] [cursor=pointer]:
+              - /url: /
+            - link "Boutique" [ref=f2e54] [cursor=pointer]:
+              - /url: /shop
+            - link "Votre devis" [ref=f2e55] [cursor=pointer]:
+              - /url: /cart
+            - link "Finaliser le devis" [ref=f2e56] [cursor=pointer]:
+              - /url: /checkout
+          - generic [ref=f2e57]:
+            - link "Mentions légales" [ref=f2e58] [cursor=pointer]:
+              - /url: /shop
+            - link "Confidentialité" [ref=f2e59] [cursor=pointer]:
+              - /url: /shop
+            - link "CGV" [ref=f2e60] [cursor=pointer]:
+              - /url: /shop
+  - button "Discuter sur WhatsApp" [ref=f2e61] [cursor=pointer]: ✆

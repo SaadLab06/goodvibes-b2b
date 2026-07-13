@@ -1,0 +1,255 @@
+- generic [ref=e3]:
+  - banner [ref=e11]:
+    - generic [ref=e12]:
+      - link "Good Vibes" [ref=e13] [cursor=pointer]:
+        - /url: /
+        - img [ref=e15]
+        - generic [ref=e17]: Good Vibes
+      - navigation [ref=e18]:
+        - link "Accueil" [ref=e19] [cursor=pointer]:
+          - /url: /
+        - link "Boutique" [ref=e20] [cursor=pointer]:
+          - /url: /shop
+      - button "Votre devis" [ref=e22] [cursor=pointer]:
+        - img [ref=e23]
+        - generic [ref=e25]: Votre devis
+  - generic [ref=e26]:
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - generic [ref=e30]:
+          - img [ref=e31]
+          - text: Vente en gros UE · réservé aux pros
+        - heading "Fleur CBD premium, au kilo, prête à expédier." [level=1] [ref=e33]:
+          - text: Fleur CBD premium,
+          - text: au kilo, prête à expédier.
+        - paragraph [ref=e34]: Parcourez les lots en direct, composez votre devis au kilo et obtenez des tarifs dégressifs sur WhatsApp. COA sur chaque lot.
+        - button "Voir les 10 lots disponibles" [ref=e35] [cursor=pointer]:
+          - text: Voir les 10 lots disponibles
+          - img [ref=e36]
+      - generic [ref=e38]:
+        - generic [ref=e39]:
+          - img [ref=e40]
+          - generic [ref=e43]:
+            - strong [ref=e44]: COA vérifié
+            - emphasis [ref=e45]: sur chaque lot
+        - generic [ref=e46]:
+          - strong [ref=e47]: "10"
+          - generic [ref=e48]:
+            - strong [ref=e49]: lots en direct
+            - emphasis [ref=e50]: mis à jour ce matin
+        - generic [ref=e51]:
+          - img [ref=e52]
+          - generic [ref=e54]:
+            - strong [ref=e55]: Conforme UE
+            - emphasis [ref=e56]: < 0,3 % THC
+        - generic [ref=e57]:
+          - img [ref=e58]
+          - generic [ref=e61]:
+            - strong [ref=e62]: Expédition 48 h
+            - emphasis [ref=e63]: documents inclus
+    - generic [ref=e64]:
+      - generic [ref=e65]:
+        - generic [ref=e67]:
+          - img [ref=e69]
+          - heading "COA sur chaque lot" [level=4] [ref=e72]
+          - paragraph [ref=e73]: Un certificat d'analyse complet accompagne chaque lot, téléchargeable dès que votre commande est confirmée.
+        - generic [ref=e75]:
+          - img [ref=e77]
+          - heading "Tarifé au kilo" [level=4] [ref=e80]
+          - paragraph [ref=e81]: Des prix de gros clairs au kilo, avec des paliers dégressifs de plus en plus avantageux à mesure que votre devis grandit.
+        - generic [ref=e83]:
+          - img [ref=e85]
+          - heading "Expédition sous 48 h" [level=4] [ref=e88]
+          - paragraph [ref=e89]: Les lots en stock quittent notre entrepôt UE sous 48 heures, expédiés avec tous les documents nécessaires.
+      - generic [ref=e90]:
+        - generic [ref=e92]:
+          - heading "Les sélections de la semaine, direct de la ferme" [level=2] [ref=e93]
+          - paragraph [ref=e94]: Des lots frais dont nous sommes fiers en ce moment. Ajoutez quelques kilos pour composer votre devis, nous confirmons les tarifs dégressifs sur WhatsApp.
+        - generic [ref=e95]:
+          - article [ref=e97]:
+            - generic [ref=e98]:
+              - img "Harlequin №23 — CBD flower" [ref=e99]
+              - generic [ref=e101]: Greenhouse
+              - generic [ref=e103]: En stock
+              - button "Lire la vidéo du lot" [ref=e104] [cursor=pointer]: ▶
+            - generic [ref=e105]:
+              - heading "Harlequin №23" [level=3] [ref=e106]
+              - paragraph [ref=e107]: Équilibré, greenhouse aux notes d’agrumes
+              - generic [ref=e108]:
+                - generic [ref=e109]: €378 / kg
+                - generic [ref=e110]: €420
+                - generic [ref=e111]: −10 %
+              - paragraph [ref=e112]: dès 10 kg · à partir de 357 €/kg dès 25 kg
+              - generic [ref=e113]:
+                - button "Détails" [ref=e114] [cursor=pointer]
+                - button "Ajouter au devis" [ref=e115] [cursor=pointer]
+          - article [ref=e117]:
+            - generic [ref=e118]:
+              - img "Gorilla Glue CBD — CBD flower" [ref=e119]
+              - generic [ref=e121]: Indoor
+              - generic [ref=e123]: Stock faible · 6 kg restants
+              - button "Lire la vidéo du lot" [ref=e124] [cursor=pointer]: ▶
+            - generic [ref=e125]:
+              - heading "Gorilla Glue CBD" [level=3] [ref=e126]
+              - paragraph [ref=e127]: Indoor top-shelf, dense et résineux
+              - generic [ref=e128]:
+                - generic [ref=e129]: €549 / kg
+                - generic [ref=e130]: €610
+                - generic [ref=e131]: −10 %
+              - paragraph [ref=e132]: dès 5 kg · indoor premium
+              - generic [ref=e133]:
+                - button "Détails" [ref=e134] [cursor=pointer]
+                - button "Ajouter au devis" [ref=e135] [cursor=pointer]
+          - article [ref=e137]:
+            - generic [ref=e138]:
+              - img "Lemon Haze — CBD flower" [ref=e139]
+              - generic [ref=e141]: Outdoor
+              - generic [ref=e143]: En stock
+              - button "Lire la vidéo du lot" [ref=e144] [cursor=pointer]: ▶
+            - generic [ref=e145]:
+              - heading "Lemon Haze" [level=3] [ref=e146]
+              - paragraph [ref=e147]: Outdoor lumineux et zesté
+              - generic [ref=e148]:
+                - generic [ref=e149]: €306 / kg
+                - generic [ref=e150]: €340
+                - generic [ref=e151]: −10 %
+              - paragraph [ref=e152]: dès 10 kg · le meilleur rapport au kilo
+              - generic [ref=e153]:
+                - button "Détails" [ref=e154] [cursor=pointer]
+                - button "Ajouter au devis" [ref=e155] [cursor=pointer]
+          - article [ref=e157]:
+            - generic [ref=e158]:
+              - img "Amnesia CBD — CBD flower" [ref=e159]
+              - generic [ref=e161]: Greenhouse
+              - generic [ref=e163]: Promo · 8 derniers kg
+              - button "Lire la vidéo du lot" [ref=e164] [cursor=pointer]: ▶
+            - generic [ref=e165]:
+              - heading "Amnesia CBD" [level=3] [ref=e166]
+              - paragraph [ref=e167]: Lot de déstockage — part vite
+              - generic [ref=e168]:
+                - generic [ref=e169]: €260 / kg
+                - generic [ref=e170]: €330
+                - generic [ref=e171]: −21 %
+              - paragraph [ref=e172]: jusqu’à épuisement des stocks
+              - generic [ref=e173]:
+                - button "Détails" [ref=e174] [cursor=pointer]
+                - button "Ajouter au devis" [ref=e175] [cursor=pointer]
+        - button "Voir les 10 lots" [ref=e177] [cursor=pointer]:
+          - text: Voir les 10 lots
+          - img [ref=e178]
+      - generic [ref=e180]:
+        - generic [ref=e182]:
+          - heading "Un catalogue de botaniques, classé à votre façon" [level=2] [ref=e183]
+          - paragraph [ref=e184]: De l'indoor dense à l'outdoor cultivé au soleil, du trim en vrac au kief tamisé à sec. Accédez directement au profil que vos clients demandent.
+        - generic [ref=e185]:
+          - link "Indoor 2 lots en direct" [ref=e186] [cursor=pointer]:
+            - /url: /shop?cat=Indoor
+            - img [ref=e188]
+            - generic [ref=e191]: Indoor
+            - generic [ref=e192]: 2 lots en direct
+          - link "Glasshouse-Lamps 1 lots en direct" [ref=e193] [cursor=pointer]:
+            - /url: /shop?cat=Glasshouse-Lamps
+            - img [ref=e195]
+            - generic [ref=e198]: Glasshouse-Lamps
+            - generic [ref=e199]: 1 lots en direct
+          - link "Glasshouse 1 lots en direct" [ref=e200] [cursor=pointer]:
+            - /url: /shop?cat=Glasshouse
+            - img [ref=e202]
+            - generic [ref=e205]: Glasshouse
+            - generic [ref=e206]: 1 lots en direct
+          - link "Greenhouse 2 lots en direct" [ref=e207] [cursor=pointer]:
+            - /url: /shop?cat=Greenhouse
+            - img [ref=e209]
+            - generic [ref=e212]: Greenhouse
+            - generic [ref=e213]: 2 lots en direct
+          - link "Outdoor 1 lots en direct" [ref=e214] [cursor=pointer]:
+            - /url: /shop?cat=Outdoor
+            - img [ref=e216]
+            - generic [ref=e219]: Outdoor
+            - generic [ref=e220]: 1 lots en direct
+          - link "Kief 1 lots en direct" [ref=e221] [cursor=pointer]:
+            - /url: /shop?cat=Kief
+            - img [ref=e223]
+            - generic [ref=e226]: Kief
+            - generic [ref=e227]: 1 lots en direct
+          - link "Small Buds 1 lots en direct" [ref=e228] [cursor=pointer]:
+            - /url: /shop?cat=Small%20Buds
+            - img [ref=e230]
+            - generic [ref=e233]: Small Buds
+            - generic [ref=e234]: 1 lots en direct
+          - link "Trim En gros uniquement" [ref=e235] [cursor=pointer]:
+            - /url: /shop?cat=Trim
+            - img [ref=e237]
+            - generic [ref=e240]: Trim
+            - generic [ref=e241]: En gros uniquement
+      - generic [ref=e243]:
+        - generic [ref=e244]:
+          - strong [ref=e245]: Première commande en gros ? −5 % dès 10 kg
+          - generic [ref=e246]: Mentionnez le code lorsque notre équipe confirme votre devis.
+        - generic [ref=e247]: GOODSTART5
+      - generic [ref=e249]:
+        - generic [ref=e250]:
+          - img [ref=e251]
+          - blockquote [ref=e253]: « Good Vibes est notre source fiable depuis un an. Des lots réguliers, des prix au kilo honnêtes et des documents qui ne retardent jamais une livraison. »
+          - generic [ref=e254]:
+            - generic [ref=e255]:
+              - generic [ref=e256]: MB
+              - generic [ref=e257]: JR
+              - generic [ref=e258]: "+3"
+            - generic [ref=e259]: Marc B. · chaîne de boutiques CBD, Lyon
+        - generic [ref=e260]:
+          - heading "Bon à savoir" [level=3] [ref=e261]
+          - generic [ref=e262]:
+            - img [ref=e263]
+            - generic [ref=e266]:
+              - text: Les devis sont valables
+              - strong [ref=e267]: 24 heures
+              - text: . Les lots à rotation rapide comme le GH-0724 peuvent partir en une journée.
+          - generic [ref=e268]:
+            - img [ref=e269]
+            - generic [ref=e272]:
+              - text: Chaque lot est expédié avec son
+              - strong [ref=e273]: certificat d'analyse
+              - text: et ses documents d'export.
+          - button "Composer mon devis" [ref=e274] [cursor=pointer]:
+            - text: Composer mon devis
+            - img [ref=e275]
+  - contentinfo [ref=e277]:
+    - generic [ref=e278]:
+      - generic [ref=e279]:
+        - link "Good Vibes" [ref=e280] [cursor=pointer]:
+          - /url: /
+          - img [ref=e282]
+          - generic [ref=e284]: Good Vibes
+        - generic [ref=e285]:
+          - link "WhatsApp" [ref=e286] [cursor=pointer]:
+            - /url: https://wa.me/33600000000
+            - img [ref=e287]
+          - link "Instagram" [ref=e289] [cursor=pointer]:
+            - /url: https://instagram.com
+            - img [ref=e290]
+          - link "E-mail" [ref=e292] [cursor=pointer]:
+            - /url: mailto:pro@goodvibes.eu
+            - img [ref=e293]
+      - generic [ref=e296]:
+        - generic [ref=e297]:
+          - paragraph [ref=e298]: © 2026 Good Vibes
+          - paragraph [ref=e299]: Réservé aux professionnels · 18+ · Prix de gros HT
+        - generic [ref=e300]:
+          - generic [ref=e301]:
+            - link "Accueil" [ref=e302] [cursor=pointer]:
+              - /url: /
+            - link "Boutique" [ref=e303] [cursor=pointer]:
+              - /url: /shop
+            - link "Votre devis" [ref=e304] [cursor=pointer]:
+              - /url: /cart
+            - link "Finaliser le devis" [ref=e305] [cursor=pointer]:
+              - /url: /checkout
+          - generic [ref=e306]:
+            - link "Mentions légales" [ref=e307] [cursor=pointer]:
+              - /url: /shop
+            - link "Confidentialité" [ref=e308] [cursor=pointer]:
+              - /url: /shop
+            - link "CGV" [ref=e309] [cursor=pointer]:
+              - /url: /shop
+  - button "Discuter sur WhatsApp" [ref=e310] [cursor=pointer]: ✆

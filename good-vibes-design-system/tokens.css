@@ -1,0 +1,173 @@
+/* ==========================================================================
+   Good Vibes Botanic — design tokens (light only)
+   Single source of truth. Components reference these vars, never raw values.
+   ========================================================================== */
+
+/* Proxima placeholder — files not present yet; Arial falls back cleanly. */
+@font-face {
+  font-family: "ProximaNova";
+  src: local("Proxima Nova"), local("ProximaNova");
+  /* placeholder: add  src: url("fonts/ProximaNova-Regular.woff2") format("woff2");  when files land */
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "ProximaNova-fallback";
+  src: local("Arial");
+  size-adjust: 99%;
+  ascent-override: 96%;
+  font-display: swap;
+}
+
+:root {
+  /* ------------------------------------------------------------------ */
+  /* COLOR — ramps                                                       */
+  /* ------------------------------------------------------------------ */
+  /* green: botanical primary ramp (anchors: forest #1F5D3A, CTA #3FA34D, sage #8BAD6A) */
+  --green-50:  #E9F3EC;  /* mint section wash */
+  --green-100: #DFEDDD;
+  --green-200: #BFD9BC;
+  --green-300: #8BAD6A;  /* heritage sage — exact */
+  --green-400: #63A968;
+  --green-500: #3FA34D;  /* bright CTA green */
+  --green-600: #2C7A47;
+  --green-700: #1F5D3A;  /* deep forest — primary brand */
+  --green-800: #1A4D30;
+  --green-900: #143D26;
+
+  /* gold: secondary accent (badges, highlights, "save X%") */
+  --gold-50:  #FDF6DF;
+  --gold-100: #FBF0D0;
+  --gold-300: #F3D268;
+  --gold-500: #EBB61E;
+  --gold-600: #C99912;
+  --gold-700: #8A6A0C;  /* text-safe gold on light */
+
+  /* coral: sale flags / alerts ONLY */
+  --coral-100: #FBDDD7;
+  --coral-500: #E8503A;
+  --coral-700: #B03422;
+
+  /* neutrals: light canvas */
+  --neutral-0:    #FFFFFF;  /* cards */
+  --neutral-25:   #FAFCF7;  /* off-white canvas */
+  --neutral-50:   #F4F7F1;
+  --neutral-100:  #E9EEE7;
+  --neutral-200:  #DCE7DE;  /* lines */
+  --neutral-400:  #93A398;
+  --neutral-600:  #5B6B60;
+  --neutral-800:  #2A3A30;
+  --neutral-900:  #14231B;  /* near-black ink */
+
+  --cream: #F7EAC8;  /* warm section wash */
+
+  /* ------------------------------------------------------------------ */
+  /* COLOR — semantic                                                    */
+  /* ------------------------------------------------------------------ */
+  --color-bg:            var(--neutral-25);
+  --color-bg-mint:       var(--green-50);
+  --color-bg-cream:      var(--cream);
+  --color-surface:       var(--neutral-0);
+  --color-ink:           var(--neutral-900);
+  --color-ink-muted:     var(--neutral-600);
+  --color-ink-faint:     var(--neutral-400);
+  --color-ink-inverse:   var(--neutral-0);   /* text on brand green */
+  --color-line:          var(--neutral-200);
+  --color-line-strong:   var(--neutral-400);
+
+  --color-brand:         var(--green-700);   /* buttons, headings, icons */
+  --color-brand-hover:   var(--green-800);
+  --color-brand-active:  var(--green-900);
+  --color-brand-strong:  var(--green-500);   /* bright CTA */
+  --color-brand-soft:    var(--green-100);   /* chips, tints */
+  --color-brand-wash:    var(--green-50);
+
+  --color-accent-gold:       var(--gold-500);
+  --color-accent-gold-soft:  var(--gold-100);
+  --color-accent-gold-ink:   var(--gold-700); /* gold as text on light */
+
+  --color-sale-coral:       var(--coral-500); /* sale flags / alerts only */
+  --color-sale-coral-soft:  var(--coral-100);
+  --color-sale-coral-ink:   var(--coral-700);
+
+  --color-success:       var(--green-500);
+  --color-success-soft:  var(--green-100);
+  --color-warning:       var(--gold-600);
+  --color-danger:        var(--coral-700);
+
+  --color-focus:         var(--green-500);
+  --focus-ring: 0 0 0 3px color-mix(in srgb, var(--color-focus) 35%, transparent);
+
+  --color-whatsapp:        #25D366;
+  --color-whatsapp-hover:  #1EBE5A;
+
+  /* ------------------------------------------------------------------ */
+  /* TYPE                                                                */
+  /* ------------------------------------------------------------------ */
+  --font-sans: "ProximaNova", "ProximaNova-fallback", Arial, sans-serif;
+  --font-tnum: "tnum" 1;   /* tabular figures for per-kg tier tables & prices */
+
+  --text-xs:      0.75rem;
+  --text-sm:      0.875rem;
+  --text-base:    1rem;
+  --text-md:      1.125rem;
+  --text-lg:      clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --text-xl:      clamp(1.5rem, 1.3rem + 1vw, 2rem);
+  --text-2xl:     clamp(1.9rem, 1.5rem + 1.8vw, 2.75rem);
+  --text-display: clamp(2.4rem, 1.8rem + 3vw, 4rem);
+
+  --weight-regular:  400;
+  --weight-semibold: 600;
+  --weight-bold:     700;
+  --weight-black:    800;
+
+  --leading-tight:  1.1;
+  --leading-snug:   1.3;
+  --leading-normal: 1.55;
+
+  /* ------------------------------------------------------------------ */
+  /* SPACE                                                               */
+  /* ------------------------------------------------------------------ */
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.5rem;
+  --space-6:  2rem;
+  --space-7:  3rem;
+  --space-8:  4rem;
+  --space-section: clamp(3rem, 6vw, 5rem);
+  --space-gutter:  clamp(1rem, 3vw, 2rem);
+  --container-max: 1240px;
+
+  /* ------------------------------------------------------------------ */
+  /* RADII                                                               */
+  /* ------------------------------------------------------------------ */
+  --radius-pill:  999px;
+  --radius-btn:   12px;
+  --radius-input: 11px;
+  --radius-card:  16px;
+  --radius-modal: 20px;
+
+  /* ------------------------------------------------------------------ */
+  /* ELEVATION — one soft green-tinted shadow                            */
+  /* ------------------------------------------------------------------ */
+  --shadow-soft: 0 8px 24px -8px rgba(31, 93, 58, 0.18);
+  --shadow-lift: 0 16px 40px -12px rgba(31, 93, 58, 0.24); /* modals/drawer */
+
+  /* ------------------------------------------------------------------ */
+  /* Z-INDEX                                                             */
+  /* ------------------------------------------------------------------ */
+  --z-header:  100;
+  --z-float:   150;   /* WhatsApp float */
+  --z-drawer:  200;
+  --z-modal:   300;
+
+  /* ------------------------------------------------------------------ */
+  /* MOTION                                                              */
+  /* ------------------------------------------------------------------ */
+  --motion-fast: 150ms;
+  --motion-base: 250ms;
+  --ease-out:    cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1); /* playful pops: badges, hearts */
+}

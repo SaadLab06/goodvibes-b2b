@@ -1,0 +1,389 @@
+- generic [active] [ref=f7e1]:
+  - generic [ref=f7e4]:
+    - generic [ref=f7e5]:
+      - generic [ref=f7e6]: Premier échantillon offert pour tester la qualité. Contactez-nous.
+      - generic [ref=f7e8]:
+        - link "WEWANTWEED" [ref=f7e9] [cursor=pointer]:
+          - /url: "#top"
+          - generic [ref=f7e11]: WEWANTWEED
+        - generic [ref=f7e12]:
+          - link "Lots dispo" [ref=f7e13] [cursor=pointer]:
+            - /url: "#lots"
+          - link "Échantillon" [ref=f7e14] [cursor=pointer]:
+            - /url: "#echantillon"
+          - link "Process" [ref=f7e15] [cursor=pointer]:
+            - /url: "#process"
+          - link "FAQ" [ref=f7e16] [cursor=pointer]:
+            - /url: "#faq"
+          - generic [ref=f7e17]:
+            - generic [ref=f7e18]: Panier
+            - generic [ref=f7e19]: "0"
+          - link "WhatsApp" [ref=f7e20] [cursor=pointer]:
+            - /url: https://wa.me/33648091511
+    - generic [ref=f7e22]:
+      - generic [ref=f7e23]:
+        - generic [ref=f7e24]: CBD Strain Hunter
+        - heading "Nous fournissons ce qu'il manque dans votre catalogue." [level=1] [ref=f7e26]:
+          - text: Nous fournissons
+          - text: ce qu'il manque
+          - text: dans votre catalogue.
+        - paragraph [ref=f7e27]: Augmentez votre taux de ré-achat & votre satisfaction client avec des produits adaptés
+        - generic [ref=f7e28]:
+          - link "Voir les lots dispo →" [ref=f7e29] [cursor=pointer]:
+            - /url: "#lots"
+            - text: Voir les lots dispo
+            - generic [ref=f7e30]: →
+          - link "Contact WhatsApp" [ref=f7e31] [cursor=pointer]:
+            - /url: "#contact"
+      - generic [ref=f7e32]:
+        - generic [ref=f7e34]:
+          - generic:
+            - button "Replace"
+            - button "Remove"
+        - generic [ref=f7e36]: ● Fini les mauvaises surprises lors des réceptions
+    - generic [ref=f7e39]:
+      - img "Fleurs CBD indoor triées à la main avant expédition" [ref=f7e41]
+      - generic [ref=f7e42]:
+        - generic [ref=f7e43]: Le constat
+        - paragraph [ref=f7e45]: "Après 8 ans en tant que fondateur d'une marque CBD, le constat est simple : la majorité des fournisseurs sont catastrophiques. Entre les escrocs et les mythos, c'est difficile de ne pas s'arracher les cheveux."
+        - paragraph [ref=f7e46]: Je vous propose d'être votre partenaire HUMAIN, pour les produits que vous n'arrivez pas à sourcer, ou que vous achetez trop cher.
+    - generic [ref=f7e47]:
+      - generic [ref=f7e48]:
+        - heading "Nos règles" [level=2] [ref=f7e49]
+        - generic [ref=f7e50]: Non négociables.
+      - generic [ref=f7e51]:
+        - generic [ref=f7e52]:
+          - generic [ref=f7e54]: ✓
+          - generic [ref=f7e55]: Le produit que vous commandez
+          - generic [ref=f7e56]: Ce que vous voyez, c’est ce que vous recevez. Même lot, même qualité, zéro substitution. Pas de mauvaise surprise à la réception.
+        - generic [ref=f7e57]:
+          - generic [ref=f7e59]: €
+          - generic [ref=f7e60]: Remboursé si problème
+          - generic [ref=f7e61]: Pas satisfait, ou le moindre souci sur la commande ? Vous renvoyez, on rembourse. On n’est pas là pour arnaquer.
+        - generic [ref=f7e62]:
+          - generic [ref=f7e64]: 24h
+          - generic [ref=f7e65]: Livraison 24h France
+          - generic [ref=f7e66]: Commande validée avant 14h, expédiée le jour même. Métropole.
+        - generic [ref=f7e67]:
+          - generic [ref=f7e69]: ☺
+          - generic [ref=f7e70]: Un vrai interlocuteur
+          - generic [ref=f7e71]: Vous parlez à quelqu’un qui connaît les produits. Pas de blabla commercial, pas de promesses en l’air. Un avis honnête sur ce que vous achetez.
+    - generic [ref=f7e72]:
+      - generic [ref=f7e73]:
+        - generic [ref=f7e74]:
+          - generic [ref=f7e75]: Stock en temps réel
+          - heading "Lots disponibles" [level=2] [ref=f7e76]
+        - generic [ref=f7e77]: Prix HT · FDP 20€ · Panachage possible
+      - generic [ref=f7e78]:
+        - generic [ref=f7e79]:
+          - generic [ref=f7e80]:
+            - generic [ref=f7e81]:
+              - generic:
+                - button "Replace"
+                - button "Remove"
+            - generic [ref=f7e83]: Drop
+          - generic [ref=f7e84]:
+            - generic [ref=f7e85]:
+              - generic [ref=f7e86]: Gorilla Glue
+              - generic [ref=f7e87]: THC < 0,3%
+            - generic [ref=f7e88]:
+              - generic [ref=f7e89]: "Taille : Têtes moyennes, denses"
+              - generic [ref=f7e90]: "Odeur : Terreux, pin, résine"
+              - generic [ref=f7e91]: "Couleur : Vert foncé, trichomes blancs"
+              - generic [ref=f7e92]: "Notre avis : Du collant, du goût, une vraie indoor de tous les jours qui ne déçoit jamais en boutique."
+            - generic [ref=f7e93]:
+              - generic [ref=f7e94]:
+                - generic [ref=f7e95]: 100 g
+                - generic [ref=f7e96]: 320 €
+              - generic [ref=f7e97]:
+                - generic [ref=f7e98]: 250 g
+                - generic [ref=f7e99]: 750 €
+              - generic [ref=f7e100]:
+                - generic [ref=f7e101]: 500 g
+                - generic [ref=f7e102]: 1 400 €
+              - generic [ref=f7e103]:
+                - generic [ref=f7e104]: 1 kg
+                - generic [ref=f7e105]: 2 600 €
+              - generic [ref=f7e106]:
+                - text: Plus d'1 kg ?
+                - link "Contactez-nous" [ref=f7e107] [cursor=pointer]:
+                  - /url: "#contact"
+            - button "Ajouter au panier" [ref=f7e108] [cursor=pointer]
+        - generic [ref=f7e109]:
+          - generic [ref=f7e110]:
+            - generic [ref=f7e111]:
+              - generic:
+                - button "Replace"
+                - button "Remove"
+            - generic [ref=f7e113]: Nouveau
+          - generic [ref=f7e114]:
+            - generic [ref=f7e115]:
+              - generic [ref=f7e116]: Amnesia Haze
+              - generic [ref=f7e117]: THC < 0,3%
+            - generic [ref=f7e118]:
+              - generic [ref=f7e119]: "Taille : Têtes aérées, allongées"
+              - generic [ref=f7e120]: "Odeur : Agrumes, citron, sativa"
+              - generic [ref=f7e121]: "Couleur : Vert clair, pistils orangés"
+              - generic [ref=f7e122]: "Notre avis : La haze classique bien faite. Nez puissant, ça tourne vite, un must si vous manquez de sativa."
+            - generic [ref=f7e123]:
+              - generic [ref=f7e124]:
+                - generic [ref=f7e125]: 100 g
+                - generic [ref=f7e126]: 300 €
+              - generic [ref=f7e127]:
+                - generic [ref=f7e128]: 250 g
+                - generic [ref=f7e129]: 700 €
+              - generic [ref=f7e130]:
+                - generic [ref=f7e131]: 500 g
+                - generic [ref=f7e132]: 1 300 €
+              - generic [ref=f7e133]:
+                - generic [ref=f7e134]: 1 kg
+                - generic [ref=f7e135]: 2 400 €
+              - generic [ref=f7e136]:
+                - text: Plus d'1 kg ?
+                - link "Contactez-nous" [ref=f7e137] [cursor=pointer]:
+                  - /url: "#contact"
+            - button "Ajouter au panier" [ref=f7e138] [cursor=pointer]
+        - generic [ref=f7e139]:
+          - generic [ref=f7e140]:
+            - generic [ref=f7e141]:
+              - generic:
+                - button "Replace"
+                - button "Remove"
+            - generic [ref=f7e143]: Drop
+          - generic [ref=f7e144]:
+            - generic [ref=f7e145]:
+              - generic [ref=f7e146]: Purple Punch
+              - generic [ref=f7e147]: THC < 0,3%
+            - generic [ref=f7e148]:
+              - generic [ref=f7e149]: "Taille : Compacte, petites têtes"
+              - generic [ref=f7e150]: "Odeur : Raisin, fruits rouges, sucré"
+              - generic [ref=f7e151]: "Couleur : Reflets violets profonds"
+              - generic [ref=f7e152]: "Notre avis : Belle pièce visuelle, le violet fait vendre. Stock limité, je n’en aurai pas toujours."
+            - generic [ref=f7e153]:
+              - generic [ref=f7e154]:
+                - generic [ref=f7e155]: 100 g
+                - generic [ref=f7e156]: 350 €
+              - generic [ref=f7e157]:
+                - generic [ref=f7e158]: 250 g
+                - generic [ref=f7e159]: 820 €
+              - generic [ref=f7e160]:
+                - generic [ref=f7e161]: 500 g
+                - generic [ref=f7e162]: 1 550 €
+              - generic [ref=f7e163]:
+                - generic [ref=f7e164]: 1 kg
+                - generic [ref=f7e165]: 2 900 €
+              - generic [ref=f7e166]:
+                - text: Plus d'1 kg ?
+                - link "Contactez-nous" [ref=f7e167] [cursor=pointer]:
+                  - /url: "#contact"
+            - button "Ajouter au panier" [ref=f7e168] [cursor=pointer]
+        - generic [ref=f7e169]:
+          - generic [ref=f7e171]:
+            - generic:
+              - button "Replace"
+              - button "Remove"
+          - generic [ref=f7e173]:
+            - generic [ref=f7e174]:
+              - generic [ref=f7e175]: OG Kush
+              - generic [ref=f7e176]: THC < 0,3%
+            - generic [ref=f7e177]:
+              - generic [ref=f7e178]: "Taille : Têtes moyennes, serrées"
+              - generic [ref=f7e179]: "Odeur : Pin, diesel, terreux"
+              - generic [ref=f7e180]: "Couleur : Vert olive, trichomes nets"
+              - generic [ref=f7e181]: "Notre avis : La valeur sûre. Si vous ne deviez en prendre qu’une, ce serait celle-là. Rapport qualité/prix imbattable."
+            - generic [ref=f7e182]:
+              - generic [ref=f7e183]:
+                - generic [ref=f7e184]: 100 g
+                - generic [ref=f7e185]: 310 €
+              - generic [ref=f7e186]:
+                - generic [ref=f7e187]: 250 g
+                - generic [ref=f7e188]: 720 €
+              - generic [ref=f7e189]:
+                - generic [ref=f7e190]: 500 g
+                - generic [ref=f7e191]: 1 350 €
+              - generic [ref=f7e192]:
+                - generic [ref=f7e193]: 1 kg
+                - generic [ref=f7e194]: 2 500 €
+              - generic [ref=f7e195]:
+                - text: Plus d'1 kg ?
+                - link "Contactez-nous" [ref=f7e196] [cursor=pointer]:
+                  - /url: "#contact"
+            - button "Ajouter au panier" [ref=f7e197] [cursor=pointer]
+    - generic [ref=f7e200]:
+      - generic [ref=f7e201]:
+        - generic [ref=f7e202]: Stock non affiché
+        - heading "Vous cherchez un produit précis ?" [level=3] [ref=f7e204]
+        - paragraph [ref=f7e205]: Ce que vous voyez ici n'est qu'une partie de ce qu'on a. On garde des dizaines de références en stock qui ne sont pas affichées. Une variété précise, un profil particulier, un budget à tenir ? Dites-nous ce que vous cherchez, on a probablement ce qu'il vous faut.
+      - link "Contact WhatsApp →" [ref=f7e206] [cursor=pointer]:
+        - /url: "#contact"
+        - text: Contact WhatsApp
+        - generic [ref=f7e207]: →
+    - generic [ref=f7e209]:
+      - generic [ref=f7e210]:
+        - generic [ref=f7e211]: Échantillon offert
+        - heading "Testez avant de commander." [level=2] [ref=f7e213]
+        - paragraph [ref=f7e214]: On échange sur vos besoins, puis on vous envoie les échantillons adaptés. Vous jugez la qualité par vous-même. Pas de blabla, le produit parle.
+        - link "Demander mon échantillon →" [ref=f7e215] [cursor=pointer]:
+          - /url: "#contact"
+          - text: Demander mon échantillon
+          - generic [ref=f7e216]: →
+      - generic [ref=f7e217]:
+        - generic [ref=f7e218]:
+          - generic [ref=f7e219]: "01"
+          - generic [ref=f7e220]: "Vous nous contactez et on échange sur vos besoins : ce que vous vendez, ce qui vous manque, ce que vous cherchez."
+        - generic [ref=f7e221]:
+          - generic [ref=f7e222]: "02"
+          - generic [ref=f7e223]: On sélectionne les variétés adaptées et on vous envoie les échantillons.
+        - generic [ref=f7e224]:
+          - generic [ref=f7e225]: "03"
+          - generic [ref=f7e226]: Vous jugez en main. Si ça vous va, on passe commande.
+    - generic [ref=f7e227]:
+      - heading "Comment on bosse" [level=2] [ref=f7e228]
+      - paragraph [ref=f7e229]: Pas de guignol qui demande à son chef. Les règles sont claires.
+      - generic [ref=f7e230]:
+        - generic [ref=f7e231]:
+          - generic [ref=f7e234]: "1"
+          - generic [ref=f7e236]: Commande
+          - generic [ref=f7e237]: Vous validez via le site ou WhatsApp. On vous envoie le pro forma.
+        - generic [ref=f7e238]:
+          - generic [ref=f7e241]: "2"
+          - generic [ref=f7e243]: Paiement
+          - generic [ref=f7e244]: "Première commande : on prépare dès réception de la preuve de virement."
+        - generic [ref=f7e245]:
+          - generic [ref=f7e248]: "3"
+          - generic [ref=f7e250]: Expédition
+          - generic [ref=f7e251]: Paiement reçu avant 14h = expédié dans la journée. Photo du colis envoyée avant départ.
+        - generic [ref=f7e252]:
+          - generic [ref=f7e255]: "4"
+          - generic [ref=f7e257]: Livraison 24h
+          - generic [ref=f7e258]: Colis chez vous le lendemain. SMS du livreur, et on vous confirme la livraison de notre côté.
+        - generic [ref=f7e259]:
+          - generic [ref=f7e262]: "5"
+          - generic [ref=f7e264]: Réception
+          - generic [ref=f7e265]: Vous recevez exactement ce que vous avez commandé. Analyses jointes dans le carton. Zéro mauvaise surprise.
+      - generic [ref=f7e266]: // On reste joignables 7/7, presque 24h/24. Une question, un souci ? On répond. Pas de répondeur, pas de « je vais demander à mon chef ».
+    - generic [ref=f7e267]:
+      - heading "Ce qui nous sépare des autres" [level=2] [ref=f7e268]
+      - generic [ref=f7e269]:
+        - generic [ref=f7e270]:
+          - generic [ref=f7e271]: Le critère
+          - generic [ref=f7e272]: Fournisseur lambda
+          - generic [ref=f7e273]: WeWantWeed
+        - generic [ref=f7e274]:
+          - generic [ref=f7e275]: Conformité du produit
+          - generic [ref=f7e276]:
+            - generic [ref=f7e277]: ✕
+            - generic [ref=f7e278]: Aléatoire
+          - generic [ref=f7e279]:
+            - generic [ref=f7e280]: ✓
+            - generic [ref=f7e281]: Exactement ce que vous commandez
+        - generic [ref=f7e282]:
+          - generic [ref=f7e283]: Vision
+          - generic [ref=f7e284]:
+            - generic [ref=f7e285]: ✕
+            - generic [ref=f7e286]: Court terme
+          - generic [ref=f7e287]:
+            - generic [ref=f7e288]: ✓
+            - generic [ref=f7e289]: Long terme
+        - generic [ref=f7e290]:
+          - generic [ref=f7e291]: Délais de livraison
+          - generic [ref=f7e292]:
+            - generic [ref=f7e293]: ✕
+            - generic [ref=f7e294]: Flous, jamais de date ferme
+          - generic [ref=f7e295]:
+            - generic [ref=f7e296]: ✓
+            - generic [ref=f7e297]: 24h chrono, date ferme
+        - generic [ref=f7e298]:
+          - generic [ref=f7e299]: Délais d’expédition
+          - generic [ref=f7e300]:
+            - generic [ref=f7e301]: ✕
+            - generic [ref=f7e302]: Lent, aléatoire
+          - generic [ref=f7e303]:
+            - generic [ref=f7e304]: ✓
+            - generic [ref=f7e305]: Expédié le jour même si payé avant 14h
+        - generic [ref=f7e306]:
+          - generic [ref=f7e307]: Interlocuteur
+          - generic [ref=f7e308]:
+            - generic [ref=f7e309]: ✕
+            - generic [ref=f7e310]: Ne connaît pas le produit
+          - generic [ref=f7e311]:
+            - generic [ref=f7e312]: ✓
+            - generic [ref=f7e313]: Un vrai connaisseur, dispo 7/7
+        - generic [ref=f7e314]:
+          - generic [ref=f7e315]: Analyses
+          - generic [ref=f7e316]:
+            - generic [ref=f7e317]: ✕
+            - generic [ref=f7e318]: Absentes
+          - generic [ref=f7e319]:
+            - generic [ref=f7e320]: ✓
+            - generic [ref=f7e321]: Jointes au carton + par mail
+        - generic [ref=f7e322]:
+          - generic [ref=f7e323]: En cas de souci
+          - generic [ref=f7e324]:
+            - generic [ref=f7e325]: ✕
+            - generic [ref=f7e326]: SAV inexistant
+          - generic [ref=f7e327]:
+            - generic [ref=f7e328]: ✓
+            - generic [ref=f7e329]: On reprend, on rembourse
+        - generic [ref=f7e330]:
+          - generic [ref=f7e331]: Honnêteté
+          - generic [ref=f7e332]:
+            - generic [ref=f7e333]: ✕
+            - generic [ref=f7e334]: Mythomane, raconte n’importe quoi
+          - generic [ref=f7e335]:
+            - generic [ref=f7e336]: ✓
+            - generic [ref=f7e337]: Pas besoin de mentir, le produit parle
+    - generic [ref=f7e339]:
+      - generic [ref=f7e340]:
+        - blockquote [ref=f7e341]:
+          - generic [ref=f7e343]: Qui sommes-nous ?
+          - paragraph [ref=f7e344]: Fondateur d'une marque CBD en ligne, j'ai expédié plus de 100 000 commandes dans toute l'Europe.
+          - paragraph [ref=f7e345]: "Depuis 2018 dans le CBD, je sais ce qui fonctionne et ce qui ne fonctionne pas. Je fais de plus en plus de volume, alors je passe naturellement au B2B. Ma marque affiche 9,7/10 de satisfaction client : la satisfaction, c'est mon dada. J'applique au B2B les règles qui marchent en B2C, tout simplement."
+          - generic [ref=f7e346]:
+            - generic [ref=f7e347]: W
+            - generic [ref=f7e348]: WeWantWeed
+            - generic [ref=f7e350]: Fondateur
+        - heading "FAQ" [level=2] [ref=f7e351]
+        - generic [ref=f7e352]:
+          - generic [ref=f7e353]:
+            - generic [ref=f7e354]: Quel est le minimum de commande ?
+            - generic [ref=f7e355]: Il n’y a pas de minimum de commande.
+          - generic [ref=f7e356]:
+            - generic [ref=f7e357]: Quels moyens de paiement ?
+            - generic [ref=f7e358]: Carte bancaire ou virement.
+          - generic [ref=f7e359]:
+            - generic [ref=f7e360]: Faut-il un SIRET ?
+            - generic [ref=f7e361]: Oui. Activité réservée aux professionnels.
+          - generic [ref=f7e362]:
+            - generic [ref=f7e363]: Et si je change d’avis ?
+            - generic [ref=f7e364]: Vous renvoyez la commande, on vous rembourse. Simple.
+      - generic [ref=f7e365]:
+        - generic [ref=f7e366]: Contact direct
+        - heading "Ton contact ? Un amateur de weed." [level=3] [ref=f7e367]
+        - paragraph [ref=f7e368]: Pas un commercial qui s'y connaît pas. On parle qualité, terpènes et logistique, entre pros.
+        - link "Écrire sur WhatsApp" [ref=f7e369] [cursor=pointer]:
+          - /url: https://wa.me/33648091511
+        - link "+33 6 48 09 15 11" [ref=f7e370] [cursor=pointer]:
+          - /url: https://wa.me/33648091511
+    - contentinfo [ref=f7e371]:
+      - generic [ref=f7e372]:
+        - generic [ref=f7e373]:
+          - generic [ref=f7e376]: WEWANTWEED
+          - paragraph [ref=f7e377]: Réservé aux professionnels. Produits CBD <0,3% THC conformes à la réglementation.
+        - generic [ref=f7e378]:
+          - generic [ref=f7e379]:
+            - generic [ref=f7e380]: Contact
+            - link "+33 6 48 09 15 11" [ref=f7e381] [cursor=pointer]:
+              - /url: https://wa.me/33648091511
+            - link "contact@wewantweed.fr" [ref=f7e382] [cursor=pointer]:
+              - /url: mailto:contact@wewantweed.fr
+          - generic [ref=f7e383]:
+            - generic [ref=f7e384]: Infos
+            - link "Mentions légales" [ref=f7e385] [cursor=pointer]:
+              - /url: "#"
+            - link "CGV B2B" [ref=f7e386] [cursor=pointer]:
+              - /url: "#"
+            - link "Confidentialité" [ref=f7e387] [cursor=pointer]:
+              - /url: "#"
+      - generic [ref=f7e388]: © 2026 WeWantWeed.
+  - button "Basculer clair / sombre" [ref=f7e389] [cursor=pointer]: ☀

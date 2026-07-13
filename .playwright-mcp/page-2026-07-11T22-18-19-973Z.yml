@@ -1,0 +1,111 @@
+- generic [active] [ref=f5e1]:
+  - banner [ref=f5e2]:
+    - generic [ref=f5e3]:
+      - link "WEWANTWEED" [ref=f5e4] [cursor=pointer]:
+        - /url: https://wewantweed.fr/
+      - link "WhatsApp" [ref=f5e7] [cursor=pointer]:
+        - /url: https://wa.me/33648091511
+  - main [ref=f5e8]:
+    - generic [ref=f5e9]:
+      - complementary [ref=f5e10]:
+        - generic [ref=f5e11]:
+          - paragraph [ref=f5e12]: Parcourir
+          - searchbox "Rechercher un lot, une génétique…" [ref=f5e17]
+        - generic [ref=f5e18]:
+          - paragraph [ref=f5e19]: Catégories
+          - list [ref=f5e20]:
+            - listitem [ref=f5e21]:
+              - button "Tous les lots 4" [ref=f5e22] [cursor=pointer]:
+                - generic [ref=f5e23]: Tous les lots
+                - generic [ref=f5e25]: "4"
+            - listitem [ref=f5e26]:
+              - button "Indoor 2" [ref=f5e27] [cursor=pointer]:
+                - generic [ref=f5e28]: Indoor
+                - generic [ref=f5e30]: "2"
+            - listitem [ref=f5e31]:
+              - button "Greenhouse 1" [ref=f5e32] [cursor=pointer]:
+                - generic [ref=f5e33]: Greenhouse
+                - generic [ref=f5e35]: "1"
+            - listitem [ref=f5e36]:
+              - button "Outdoor 1" [ref=f5e37] [cursor=pointer]:
+                - generic [ref=f5e38]: Outdoor
+                - generic [ref=f5e40]: "1"
+        - generic [ref=f5e42] [cursor=pointer]:
+          - checkbox "Avec vidéo uniquement" [ref=f5e43]
+          - text: Avec vidéo uniquement
+      - generic [ref=f5e45]:
+        - generic [ref=f5e46]:
+          - text: Catalogue en gros
+          - heading "Tous nos lots · 2026" [level=1] [ref=f5e47]
+          - generic [ref=f5e48]: 4 lots · Prix HT · FDP 20€ · Panachage possible
+        - generic [ref=f5e49]:
+          - button "Vue Reels" [ref=f5e50] [cursor=pointer]
+          - button "↺ Réinitialiser" [ref=f5e53] [cursor=pointer]
+        - generic [ref=f5e54]:
+          - article [ref=f5e55]:
+            - generic [ref=f5e56]:
+              - img "Gorilla Glue — fleur CBD en gros" [ref=f5e57]
+              - generic [ref=f5e58]: Drop
+            - generic [ref=f5e59]:
+              - generic [ref=f5e60]:
+                - link "Gorilla Glue" [ref=f5e61] [cursor=pointer]:
+                  - /url: https://wewantweed.fr/produit/gorilla-glue/
+                - generic [ref=f5e62]: THC < 0,3%
+              - paragraph [ref=f5e63]: Têtes moyennes, denses · Terreux, pin, résine
+              - generic [ref=f5e64]:
+                - generic [ref=f5e65]: À partir de 320 €
+                - link "Voir le lot Gorilla Glue" [ref=f5e66] [cursor=pointer]:
+                  - /url: https://wewantweed.fr/produit/gorilla-glue/
+                  - text: →
+          - article [ref=f5e67]:
+            - generic [ref=f5e68]:
+              - img "Amnesia Haze — fleur CBD en gros" [ref=f5e69]
+              - generic [ref=f5e70]: Nouveau
+              - button "Voir la vidéo de Amnesia Haze" [ref=f5e71] [cursor=pointer]
+            - generic [ref=f5e75]:
+              - generic [ref=f5e76]:
+                - link "Amnesia Haze" [ref=f5e77] [cursor=pointer]:
+                  - /url: https://wewantweed.fr/produit/amnesia-haze/
+                - generic [ref=f5e78]: THC < 0,3%
+              - paragraph [ref=f5e79]: Têtes aérées, allongées · Agrumes, citron, sativa
+              - generic [ref=f5e80]:
+                - generic [ref=f5e81]: À partir de 300 €
+                - link "Voir le lot Amnesia Haze" [ref=f5e82] [cursor=pointer]:
+                  - /url: https://wewantweed.fr/produit/amnesia-haze/
+                  - text: →
+          - article [ref=f5e83]:
+            - generic [ref=f5e84]:
+              - img "Purple Punch — fleur CBD en gros" [ref=f5e85]
+              - generic [ref=f5e86]: Drop
+              - button "Voir la vidéo de Purple Punch" [ref=f5e87] [cursor=pointer]
+            - generic [ref=f5e91]:
+              - generic [ref=f5e92]:
+                - link "Purple Punch" [ref=f5e93] [cursor=pointer]:
+                  - /url: https://wewantweed.fr/produit/purple-punch/
+                - generic [ref=f5e94]: THC < 0,3%
+              - paragraph [ref=f5e95]: Compacte, petites têtes · Raisin, fruits rouges, sucré
+              - generic [ref=f5e96]:
+                - generic [ref=f5e97]: À partir de 350 €
+                - link "Voir le lot Purple Punch" [ref=f5e98] [cursor=pointer]:
+                  - /url: https://wewantweed.fr/produit/purple-punch/
+                  - text: →
+          - article [ref=f5e99]:
+            - generic [ref=f5e100]:
+              - img "OG Kush — fleur CBD en gros" [ref=f5e101]
+              - button "Voir la vidéo de OG Kush" [ref=f5e102] [cursor=pointer]
+            - generic [ref=f5e106]:
+              - generic [ref=f5e107]:
+                - link "OG Kush" [ref=f5e108] [cursor=pointer]:
+                  - /url: https://wewantweed.fr/produit/og-kush/
+                - generic [ref=f5e109]: THC < 0,3%
+              - paragraph [ref=f5e110]: Têtes moyennes, serrées · Pin, diesel, terreux
+              - generic [ref=f5e111]:
+                - generic [ref=f5e112]: À partir de 310 €
+                - link "Voir le lot OG Kush" [ref=f5e113] [cursor=pointer]:
+                  - /url: https://wewantweed.fr/produit/og-kush/
+                  - text: →
+  - contentinfo [ref=f5e114]:
+    - generic [ref=f5e115]:
+      - text: © 2026 WeWantWeed — Vente en gros réservée aux professionnels (SIRET requis).
+      - link "Retour à l'accueil" [ref=f5e116] [cursor=pointer]:
+        - /url: https://wewantweed.fr/

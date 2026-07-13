@@ -1,0 +1,251 @@
+- generic [ref=e3]:
+  - banner [ref=e11]:
+    - generic [ref=e12]:
+      - link "Good Vibes" [ref=e13] [cursor=pointer]:
+        - /url: /
+        - img [ref=e15]
+        - generic [ref=e17]: Good Vibes
+      - navigation [ref=e18]:
+        - link "Home" [ref=e19] [cursor=pointer]:
+          - /url: /
+        - link "Shop" [ref=e20] [cursor=pointer]:
+          - /url: /shop
+      - button "Your quote" [ref=e22] [cursor=pointer]:
+        - img [ref=e23]
+        - generic [ref=e25]: Your quote
+  - generic [ref=e27]:
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - generic [ref=e30]:
+          - img [ref=e31]
+          - text: EU wholesale · trade only
+        - heading "Premium CBD flower, priced per kilo, ready to ship." [level=1] [ref=e33]
+        - paragraph [ref=e34]: Browse live lots, build your quote in kilos, and get volume pricing over WhatsApp. COA on every batch.
+        - button "Browse 10 live lots" [ref=e36] [cursor=pointer]:
+          - text: Browse 10 live lots
+          - img [ref=e37]
+        - generic [ref=e39]:
+          - generic [ref=e40]:
+            - img [ref=e41]
+            - text: COA on every lot
+          - generic [ref=e43]:
+            - img [ref=e44]
+            - text: EU compliant
+          - generic [ref=e46]:
+            - img [ref=e47]
+            - text: Volume pricing
+          - generic [ref=e49]:
+            - img [ref=e50]
+            - text: 48h dispatch
+      - generic [ref=e52]:
+        - img "Cured CBD flower ready for wholesale dispatch" [ref=e53]
+        - generic [ref=e55]:
+          - img [ref=e56]
+          - generic [ref=e59]:
+            - strong [ref=e60]: COA verified
+            - generic [ref=e61]: on every batch
+        - generic [ref=e63]:
+          - strong [ref=e64]: 10 lots live
+          - generic [ref=e65]: updated this morning
+    - generic [ref=e66]:
+      - generic [ref=e68]:
+        - img [ref=e70]
+        - heading "COA on every lot" [level=4] [ref=e73]
+        - paragraph [ref=e74]: A full certificate of analysis rides with each batch, ready to download the moment your order is confirmed.
+      - generic [ref=e76]:
+        - img [ref=e78]
+        - heading "Priced per kilo" [level=4] [ref=e81]
+        - paragraph [ref=e82]: Clear wholesale pricing by the kilo, with volume tiers that get friendlier the bigger your quote grows.
+      - generic [ref=e84]:
+        - img [ref=e86]
+        - heading "48h dispatch" [level=4] [ref=e89]
+        - paragraph [ref=e90]: In-stock lots leave our EU warehouse within 48 hours, shipped with all the paperwork buyers need.
+    - generic [ref=e91]:
+      - generic [ref=e93]:
+        - heading "This week's picks, straight from the farm" [level=2] [ref=e94]
+        - paragraph [ref=e95]: Fresh lots we're proud of right now. Add a few kilos to build your quote and we'll confirm volume pricing over WhatsApp.
+      - generic [ref=e96]:
+        - article [ref=e98]:
+          - generic [ref=e99]:
+            - img [ref=e101]
+            - generic [ref=e105]: Greenhouse
+            - generic [ref=e107]: In stock
+            - button "Play lot video" [ref=e108] [cursor=pointer]: ▶
+          - generic [ref=e109]:
+            - heading "Harlequin №23" [level=3] [ref=e110]
+            - paragraph [ref=e111]: Balanced, citrus-forward greenhouse
+            - generic [ref=e112]:
+              - generic [ref=e113]: €378 / kg
+              - generic [ref=e114]: €420
+              - generic [ref=e115]: save 10%
+            - paragraph [ref=e116]: at 10 kg + · from €357/kg at 25 kg
+            - generic [ref=e117]:
+              - button "Details" [ref=e118] [cursor=pointer]
+              - button "Add to quote" [ref=e119] [cursor=pointer]
+        - article [ref=e121]:
+          - generic [ref=e122]:
+            - img [ref=e124]
+            - generic [ref=e128]: Indoor
+            - generic [ref=e130]: Low · 6 kg left
+            - button "Play lot video" [ref=e131] [cursor=pointer]: ▶
+          - generic [ref=e132]:
+            - heading "Gorilla Glue CBD" [level=3] [ref=e133]
+            - paragraph [ref=e134]: Dense, resinous top-shelf indoor
+            - generic [ref=e135]:
+              - generic [ref=e136]: €549 / kg
+              - generic [ref=e137]: €610
+              - generic [ref=e138]: save 10%
+            - paragraph [ref=e139]: at 5 kg + · premium indoor
+            - generic [ref=e140]:
+              - button "Details" [ref=e141] [cursor=pointer]
+              - button "Add to quote" [ref=e142] [cursor=pointer]
+        - article [ref=e144]:
+          - generic [ref=e145]:
+            - img [ref=e147]
+            - generic [ref=e151]: Outdoor
+            - generic [ref=e153]: In stock
+            - button "Play lot video" [ref=e154] [cursor=pointer]: ▶
+          - generic [ref=e155]:
+            - heading "Lemon Haze" [level=3] [ref=e156]
+            - paragraph [ref=e157]: Bright, zesty sun-grown
+            - generic [ref=e158]:
+              - generic [ref=e159]: €306 / kg
+              - generic [ref=e160]: €340
+              - generic [ref=e161]: save 10%
+            - paragraph [ref=e162]: at 10 kg + · best value per kilo
+            - generic [ref=e163]:
+              - button "Details" [ref=e164] [cursor=pointer]
+              - button "Add to quote" [ref=e165] [cursor=pointer]
+        - article [ref=e167]:
+          - generic [ref=e168]:
+            - img [ref=e170]
+            - generic [ref=e174]: Greenhouse
+            - generic [ref=e176]: Sale · last 8 kg
+            - button "Play lot video" [ref=e177] [cursor=pointer]: ▶
+          - generic [ref=e178]:
+            - heading "Amnesia CBD" [level=3] [ref=e179]
+            - paragraph [ref=e180]: Clearance lot — moving fast
+            - generic [ref=e181]:
+              - generic [ref=e182]: €260 / kg
+              - generic [ref=e183]: €330
+              - generic [ref=e184]: save 21%
+            - paragraph [ref=e185]: while stocks last
+            - generic [ref=e186]:
+              - button "Details" [ref=e187] [cursor=pointer]
+              - button "Add to quote" [ref=e188] [cursor=pointer]
+      - button "View all 10 lots" [ref=e190] [cursor=pointer]:
+        - text: View all 10 lots
+        - img [ref=e191]
+    - generic [ref=e193]:
+      - generic [ref=e195]:
+        - heading "A catalogue of botanicals, sorted your way" [level=2] [ref=e196]
+        - paragraph [ref=e197]: From dense indoor to sun-grown outdoor, bulk trim and dry-sift kief. Jump straight to the style your customers ask for.
+      - generic [ref=e198]:
+        - link "Indoor 2 lots live" [ref=e199] [cursor=pointer]:
+          - /url: /shop?cat=Indoor
+          - img [ref=e201]
+          - generic [ref=e204]: Indoor
+          - generic [ref=e205]: 2 lots live
+        - link "Glasshouse-Lamps 1 lots live" [ref=e206] [cursor=pointer]:
+          - /url: /shop?cat=Glasshouse-Lamps
+          - img [ref=e208]
+          - generic [ref=e211]: Glasshouse-Lamps
+          - generic [ref=e212]: 1 lots live
+        - link "Glasshouse 1 lots live" [ref=e213] [cursor=pointer]:
+          - /url: /shop?cat=Glasshouse
+          - img [ref=e215]
+          - generic [ref=e218]: Glasshouse
+          - generic [ref=e219]: 1 lots live
+        - link "Greenhouse 2 lots live" [ref=e220] [cursor=pointer]:
+          - /url: /shop?cat=Greenhouse
+          - img [ref=e222]
+          - generic [ref=e225]: Greenhouse
+          - generic [ref=e226]: 2 lots live
+        - link "Outdoor 1 lots live" [ref=e227] [cursor=pointer]:
+          - /url: /shop?cat=Outdoor
+          - img [ref=e229]
+          - generic [ref=e232]: Outdoor
+          - generic [ref=e233]: 1 lots live
+        - link "Kief 1 lots live" [ref=e234] [cursor=pointer]:
+          - /url: /shop?cat=Kief
+          - img [ref=e236]
+          - generic [ref=e239]: Kief
+          - generic [ref=e240]: 1 lots live
+        - link "Small Buds 1 lots live" [ref=e241] [cursor=pointer]:
+          - /url: /shop?cat=Small%20Buds
+          - img [ref=e243]
+          - generic [ref=e246]: Small Buds
+          - generic [ref=e247]: 1 lots live
+        - link "Trim Bulk only" [ref=e248] [cursor=pointer]:
+          - /url: /shop?cat=Trim
+          - img [ref=e250]
+          - generic [ref=e253]: Trim
+          - generic [ref=e254]: Bulk only
+    - generic [ref=e256]:
+      - generic [ref=e257]:
+        - strong [ref=e258]: First wholesale order? Save 5% on 10 kg+
+        - generic [ref=e259]: Mention the code when our team confirms your quote.
+      - generic [ref=e260]: GOODSTART5
+    - generic [ref=e262]:
+      - generic [ref=e263]:
+        - img [ref=e264]
+        - blockquote [ref=e266]: "\"Good Vibes has been our steady source for a year. Consistent lots, honest per-kilo pricing, and paperwork that never holds up a delivery.\""
+        - generic [ref=e267]:
+          - generic [ref=e268]:
+            - generic [ref=e269]: MB
+            - generic [ref=e270]: JR
+            - generic [ref=e271]: "+3"
+          - generic [ref=e272]: Marc B. · CBD shop chain, Lyon
+      - generic [ref=e273]:
+        - heading "Good to know" [level=3] [ref=e274]
+        - generic [ref=e275]:
+          - img [ref=e276]
+          - generic [ref=e279]:
+            - text: Quotes are held for
+            - strong [ref=e280]: 24 hours
+            - text: . Fast movers like Lot GH-0724 can sell out inside a day.
+        - generic [ref=e281]:
+          - img [ref=e282]
+          - generic [ref=e285]:
+            - text: Every lot ships with its
+            - strong [ref=e286]: certificate of analysis
+            - text: and export paperwork.
+        - button "Start your quote" [ref=e287] [cursor=pointer]:
+          - text: Start your quote
+          - img [ref=e288]
+  - contentinfo [ref=e291]:
+    - generic [ref=e292]:
+      - generic [ref=e293]:
+        - link "Good Vibes" [ref=e294] [cursor=pointer]:
+          - /url: /
+          - img [ref=e296]
+          - generic [ref=e298]: Good Vibes
+        - paragraph [ref=e299]: EU wholesale CBD flower, priced per kilo. Trade-only, quote-based, shipped with documents.
+      - generic [ref=e300]:
+        - heading "Catalogue" [level=5] [ref=e301]
+        - list [ref=e302]:
+          - listitem [ref=e303]:
+            - link "All lots" [ref=e304] [cursor=pointer]:
+              - /url: /shop
+          - listitem [ref=e305]:
+            - link "Greenhouse" [ref=e306] [cursor=pointer]:
+              - /url: /shop?cat=Greenhouse
+          - listitem [ref=e307]:
+            - link "Indoor" [ref=e308] [cursor=pointer]:
+              - /url: /shop?cat=Indoor
+          - listitem [ref=e309]:
+            - link "Outdoor" [ref=e310] [cursor=pointer]:
+              - /url: /shop?cat=Outdoor
+      - generic [ref=e311]:
+        - heading "Ordering" [level=5] [ref=e312]
+        - list [ref=e313]:
+          - listitem [ref=e314]:
+            - link "Your quote" [ref=e315] [cursor=pointer]:
+              - /url: /cart
+          - listitem [ref=e316]:
+            - link "Checkout" [ref=e317] [cursor=pointer]:
+              - /url: /checkout
+    - generic [ref=e318]:
+      - generic [ref=e319]: © 2026 Good Vibes. Trade buyers only · 18+.
+      - generic [ref=e320]: Wholesale prices excl. VAT. No consumer sales.
+  - button "Chat on WhatsApp" [ref=e321] [cursor=pointer]: ✆

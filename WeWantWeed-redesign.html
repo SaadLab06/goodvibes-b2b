@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WeWantWeed — Négociant CBD B2B · Fournisseur grossiste pour professionnels</title>
+<meta name="description" content="Négociant CBD B2B en France. Nous chassons les lots qui manquent à votre catalogue : fleurs CBD au kilo, prix HT, stock en temps réel, COA par lot, échantillon offert. Réservé aux professionnels.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ============ TOKENS ============ */
+:root{
+  --paper:oklch(0.971 0.006 62);
+  --paper-raise:oklch(0.996 0.003 62);
+  --ink:oklch(0.23 0.018 45);
+  --ink-soft:oklch(0.37 0.016 45);
+  --muted:oklch(0.47 0.014 48);
+  --line:oklch(0.88 0.010 62);
+  --line-strong:oklch(0.80 0.020 55);
+  --brand:oklch(0.44 0.135 27);
+  --brand-deep:oklch(0.37 0.120 27);
+  --brand-tint:oklch(0.955 0.020 30);
+  --tan:oklch(0.60 0.070 62);
+  --tan-tint:oklch(0.955 0.020 68);
+  --stock:oklch(0.48 0.100 150);
+  --stock-tint:oklch(0.950 0.035 150);
+  --warn:oklch(0.55 0.120 55);
+  --warn-tint:oklch(0.950 0.045 68);
+  --on-brand:oklch(0.985 0.008 62);
+
+  --serif:'Libre Caslon Display',Georgia,serif;
+  --sans:'Hanken Grotesk',system-ui,-apple-system,sans-serif;
+
+  --z-sticky:100;
+  --z-backdrop:900;
+  --z-dialog:1000;
+
+  --wrap:76rem;
+  --gutter:clamp(1.25rem,5vw,3.5rem);
+  --ease:cubic-bezier(.16,.84,.34,1);
+  --radius:7px;
+}
+
+/* ============ RESET ============ */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0}
+img{max-width:100%;display:block;height:auto}
+button,input,select,textarea{font:inherit;color:inherit}
+a{color:inherit}
+h1,h2,h3,h4,p{margin:0}
+:focus-visible{outline:2.5px solid var(--brand);outline-offset:3px;border-radius:2px}
+
+/* ============ BASE ============ */
+body{
+  font-family:var(--sans);
+  background:var(--paper);
+  color:var(--ink-soft);
+  line-height:1.6;
+  font-size:clamp(1rem,0.97rem + 0.15vw,1.06rem);
+  letter-spacing:-0.006em;
+  overflow-x:hidden;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.4;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:var(--gutter)}
+section{position:relative;z-index:2}
+
+h1,h2,h3{font-family:var(--serif);color:var(--ink);font-weight:400;line-height:1.04;letter-spacing:-0.02em;text-wrap:balance}
+h2{font-size:clamp(1.9rem,1.3rem + 3vw,3.4rem)}
+h3{font-size:clamp(1.15rem,1rem + .6vw,1.4rem)}
+p{text-wrap:pretty}
+.lead{font-size:clamp(1.1rem,1rem + .5vw,1.32rem);color:var(--ink-soft);max-width:46ch}
+
+.tag{
+  font-family:var(--sans);font-size:.72rem;font-weight:700;letter-spacing:.11em;
+  text-transform:uppercase;color:var(--brand);display:inline-flex;align-items:center;gap:.5em;
+}
+.tag::before{content:"";width:1.6em;height:1px;background:currentColor;display:inline-block}
+
+.btn{
+  --bg:var(--ink);--fg:var(--on-brand);--bd:var(--ink);
+  display:inline-flex;align-items:center;justify-content:center;gap:.55em;
+  background:var(--bg);color:var(--fg);border:1.5px solid var(--bd);
+  padding:.82em 1.35em;border-radius:var(--radius);font-weight:600;font-size:.98rem;
+  letter-spacing:-0.01em;cursor:pointer;text-decoration:none;
+  transition:transform .35s var(--ease),background .25s,box-shadow .35s var(--ease);
+  min-height:44px;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -12px oklch(0.23 0.018 45 / .5)}
+.btn:active{transform:translateY(0)}
+.btn--brand{--bg:var(--brand);--bd:var(--brand);--fg:var(--on-brand)}
+.btn--brand:hover{--bg:var(--brand-deep)}
+.btn--ghost{--bg:transparent;--fg:var(--ink);--bd:var(--line-strong)}
+.btn--ghost:hover{--bg:var(--paper-raise);box-shadow:0 8px 20px -14px oklch(0.23 0.018 45 / .4)}
+.btn--wa{--bg:transparent;--fg:var(--ink);--bd:var(--line-strong)}
+.btn svg{width:1.05em;height:1.05em;flex:none}
+
+/* ============ AGE GATE ============ */
+#agegate{border:none;padding:0;max-width:none;width:100%;height:100%;max-height:none;margin:0;background:transparent;overflow:hidden}
+#agegate::backdrop{background:oklch(0.20 0.02 40 / .78);backdrop-filter:blur(6px)}
+.gate-inner{position:fixed;inset:0;display:grid;place-items:center;padding:1.5rem;z-index:var(--z-dialog)}
+.gate-card{
+  background:var(--paper-raise);border:1px solid var(--line);border-radius:12px;
+  max-width:30rem;width:100%;padding:clamp(1.75rem,5vw,2.75rem);text-align:center;
+  box-shadow:0 40px 80px -30px oklch(0.2 0.02 40 / .6);
+}
+.gate-card .mark{font-family:var(--serif);font-size:1.5rem;color:var(--brand);letter-spacing:-.02em}
+.gate-card h2{font-size:clamp(1.5rem,1.2rem+1.2vw,2rem);margin:.9rem 0 .6rem}
+.gate-card p{color:var(--muted);font-size:.95rem;margin-bottom:1.6rem}
+.gate-actions{display:flex;gap:.75rem;flex-direction:column}
+.gate-legal{margin-top:1.4rem;font-size:.78rem;color:var(--muted);line-height:1.5}
+
+/* ============ HEADER ============ */
+header.site{
+  position:sticky;top:0;z-index:var(--z-sticky);
+  background:oklch(0.971 0.006 62 / .82);backdrop-filter:saturate(1.4) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1.5rem;height:68px}
+.brandmark{display:flex;flex-direction:column;line-height:1;text-decoration:none;margin-right:auto}
+.brandmark b{font-family:var(--serif);font-size:1.35rem;color:var(--ink);letter-spacing:-.02em}
+.brandmark span{font-size:.66rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brand);margin-top:.3rem}
+.nav-links{display:flex;gap:1.6rem;align-items:center}
+.nav-links a{text-decoration:none;font-weight:500;font-size:.95rem;color:var(--ink-soft);position:relative;padding:.2rem 0}
+.nav-links a::after{content:"";position:absolute;left:0;right:100%;bottom:-2px;height:1.5px;background:var(--brand);transition:right .35s var(--ease)}
+.nav-links a:hover{color:var(--ink)}
+.nav-links a:hover::after{right:0}
+.nav-cta{display:flex;gap:.6rem;align-items:center}
+.nav-toggle{display:none;padding:.5em .7em}
+
+/* ============ HERO ============ */
+.hero{padding-block:clamp(2.5rem,3vw + 1.5rem,4.5rem) clamp(2rem,4vw,3.5rem)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.hero h1{font-size:clamp(2.6rem,1.6rem + 4.6vw,5.4rem);letter-spacing:-.028em;margin-top:1.3rem}
+.hero h1 em{font-style:italic;color:var(--brand)}
+.hero .lead{margin-top:1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.cred-rail{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:2.8rem;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.cred{padding:1rem 1rem 1rem 0}
+.cred + .cred{padding-left:1.1rem;border-left:1px solid var(--line)}
+.cred b{display:block;font-family:var(--serif);font-size:1.5rem;color:var(--ink);line-height:1}
+.cred span{display:block;font-size:.78rem;color:var(--muted);margin-top:.4rem;letter-spacing:.01em}
+
+.hero-media{position:relative}
+.hero-photo{
+  border:1px solid var(--line-strong);border-radius:10px;overflow:hidden;background:var(--paper-raise);
+  box-shadow:0 30px 60px -34px oklch(0.23 0.018 45 / .5);
+}
+.hero-photo img{aspect-ratio:4/4.3;object-fit:cover;width:100%}
+.hero-ticket{
+  position:absolute;left:-1rem;bottom:-1.1rem;background:var(--paper-raise);
+  border:1px solid var(--line-strong);border-radius:8px;padding:.85rem 1.05rem;
+  box-shadow:0 20px 40px -22px oklch(0.23 0.018 45 / .55);max-width:15rem;
+}
+.hero-ticket .lot-id{font-size:.72rem;font-weight:700;letter-spacing:.08em;color:var(--brand);text-transform:uppercase}
+.hero-ticket .lot-name{font-family:var(--serif);font-size:1.15rem;color:var(--ink);margin:.15rem 0 .35rem}
+.hero-ticket .lot-meta{font-size:.8rem;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap}
+.hero-ticket .lot-meta b{color:var(--ink-soft);font-weight:700}
+
+/* ============ SECTION FRAME ============ */
+.band{padding-block:clamp(3.5rem,7vw,6rem)}
+.band-ink{background:var(--ink);color:oklch(0.86 0.01 60)}
+.band-ink h2{color:var(--on-brand)}
+.section-head{max-width:52ch;margin-bottom:clamp(2rem,4vw,3rem)}
+.section-head p{margin-top:1rem;font-size:1.1rem}
+
+/* ============ LE CONSTAT ============ */
+.constat-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.constat-photo{border-radius:10px;overflow:hidden;border:1px solid oklch(0.4 0.02 45)}
+.constat-photo img{aspect-ratio:4/3.4;object-fit:cover;width:100%}
+.constat-list{list-style:none;padding:0;margin:1.8rem 0 0;display:grid;gap:0}
+.constat-list li{display:flex;gap:1rem;padding:1.1rem 0;border-top:1px solid oklch(0.4 0.02 45);align-items:baseline}
+.constat-list li:last-child{border-bottom:1px solid oklch(0.4 0.02 45)}
+.constat-list .k{font-family:var(--serif);font-size:1.6rem;color:var(--tan);flex:none;width:2.2rem}
+.constat-list .t b{color:var(--on-brand);font-weight:700;display:block;font-size:1.02rem;margin-bottom:.15rem}
+.constat-list .t span{font-size:.94rem;color:oklch(0.74 0.012 60)}
+
+/* ============ PROCESS ============ */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.2rem,2.5vw,2rem)}
+.step{position:relative;padding-top:1.4rem;border-top:2px solid var(--ink)}
+.step .num{font-family:var(--serif);font-size:2.6rem;color:var(--brand);line-height:.9}
+.step h3{margin:.7rem 0 .5rem}
+.step p{font-size:.98rem;color:var(--muted)}
+
+/* ============ LOTS ============ */
+.lots-head{display:flex;justify-content:space-between;align-items:flex-end;gap:1.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap}
+.filter{
+  border:1.5px solid var(--line-strong);background:var(--paper-raise);color:var(--ink-soft);
+  padding:.5em 1em;border-radius:999px;font-weight:600;font-size:.86rem;cursor:pointer;
+  transition:all .2s var(--ease);min-height:38px;
+}
+.filter:hover{border-color:var(--ink)}
+.filter[aria-pressed="true"]{background:var(--ink);color:var(--on-brand);border-color:var(--ink)}
+
+.lot-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.15rem}
+.lot{
+  background:var(--paper-raise);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.35rem 1.15rem;display:flex;flex-direction:column;
+  transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .3s;
+}
+.lot:hover{transform:translateY(-4px);box-shadow:0 22px 44px -26px oklch(0.23 0.018 45 / .55);border-color:var(--line-strong)}
+.lot-top{display:flex;justify-content:space-between;align-items:flex-start;gap:.6rem;
+  padding-bottom:.9rem;margin-bottom:.9rem;border-bottom:1px solid var(--line)}
+.lot-idline{font-size:.7rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--tan)}
+.lot h3{font-size:1.32rem;margin-top:.15rem}
+.lot-culture{font-size:.8rem;color:var(--muted);margin-top:.2rem}
+.pill{font-size:.72rem;font-weight:700;letter-spacing:.03em;padding:.32em .7em;border-radius:999px;white-space:nowrap;display:inline-flex;align-items:center;gap:.4em}
+.pill::before{content:"";width:.5em;height:.5em;border-radius:50%;background:currentColor}
+.pill-stock{background:var(--stock-tint);color:var(--stock)}
+.pill-low{background:var(--warn-tint);color:var(--warn)}
+.pill-quote{background:var(--brand-tint);color:var(--brand)}
+
+.spec{list-style:none;padding:0;margin:0;display:grid;gap:0}
+.spec li{display:flex;justify-content:space-between;gap:1rem;padding:.42rem 0;font-size:.9rem;border-bottom:1px dotted var(--line)}
+.spec li .l{color:var(--muted)}
+.spec li .v{color:var(--ink);font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.avis{font-size:.9rem;color:var(--ink-soft);font-style:italic;margin:.9rem 0 0;padding-left:.85rem;border-left:2px solid var(--tan)}
+.lot-foot{margin-top:auto;padding-top:1.1rem}
+.price{display:flex;align-items:baseline;gap:.4rem;margin-bottom:.9rem}
+.price .n{font-family:var(--serif);font-size:1.85rem;color:var(--ink);font-variant-numeric:tabular-nums}
+.price .u{font-size:.82rem;color:var(--muted);font-weight:600}
+.price .quote{font-family:var(--serif);font-size:1.35rem;color:var(--brand)}
+.lot-actions{display:flex;gap:.55rem}
+.lot-actions .btn{flex:1;padding:.7em .5em;font-size:.86rem}
+.coa{
+  display:inline-flex;align-items:center;gap:.45em;font-size:.82rem;font-weight:600;color:var(--stock);
+  text-decoration:none;margin-bottom:.9rem;border:1px solid var(--stock);border-radius:6px;padding:.4em .7em;
+  transition:background .2s;background:transparent;cursor:pointer;
+}
+.coa:hover{background:var(--stock-tint)}
+.coa svg{width:1em;height:1em}
+.lots-note{margin-top:1.6rem;font-size:.9rem;color:var(--muted);display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+.lots-note b{color:var(--ink-soft)}
+
+/* ============ CONFORMITÉ ============ */
+.conf-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem;margin-top:1rem}
+.conf{border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;background:var(--paper-raise)}
+.conf .ic{width:2.1rem;height:2.1rem;color:var(--brand);margin-bottom:.8rem}
+.conf h3{font-size:1.08rem;font-family:var(--sans);font-weight:700;color:var(--ink);margin-bottom:.4rem;letter-spacing:-.01em}
+.conf p{font-size:.9rem;color:var(--muted)}
+
+/* ============ COMPTE PRO ============ */
+.pro{background:var(--brand);color:var(--on-brand);border-radius:14px;overflow:hidden;
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,4vw,3.5rem);
+  padding:clamp(2rem,5vw,3.5rem);align-items:center}
+.pro h2{color:var(--on-brand)}
+.pro p{color:oklch(0.9 0.03 40);margin-top:1rem;font-size:1.05rem}
+.pro-form{display:grid;gap:.8rem}
+.field{display:grid;gap:.35rem}
+.field label{font-size:.82rem;font-weight:600;color:oklch(0.92 0.02 50)}
+.field input,.field select{
+  background:oklch(0.985 0.008 62 / .96);border:1.5px solid transparent;border-radius:7px;
+  padding:.7em .85em;color:var(--ink);font-size:.95rem;min-height:44px;width:100%;
+}
+.field input::placeholder{color:var(--muted)}
+.field input:focus-visible,.field select:focus-visible{outline-color:var(--on-brand);border-color:var(--ink)}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.pro-form .btn{margin-top:.4rem;--bg:var(--ink);--bd:var(--ink);--fg:var(--on-brand)}
+.pro-form .btn:hover{--bg:oklch(0.18 0.015 45)}
+.form-note{font-size:.78rem;color:oklch(0.88 0.02 50);margin-top:.2rem}
+.form-ok{background:oklch(0.985 0.008 62 / .12);border:1px solid oklch(0.985 0.008 62 / .4);
+  border-radius:8px;padding:1.2rem;font-size:.95rem;color:var(--on-brand);line-height:1.55}
+.form-ok strong{font-size:1.05rem}
+
+/* ============ FOOTER ============ */
+footer.site{background:var(--ink);color:oklch(0.72 0.012 60);padding-block:clamp(3rem,5vw,4.5rem) 2rem;margin-top:clamp(3.5rem,7vw,6rem)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2.5rem}
+.foot-brand b{font-family:var(--serif);font-size:1.5rem;color:var(--on-brand);letter-spacing:-.02em}
+.foot-brand p{margin-top:.8rem;font-size:.92rem;max-width:34ch}
+.rating{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.2rem;
+  border:1px solid oklch(0.4 0.02 45);border-radius:999px;padding:.4em .9em;font-size:.86rem;color:oklch(0.85 0.01 60)}
+.rating b{font-family:var(--serif);color:var(--tan);font-size:1.15rem}
+.foot-col h4{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--tan);margin-bottom:1rem;font-family:var(--sans);font-weight:700}
+.foot-col a,.foot-col button{display:block;background:none;border:none;padding:.35rem 0;text-align:left;
+  text-decoration:none;color:oklch(0.78 0.012 60);font-size:.92rem;cursor:pointer;transition:color .2s;font-family:inherit}
+.foot-col a:hover,.foot-col button:hover{color:var(--on-brand)}
+.foot-legal{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid oklch(0.38 0.02 45);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:oklch(0.62 0.012 60)}
+.compliance{max-width:60ch;line-height:1.6}
+
+/* ============ LEGAL DIALOG ============ */
+dialog.legal{
+  border:1px solid var(--line);border-radius:12px;padding:0;max-width:40rem;width:calc(100% - 2rem);
+  background:var(--paper-raise);color:var(--ink-soft);box-shadow:0 40px 90px -30px oklch(0.2 0.02 40 / .6);position:relative
+}
+dialog.legal::backdrop{background:oklch(0.2 0.02 40 / .6);backdrop-filter:blur(4px)}
+.legal-inner{padding:clamp(1.5rem,4vw,2.25rem)}
+.legal-inner h3{font-size:1.5rem;margin-bottom:1rem}
+.legal-inner p{font-size:.92rem;margin-bottom:.8rem}
+.legal-inner .fine{color:var(--muted);font-size:.82rem}
+.legal .close{position:absolute;top:.9rem;right:.9rem;background:var(--paper);border:1px solid var(--line);
+  width:36px;height:36px;border-radius:50%;cursor:pointer;font-size:1.1rem;line-height:1;color:var(--ink)}
+
+/* ============ REVEAL ============ */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.stagger > *{opacity:0;transform:translateY(16px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.stagger.in > *{opacity:1;transform:none}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width:960px){
+  .hero-grid{grid-template-columns:1fr;gap:2.5rem}
+  .hero-media{max-width:26rem;margin-inline:auto;width:100%}
+  .constat-grid{grid-template-columns:1fr}
+  .constat-photo{order:-1;max-width:34rem}
+  .pro{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .nav-links,.btn--wide{display:none}
+  .nav-toggle{display:inline-flex}
+  .nav[data-open="true"] .nav-links{
+    display:flex;position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;
+    background:var(--paper-raise);border-bottom:1px solid var(--line);padding:.5rem var(--gutter) 1rem}
+  .nav[data-open="true"] .nav-links a{padding:.85rem 0;border-bottom:1px solid var(--line)}
+  .steps{grid-template-columns:1fr}
+  .cred-rail{grid-template-columns:1fr 1fr;border:none}
+  .cred{padding:1rem !important;border:1px solid var(--line);border-top:none}
+  .cred:nth-child(-n+2){border-top:1px solid var(--line)}
+  .cred:nth-child(odd){border-left:none}
+  .foot-grid{grid-template-columns:1fr;gap:2rem}
+  .field-row{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .lot-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{animation:none !important;transition-duration:.01ms !important}
+  .reveal,.stagger > *{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ AGE GATE ============ -->
+<dialog id="agegate" aria-labelledby="gate-title">
+  <div class="gate-inner">
+    <div class="gate-card">
+      <div class="mark">WeWantWeed</div>
+      <h2 id="gate-title">Réservé aux professionnels majeurs</h2>
+      <p>Ce site présente des produits CBD (THC&nbsp;&lt;&nbsp;0,3&nbsp;%) destinés à la revente entre professionnels. Vous devez avoir 18&nbsp;ans ou plus pour continuer.</p>
+      <div class="gate-actions">
+        <button class="btn btn--brand" id="gate-yes" type="button">J'ai 18 ans ou plus — Entrer</button>
+        <a class="btn btn--ghost" href="https://www.service-public.fr" id="gate-no">J'ai moins de 18 ans</a>
+      </div>
+      <p class="gate-legal">Produits conformes au Décret n°2021-1723 du 30&nbsp;décembre 2021. Aucun usage thérapeutique n'est allégué.</p>
+    </div>
+  </div>
+</dialog>
+
+<!-- ============ HEADER ============ -->
+<header class="site">
+  <div class="wrap">
+    <nav class="nav" id="nav">
+      <a class="brandmark" href="#top"><b>WeWantWeed</b><span>Négociant CBD · B2B</span></a>
+      <div class="nav-links">
+        <a href="#lots">Lots disponibles</a>
+        <a href="#process">Le process</a>
+        <a href="#conformite">Conformité</a>
+        <a href="#pro">Compte Pro</a>
+      </div>
+      <div class="nav-cta">
+        <a class="btn btn--wa btn--wide" href="https://wa.me/33600000000" aria-label="Contact WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.45 1.33 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm5.8 14.06c-.24.68-1.42 1.31-1.95 1.35-.53.04-1.02.24-3.44-.72-2.9-1.14-4.74-4.13-4.88-4.32-.14-.19-1.17-1.56-1.17-2.97s.74-2.11 1-2.4c.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.57.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.85.91-1.14.19-.29.39-.24.65-.14.26.09 1.67.79 1.96.93.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/></svg>
+          WhatsApp
+        </a>
+        <a class="btn btn--brand" href="#pro">Compte&nbsp;Pro</a>
+        <button class="btn btn--ghost nav-toggle" id="navToggle" type="button" aria-label="Menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero wrap">
+  <div class="hero-grid">
+    <div class="hero-copy reveal">
+      <span class="tag">Fournisseur B2B · France &amp; Europe</span>
+      <h1>Nous chassons ce qui <em>manque</em> à votre catalogue.</h1>
+      <p class="lead">Négociant en fleurs CBD pour revendeurs. On source les lots que vous ne trouvez pas — ou que vous payez trop cher — puis on vous montre les analyses avant que vous engagiez le moindre euro.</p>
+      <div class="hero-actions">
+        <a class="btn btn--brand" href="#lots">Voir les lots disponibles</a>
+        <a class="btn btn--ghost" href="https://wa.me/33600000000">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.45 1.33 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm5.8 14.06c-.24.68-1.42 1.31-1.95 1.35-.53.04-1.02.24-3.44-.72-2.9-1.14-4.74-4.13-4.88-4.32-.14-.19-1.17-1.56-1.17-2.97s.74-2.11 1-2.4c.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.57.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.85.91-1.14.19-.29.39-.24.65-.14.26.09 1.67.79 1.96.93.29.14.48.22.55.34.07.12.07.7-.17 1.38Z"/></svg>
+          Échantillon offert
+        </a>
+      </div>
+      <div class="cred-rail">
+        <div class="cred"><b>&lt;0,3%</b><span>THC — conforme au décret</span></div>
+        <div class="cred"><b>COA</b><span>Analyse par lot, labo indépendant</span></div>
+        <div class="cred"><b>Temps réel</b><span>Stock affiché, panachage libre</span></div>
+        <div class="cred"><b>Offert</b><span>Premier échantillon pour tester</span></div>
+      </div>
+    </div>
+    <div class="hero-media reveal">
+      <div class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1603909223429-69bb7101f420?auto=format&fit=crop&w=1000&q=80"
+             alt="Tête de fleur CBD indoor, trichomes et pistils orangés, macro sur fond clair" loading="eager" fetchpriority="high">
+      </div>
+      <div class="hero-ticket" aria-hidden="true">
+        <div class="lot-id">Lot #A-142</div>
+        <div class="lot-name">Amnesia Haze</div>
+        <div class="lot-meta"><span>CBD <b>14%</b></span><span>Indoor</span><span>THC <b>&lt;0,3%</b></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LE CONSTAT ============ -->
+<section class="band band-ink">
+  <div class="wrap">
+    <div class="constat-grid">
+      <div class="reveal">
+        <div class="constat-photo">
+          <img src="https://images.unsplash.com/photo-1615671524827-c1fe3973b648?auto=format&fit=crop&w=900&q=80"
+               alt="Mains d'un cultivateur tenant de jeunes plants en pépinière" loading="lazy">
+        </div>
+      </div>
+      <div class="reveal">
+        <span class="tag" style="color:var(--tan)">Le constat</span>
+        <h2>Fini les mauvaises surprises à la réception.</h2>
+        <p style="color:oklch(0.8 0.012 60);margin-top:1rem;max-width:44ch">Vous avez déjà commandé un lot « premium » qui arrivait sec, mal trimé, ou sans la moindre analyse. Nous, on fait le tri en amont — et on assume ce qu'on vend.</p>
+        <ul class="constat-list">
+          <li><span class="k">01</span><div class="t"><b>On juge avant vous</b><span>Chaque lot est ouvert, senti et noté. Si on n'en veut pas dans notre vitrine, il n'entre pas dans la vôtre.</span></div></li>
+          <li><span class="k">02</span><div class="t"><b>L'analyse suit le lot</b><span>COA du laboratoire téléchargeable, rattaché au lot exact que vous recevez. Pas une analyse « type ».</span></div></li>
+          <li><span class="k">03</span><div class="t"><b>Un partenaire, pas un automate</b><span>Un interlocuteur humain sur WhatsApp, du panachage possible, et un prix HT clair.</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="band" id="process">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="tag">Comment on travaille</span>
+      <h2>Trois étapes, zéro engagement à l'aveugle.</h2>
+    </div>
+    <div class="steps stagger">
+      <div class="step">
+        <div class="num">1</div>
+        <h3>Vous choisissez un lot</h3>
+        <p>Stock affiché en temps réel avec calibre, profil et prix HT au kilo. Vous voyez le COA avant de décider.</p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3>On envoie l'échantillon</h3>
+        <p>Premier échantillon offert pour valider la qualité en main. On en discute sur WhatsApp, sans pression.</p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3>Vous commandez au kilo</h3>
+        <p>Prix HT, FDP 20&nbsp;€, panachage possible entre lots. Livraison rapide, facture propre pour votre compta.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LOTS ============ -->
+<section class="band" id="lots" style="padding-top:0">
+  <div class="wrap">
+    <div class="lots-head reveal">
+      <div class="section-head" style="margin-bottom:0">
+        <span class="tag">Stock du moment</span>
+        <h2>Lots disponibles</h2>
+      </div>
+      <div class="filters" role="group" aria-label="Filtrer les lots">
+        <button class="filter" type="button" data-filter="all" aria-pressed="true">Tout</button>
+        <button class="filter" type="button" data-filter="indoor" aria-pressed="false">Indoor</button>
+        <button class="filter" type="button" data-filter="greenhouse" aria-pressed="false">Greenhouse</button>
+        <button class="filter" type="button" data-filter="outdoor" aria-pressed="false">Outdoor / Petit prix</button>
+      </div>
+    </div>
+
+    <div class="lot-grid stagger" id="lotGrid">
+      <article class="lot" data-culture="indoor">
+        <div class="lot-top">
+          <div>
+            <div class="lot-idline">Lot #A-142</div>
+            <h3>Amnesia Haze</h3>
+            <div class="lot-culture">Indoor · Espagne</div>
+          </div>
+          <span class="pill pill-stock">12 kg</span>
+        </div>
+        <ul class="spec">
+          <li><span class="l">CBD</span><span class="v">14,2%</span></li>
+          <li><span class="l">THC</span><span class="v">&lt;0,3%</span></li>
+          <li><span class="l">Calibre</span><span class="v">XL, tête dense</span></li>
+          <li><span class="l">Nez</span><span class="v">Agrumes, citron, épicé</span></li>
+          <li><span class="l">Couleur</span><span class="v">Vert clair, pistils orange</span></li>
+        </ul>
+        <p class="avis">Trim serré, très belle vitrine. Notre premium qui part le plus vite.</p>
+        <div class="lot-foot">
+          <button class="coa" type="button" data-coa="Amnesia Haze"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15h6"/></svg>COA · LEAF · 06/2026</button>
+          <div class="price"><span class="n">780&nbsp;€</span><span class="u">/ kg HT</span></div>
+          <div class="lot-actions">
+            <a class="btn btn--brand" href="https://wa.me/33600000000?text=Bonjour,%20je%20veux%20un%20échantillon%20du%20lot%20A-142%20Amnesia">Échantillon</a>
+            <a class="btn btn--ghost" href="https://wa.me/33600000000">Devis</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="lot" data-culture="indoor">
+        <div class="lot-top">
+          <div>
+            <div class="lot-idline">Lot #A-138</div>
+            <h3>Strawberry</h3>
+            <div class="lot-culture">Indoor · Italie</div>
+          </div>
+          <span class="pill pill-low">4 kg · faible</span>
+        </div>
+        <ul class="spec">
+          <li><span class="l">CBD</span><span class="v">13,0%</span></li>
+          <li><span class="l">THC</span><span class="v">&lt;0,3%</span></li>
+          <li><span class="l">Calibre</span><span class="v">L, compact</span></li>
+          <li><span class="l">Nez</span><span class="v">Fruits rouges, sucré</span></li>
+          <li><span class="l">Couleur</span><span class="v">Reflets rosés</span></li>
+        </ul>
+        <p class="avis">Best-seller revente. Prévenez-nous vite, ce lot ne fait jamais long feu.</p>
+        <div class="lot-foot">
+          <button class="coa" type="button" data-coa="Strawberry"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15h6"/></svg>COA · LEAF · 05/2026</button>
+          <div class="price"><span class="n">690&nbsp;€</span><span class="u">/ kg HT</span></div>
+          <div class="lot-actions">
+            <a class="btn btn--brand" href="https://wa.me/33600000000?text=Bonjour,%20je%20veux%20un%20échantillon%20du%20lot%20A-138%20Strawberry">Échantillon</a>
+            <a class="btn btn--ghost" href="https://wa.me/33600000000">Devis</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="lot" data-culture="greenhouse">
+        <div class="lot-top">
+          <div>
+            <div class="lot-idline">Lot #G-071</div>
+            <h3>Gorilla Glue</h3>
+            <div class="lot-culture">Greenhouse · Suisse</div>
+          </div>
+          <span class="pill pill-stock">40 kg</span>
+        </div>
+        <ul class="spec">
+          <li><span class="l">CBD</span><span class="v">11,4%</span></li>
+          <li><span class="l">THC</span><span class="v">&lt;0,3%</span></li>
+          <li><span class="l">Calibre</span><span class="v">M, régulier</span></li>
+          <li><span class="l">Nez</span><span class="v">Terreux, pin, diesel</span></li>
+          <li><span class="l">Couleur</span><span class="v">Vert foncé</span></li>
+        </ul>
+        <p class="avis">Le rapport qualité/prix pour faire du volume sans casser votre marge.</p>
+        <div class="lot-foot">
+          <button class="coa" type="button" data-coa="Gorilla Glue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15h6"/></svg>COA · LEAF · 06/2026</button>
+          <div class="price"><span class="n">420&nbsp;€</span><span class="u">/ kg HT</span></div>
+          <div class="lot-actions">
+            <a class="btn btn--brand" href="https://wa.me/33600000000?text=Bonjour,%20je%20veux%20un%20échantillon%20du%20lot%20G-071%20Gorilla">Échantillon</a>
+            <a class="btn btn--ghost" href="https://wa.me/33600000000">Devis</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="lot" data-culture="outdoor">
+        <div class="lot-top">
+          <div>
+            <div class="lot-idline">Lot #O-203</div>
+            <h3>Small Buds Mix</h3>
+            <div class="lot-culture">Greenhouse · Infusion / extraction</div>
+          </div>
+          <span class="pill pill-stock">80 kg</span>
+        </div>
+        <ul class="spec">
+          <li><span class="l">CBD</span><span class="v">9,0%</span></li>
+          <li><span class="l">THC</span><span class="v">&lt;0,3%</span></li>
+          <li><span class="l">Calibre</span><span class="v">Petit, effrité</span></li>
+          <li><span class="l">Usage</span><span class="v">Tisane, extraction</span></li>
+          <li><span class="l">Couleur</span><span class="v">Vert mêlé</span></li>
+        </ul>
+        <p class="avis">Le lot malin pour vos gammes infusion et vos clients extraction.</p>
+        <div class="lot-foot">
+          <button class="coa" type="button" data-coa="Small Buds Mix"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15h6"/></svg>COA · LEAF · 04/2026</button>
+          <div class="price"><span class="n">210&nbsp;€</span><span class="u">/ kg HT</span></div>
+          <div class="lot-actions">
+            <a class="btn btn--brand" href="https://wa.me/33600000000?text=Bonjour,%20je%20veux%20un%20échantillon%20du%20lot%20O-203%20Small%20Buds">Échantillon</a>
+            <a class="btn btn--ghost" href="https://wa.me/33600000000">Devis</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="lot" data-culture="outdoor">
+        <div class="lot-top">
+          <div>
+            <div class="lot-idline">Lot #O-198</div>
+            <h3>Lemon Haze</h3>
+            <div class="lot-culture">Outdoor · France (Aveyron)</div>
+          </div>
+          <span class="pill pill-stock">25 kg</span>
+        </div>
+        <ul class="spec">
+          <li><span class="l">CBD</span><span class="v">8,1%</span></li>
+          <li><span class="l">THC</span><span class="v">&lt;0,3%</span></li>
+          <li><span class="l">Calibre</span><span class="v">M, aéré</span></li>
+          <li><span class="l">Nez</span><span class="v">Citron, herbe fraîche</span></li>
+          <li><span class="l">Couleur</span><span class="v">Vert tendre</span></li>
+        </ul>
+        <p class="avis">Entrée de gamme française, marge confortable pour vos promos.</p>
+        <div class="lot-foot">
+          <button class="coa" type="button" data-coa="Lemon Haze"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15h6"/></svg>COA · LEAF · 05/2026</button>
+          <div class="price"><span class="n">160&nbsp;€</span><span class="u">/ kg HT</span></div>
+          <div class="lot-actions">
+            <a class="btn btn--brand" href="https://wa.me/33600000000?text=Bonjour,%20je%20veux%20un%20échantillon%20du%20lot%20O-198%20Lemon">Échantillon</a>
+            <a class="btn btn--ghost" href="https://wa.me/33600000000">Devis</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="lot" data-culture="greenhouse">
+        <div class="lot-top">
+          <div>
+            <div class="lot-idline">Sur demande</div>
+            <h3>Résine &amp; hash 0,3%</h3>
+            <div class="lot-culture">Volumes &gt; 1 kg · stock non affiché</div>
+          </div>
+          <span class="pill pill-quote">Sur devis</span>
+        </div>
+        <ul class="spec">
+          <li><span class="l">Type</span><span class="v">Résine pressée, dry</span></li>
+          <li><span class="l">THC</span><span class="v">&lt;0,3%</span></li>
+          <li><span class="l">Origine</span><span class="v">Suisse / Italie</span></li>
+          <li><span class="l">Analyse</span><span class="v">COA fourni au devis</span></li>
+        </ul>
+        <p class="avis">Vous cherchez un produit précis, ou un gros volume ? On sort les lots réservés sur demande.</p>
+        <div class="lot-foot">
+          <div class="price"><span class="quote">Prix pro sur demande</span></div>
+          <div class="lot-actions">
+            <a class="btn btn--brand" href="https://wa.me/33600000000?text=Bonjour,%20je%20cherche%20de%20la%20résine%20en%20volume" style="flex:2">Nous contacter</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <p class="lots-note reveal">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--brand)" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+      Tous les prix sont <b>HT</b> · FDP <b>20&nbsp;€</b> · <b>panachage</b> possible entre lots · les COA sont rattachés au lot exact expédié.
+    </p>
+  </div>
+</section>
+
+<!-- ============ CONFORMITÉ ============ -->
+<section class="band" id="conformite" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="tag">Conformité &amp; traçabilité</span>
+      <h2>On ne vous demande pas de nous croire. On vous montre les papiers.</h2>
+    </div>
+    <div class="conf-grid stagger">
+      <div class="conf">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+        <h3>Un COA par lot</h3>
+        <p>Analyse d'un laboratoire indépendant (LEAF), rattachée au lot que vous recevez — cannabinoïdes et taux de THC vérifiés.</p>
+      </div>
+      <div class="conf">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+        <h3>THC &lt; 0,3%</h3>
+        <p>Tous nos produits respectent le seuil légal français fixé par le Décret n°2021-1723 du 30&nbsp;décembre 2021.</p>
+      </div>
+      <div class="conf">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <h3>Réservé aux pros</h3>
+        <p>Vente entre professionnels uniquement, sur ouverture d'un compte (SIRET). Ni vente au détail, ni conseil de consommation.</p>
+      </div>
+      <div class="conf">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 15h3"/></svg>
+        <h3>Pas d'allégation santé</h3>
+        <p>Nous ne revendiquons aucun effet thérapeutique. Notre engagement porte sur la qualité, l'origine et la traçabilité, point.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMPTE PRO ============ -->
+<section class="band" id="pro" style="padding-top:0">
+  <div class="wrap">
+    <div class="pro reveal">
+      <div>
+        <span class="tag" style="color:var(--on-brand)">Compte professionnel</span>
+        <h2>Ouvrez votre compte pro et débloquez les prix.</h2>
+        <p>Les tarifs HT et le détail des stocks sont réservés aux comptes validés. Renseignez votre SIRET, on vérifie et on vous rappelle sous 48&nbsp;h ouvrées — avec votre premier échantillon offert.</p>
+      </div>
+      <div>
+        <form class="pro-form" id="proForm" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-soc">Raison sociale</label>
+              <input id="f-soc" name="societe" type="text" placeholder="Ex. Le Comptoir CBD" required>
+            </div>
+            <div class="field">
+              <label for="f-siret">SIRET</label>
+              <input id="f-siret" name="siret" type="text" inputmode="numeric" placeholder="14 chiffres" pattern="[0-9 ]{14,20}" required>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-type">Type d'activité</label>
+              <select id="f-type" name="type" required>
+                <option value="" selected disabled>Choisir…</option>
+                <option>Boutique CBD</option>
+                <option>Tabac / presse</option>
+                <option>Revendeur e-commerce</option>
+                <option>Grossiste / distributeur</option>
+                <option>Autre</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-tel">Téléphone / WhatsApp</label>
+              <input id="f-tel" name="tel" type="tel" placeholder="06 00 00 00 00" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-mail">E-mail professionnel</label>
+            <input id="f-mail" name="email" type="email" placeholder="vous@votreboutique.fr" required>
+          </div>
+          <button class="btn" type="submit">Demander l'accès pro</button>
+          <p class="form-note">En envoyant ce formulaire, vous confirmez agir dans un cadre professionnel. Vos données servent uniquement à traiter votre demande.</p>
+        </form>
+        <div class="form-ok" id="proOk" hidden>
+          <strong>Demande envoyée.</strong><br>
+          Merci — on vérifie votre SIRET et on vous rappelle sous 48&nbsp;h ouvrées avec votre échantillon.
+          <br><span style="opacity:.8;font-size:.85rem">(Démo : aucun envoi réel n'est effectué.)</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <b>WeWantWeed</b>
+        <p>Négociant en fleurs CBD pour professionnels. On source les lots qui manquent à votre catalogue, analyses à l'appui.</p>
+        <div class="rating"><b>9,7/10</b><span>satisfaction revendeurs</span></div>
+      </div>
+      <div class="foot-col">
+        <h4>Navigation</h4>
+        <a href="#lots">Lots disponibles</a>
+        <a href="#process">Le process</a>
+        <a href="#conformite">Conformité</a>
+        <a href="#pro">Compte Pro</a>
+      </div>
+      <div class="foot-col">
+        <h4>Contact &amp; légal</h4>
+        <a href="mailto:contact@wewantweed.fr">contact@wewantweed.fr</a>
+        <a href="https://wa.me/33600000000">WhatsApp pro</a>
+        <button type="button" data-legal="mentions">Mentions légales</button>
+        <button type="button" data-legal="cgv">CGV B2B</button>
+        <button type="button" data-legal="confid">Confidentialité</button>
+      </div>
+    </div>
+    <div class="foot-legal">
+      <p class="compliance">Produits CBD à usage professionnel, THC&nbsp;&lt;&nbsp;0,3&nbsp;% conformes au Décret n°2021-1723 du 30&nbsp;décembre 2021. Réservé aux personnes majeures et aux professionnels. Aucun usage thérapeutique n'est allégué. La consommation n'est pas encouragée.</p>
+      <p>© 2026 WeWantWeed</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ LEGAL DIALOG + TEMPLATES ============ -->
+<dialog class="legal" id="legalDialog">
+  <button class="close" id="legalClose" type="button" aria-label="Fermer">✕</button>
+  <div class="legal-inner" id="legalBody"></div>
+</dialog>
+
+<template id="tpl-mentions">
+  <h3>Mentions légales</h3>
+  <p><strong>WeWantWeed</strong> — [Forme juridique] au capital de [montant] €.</p>
+  <p>Siège : [adresse]. SIRET : [numéro]. TVA intracommunautaire : [numéro].</p>
+  <p>Directeur de la publication : [nom]. Hébergeur : [hébergeur, adresse].</p>
+  <p>Contact : contact@wewantweed.fr.</p>
+  <p class="fine">Gabarit à compléter avant mise en production.</p>
+</template>
+<template id="tpl-cgv">
+  <h3>CGV B2B</h3>
+  <p>Conditions générales de vente réservées aux acheteurs professionnels (revendeurs, distributeurs).</p>
+  <p>Prix indiqués HT. Frais de port : 20 €. Paiement à la commande (virement / carte). Panachage possible entre lots. Livraison sous 24–48 h ouvrées.</p>
+  <p>Produits conformes au Décret n°2021-1723 du 30 décembre 2021 (THC &lt; 0,3 %). Vente interdite aux mineurs et aux particuliers.</p>
+  <p class="fine">Gabarit à compléter avec vos clauses complètes (rétractation B2B, garanties, litiges).</p>
+</template>
+<template id="tpl-confid">
+  <h3>Confidentialité</h3>
+  <p>Les données transmises via le formulaire de compte pro (raison sociale, SIRET, contact) sont utilisées uniquement pour vérifier votre statut professionnel et traiter votre demande.</p>
+  <p>Conformément au RGPD, vous disposez d'un droit d'accès, de rectification et de suppression : contact@wewantweed.fr.</p>
+  <p class="fine">Gabarit à compléter (durée de conservation, sous-traitants, cookies).</p>
+</template>
+<template id="tpl-coa">
+  <h3>Certificat d'analyse (COA)</h3>
+  <p>Le COA du laboratoire indépendant sera rattaché ici, au format PDF, pour le lot exact expédié.</p>
+  <p>Dans cette démo, le fichier n'est pas branché. En production, chaque lot pointe vers son analyse : profil cannabinoïdes, taux de THC (&lt; 0,3 %), date et référence de lot.</p>
+</template>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- Age gate ---- */
+  var gate = document.getElementById('agegate');
+  var seen = false;
+  try{ seen = sessionStorage.getItem('www_age_ok') === '1'; }catch(e){}
+  if(!seen && typeof gate.showModal === 'function') gate.showModal();
+  document.getElementById('gate-yes').addEventListener('click', function(){
+    try{ sessionStorage.setItem('www_age_ok','1'); }catch(e){}
+    gate.close();
+  });
+
+  /* ---- Mobile nav ---- */
+  var nav = document.getElementById('nav'), toggle = document.getElementById('navToggle');
+  toggle.addEventListener('click', function(){
+    var open = nav.getAttribute('data-open') === 'true';
+    nav.setAttribute('data-open', String(!open));
+    toggle.setAttribute('aria-expanded', String(!open));
+  });
+  nav.querySelectorAll('.nav-links a').forEach(function(a){
+    a.addEventListener('click', function(){ nav.setAttribute('data-open','false'); toggle.setAttribute('aria-expanded','false'); });
+  });
+
+  /* ---- Lot filter ---- */
+  var filters = document.querySelectorAll('.filter'), lots = document.querySelectorAll('#lotGrid .lot');
+  filters.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filters.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      var f = btn.getAttribute('data-filter');
+      lots.forEach(function(lot){
+        lot.style.display = (f === 'all' || lot.getAttribute('data-culture') === f) ? '' : 'none';
+      });
+    });
+  });
+
+  /* ---- Legal + COA dialogs (safe DOM: clone <template>, no innerHTML) ---- */
+  var legalDialog = document.getElementById('legalDialog'), legalBody = document.getElementById('legalBody');
+  function openLegal(key, extra){
+    var tpl = document.getElementById('tpl-' + key);
+    if(!tpl) return;
+    legalBody.replaceChildren(tpl.content.cloneNode(true));
+    if(extra){
+      var h = legalBody.querySelector('h3');
+      if(h) h.textContent = h.textContent + ' — ' + extra;
+    }
+    if(typeof legalDialog.showModal === 'function') legalDialog.showModal();
+  }
+  document.querySelectorAll('[data-legal]').forEach(function(b){
+    b.addEventListener('click', function(){ openLegal(b.getAttribute('data-legal')); });
+  });
+  document.querySelectorAll('.coa').forEach(function(b){
+    b.addEventListener('click', function(){ openLegal('coa', b.getAttribute('data-coa')); });
+  });
+  document.getElementById('legalClose').addEventListener('click', function(){ legalDialog.close(); });
+  legalDialog.addEventListener('click', function(e){ if(e.target === legalDialog) legalDialog.close(); });
+
+  /* ---- Pro form (toggle to success block, no innerHTML) ---- */
+  var form = document.getElementById('proForm'), ok = document.getElementById('proOk');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if(!form.checkValidity()){ form.reportValidity(); return; }
+    form.hidden = true;
+    ok.hidden = false;
+    ok.setAttribute('role','status');
+  });
+
+  /* ---- Reveal on scroll (enhances already-visible content) ---- */
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduce && 'IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var el = en.target;
+          if(el.classList.contains('stagger')){
+            Array.prototype.slice.call(el.children).forEach(function(c,i){
+              c.style.transitionDelay = (i*70) + 'ms';
+            });
+          }
+          el.classList.add('in');
+          io.unobserve(el);
+        }
+      });
+    }, {threshold:0.12, rootMargin:'0px 0px -8% 0px'});
+    document.querySelectorAll('.reveal,.stagger').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal,.stagger').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>

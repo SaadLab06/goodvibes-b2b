@@ -1,0 +1,236 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link "G Good Vibes" [ref=e3] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=e4]: G
+      - text: Good Vibes
+    - group "Product line" [ref=e5]:
+      - button "CBD" [ref=e6] [cursor=pointer]
+      - button "CBG" [ref=e7] [cursor=pointer]
+    - group "View mode" [ref=e8]:
+      - button "Grid" [pressed] [ref=e9] [cursor=pointer]:
+        - img [ref=e10]
+        - generic [ref=e15]: Grid
+      - button "Reels" [ref=e16] [cursor=pointer]:
+        - img [ref=e17]
+        - generic [ref=e21]: Reels
+    - button "Quote 0" [ref=e22] [cursor=pointer]:
+      - img [ref=e23]
+      - generic [ref=e28]: Quote
+      - generic [ref=e29]: "0"
+  - generic [ref=e30]:
+    - complementary [ref=e31]:
+      - generic [ref=e32]: Search
+      - generic [ref=e33]:
+        - img [ref=e34]
+        - searchbox "Search products" [ref=e37]
+      - generic [ref=e38]:
+        - generic [ref=e39]: In stock only
+        - switch "In stock only" [ref=e40] [cursor=pointer]
+      - generic [ref=e41]: Categories
+      - generic [ref=e42]:
+        - button "All products 12" [ref=e43] [cursor=pointer]:
+          - generic [ref=e44]: All products
+          - generic [ref=e45]: "12"
+        - button "Indoor 4" [ref=e46] [cursor=pointer]:
+          - generic [ref=e47]: Indoor
+          - generic [ref=e48]: "4"
+        - button "Glasshouse-Lamps 1" [ref=e49] [cursor=pointer]:
+          - generic [ref=e50]: Glasshouse-Lamps
+          - generic [ref=e51]: "1"
+        - button "Glasshouse 2" [ref=e52] [cursor=pointer]:
+          - generic [ref=e53]: Glasshouse
+          - generic [ref=e54]: "2"
+        - button "Greenhouse 1" [ref=e55] [cursor=pointer]:
+          - generic [ref=e56]: Greenhouse
+          - generic [ref=e57]: "1"
+        - button "Outdoor 1" [ref=e58] [cursor=pointer]:
+          - generic [ref=e59]: Outdoor
+          - generic [ref=e60]: "1"
+        - button "Kief 1" [ref=e61] [cursor=pointer]:
+          - generic [ref=e62]: Kief
+          - generic [ref=e63]: "1"
+        - button "Small Buds 1" [ref=e64] [cursor=pointer]:
+          - generic [ref=e65]: Small Buds
+          - generic [ref=e66]: "1"
+        - button "Trim 1" [ref=e67] [cursor=pointer]:
+          - generic [ref=e68]: Trim
+          - generic [ref=e69]: "1"
+    - main [ref=e70]:
+      - generic [ref=e72]:
+        - heading "All products" [level=1] [ref=e73]
+        - generic [ref=e74]: 12 products
+      - generic [ref=e75]:
+        - button "GFI — CBD flower Indoor In stock GFI From €1,550.00 /kg" [ref=e76] [cursor=pointer]:
+          - img "GFI — CBD flower" [ref=e77]
+          - generic [ref=e78]: Indoor
+          - generic [ref=e81]: In stock
+          - img [ref=e83]
+          - heading "GFI" [level=3] [ref=e85]
+          - generic [ref=e86]:
+            - generic [ref=e87]:
+              - generic [ref=e88]: From
+              - text: €1,550.00 /kg
+            - img [ref=e90]
+        - button "Cin X — CBD flower Indoor In stock Cin X From €1,580.00 /kg" [ref=e92] [cursor=pointer]:
+          - img "Cin X — CBD flower" [ref=e93]
+          - generic [ref=e94]: Indoor
+          - generic [ref=e97]: In stock
+          - img [ref=e99]
+          - heading "Cin X" [level=3] [ref=e101]
+          - generic [ref=e102]:
+            - generic [ref=e103]:
+              - generic [ref=e104]: From
+              - text: €1,580.00 /kg
+            - img [ref=e106]
+        - button "Cosmic Cookie — CBD flower Indoor In stock Cosmic Cookie From €1,620.00 /kg" [ref=e108] [cursor=pointer]:
+          - img "Cosmic Cookie — CBD flower" [ref=e109]
+          - generic [ref=e110]: Indoor
+          - generic [ref=e113]: In stock
+          - img [ref=e115]
+          - heading "Cosmic Cookie" [level=3] [ref=e117]
+          - generic [ref=e118]:
+            - generic [ref=e119]:
+              - generic [ref=e120]: From
+              - text: €1,620.00 /kg
+            - img [ref=e122]
+        - button "GFI 1 — CBD flower Glasshouse-Lamps Low GFI 1 From €1,480.00 /kg" [ref=e124] [cursor=pointer]:
+          - img "GFI 1 — CBD flower" [ref=e125]
+          - generic [ref=e126]: Glasshouse-Lamps
+          - generic [ref=e129]: Low
+          - img [ref=e131]
+          - heading "GFI 1" [level=3] [ref=e133]
+          - generic [ref=e134]:
+            - generic [ref=e135]:
+              - generic [ref=e136]: From
+              - text: €1,480.00 /kg
+            - img [ref=e138]
+        - button "Amnesia Hydro — CBD flower Indoor In stock Amnesia Hydro From €1,560.00 /kg" [ref=e140] [cursor=pointer]:
+          - img "Amnesia Hydro — CBD flower" [ref=e141]
+          - generic [ref=e142]: Indoor
+          - generic [ref=e145]: In stock
+          - img [ref=e147]
+          - heading "Amnesia Hydro" [level=3] [ref=e149]
+          - generic [ref=e150]:
+            - generic [ref=e151]:
+              - generic [ref=e152]: From
+              - text: €1,560.00 /kg
+            - img [ref=e154]
+        - button "Payton — CBD flower Greenhouse In stock Payton From €840.00 /kg" [ref=e156] [cursor=pointer]:
+          - img "Payton — CBD flower" [ref=e157]
+          - generic [ref=e158]: Greenhouse
+          - generic [ref=e161]: In stock
+          - img [ref=e163]
+          - heading "Payton" [level=3] [ref=e165]
+          - generic [ref=e166]:
+            - generic [ref=e167]:
+              - generic [ref=e168]: From
+              - text: €840.00 /kg
+            - img [ref=e170]
+        - button "Rock Candy — CBD flower Glasshouse In stock Rock Candy From €1,080.00 /kg" [ref=e172] [cursor=pointer]:
+          - img "Rock Candy — CBD flower" [ref=e173]
+          - generic [ref=e174]: Glasshouse
+          - generic [ref=e177]: In stock
+          - img [ref=e179]
+          - heading "Rock Candy" [level=3] [ref=e181]
+          - generic [ref=e182]:
+            - generic [ref=e183]:
+              - generic [ref=e184]: From
+              - text: €1,080.00 /kg
+            - img [ref=e186]
+        - button "Sky — CBD flower Outdoor Low Sky From €600.00 /kg" [ref=e188] [cursor=pointer]:
+          - img "Sky — CBD flower" [ref=e189]
+          - generic [ref=e190]: Outdoor
+          - generic [ref=e193]: Low
+          - img [ref=e195]
+          - heading "Sky" [level=3] [ref=e197]
+          - generic [ref=e198]:
+            - generic [ref=e199]:
+              - generic [ref=e200]: From
+              - text: €600.00 /kg
+            - img [ref=e202]
+        - button "Lemon Kief — CBD flower Kief In stock Lemon Kief From €1,850.00 /kg" [ref=e204] [cursor=pointer]:
+          - img "Lemon Kief — CBD flower" [ref=e205]
+          - generic [ref=e206]: Kief
+          - generic [ref=e209]: In stock
+          - img [ref=e211]
+          - heading "Lemon Kief" [level=3] [ref=e213]
+          - generic [ref=e214]:
+            - generic [ref=e215]:
+              - generic [ref=e216]: From
+              - text: €1,850.00 /kg
+            - img [ref=e218]
+        - button "Mixed Small Buds — CBD flower Small Buds In stock Mixed Small Buds From €460.00 /kg" [ref=e220] [cursor=pointer]:
+          - img "Mixed Small Buds — CBD flower" [ref=e221]
+          - generic [ref=e222]: Small Buds
+          - generic [ref=e225]: In stock
+          - img [ref=e227]
+          - heading "Mixed Small Buds" [level=3] [ref=e229]
+          - generic [ref=e230]:
+            - generic [ref=e231]:
+              - generic [ref=e232]: From
+              - text: €460.00 /kg
+            - img [ref=e234]
+        - button "Trim Quality — CBD flower Trim In stock Trim Quality From €240.00 /kg" [ref=e236] [cursor=pointer]:
+          - img "Trim Quality — CBD flower" [ref=e237]
+          - generic [ref=e238]: Trim
+          - generic [ref=e241]: In stock
+          - img [ref=e243]
+          - heading "Trim Quality" [level=3] [ref=e245]
+          - generic [ref=e246]:
+            - generic [ref=e247]:
+              - generic [ref=e248]: From
+              - text: €240.00 /kg
+            - img [ref=e250]
+        - button "Gelato Glass — CBD flower Glasshouse In stock Gelato Glass From €1,190.00 /kg" [ref=e252] [cursor=pointer]:
+          - img "Gelato Glass — CBD flower" [ref=e253]
+          - generic [ref=e254]: Glasshouse
+          - generic [ref=e257]: In stock
+          - img [ref=e259]
+          - heading "Gelato Glass" [level=3] [ref=e261]
+          - generic [ref=e262]:
+            - generic [ref=e263]:
+              - generic [ref=e264]: From
+              - text: €1,190.00 /kg
+            - img [ref=e266]
+  - dialog:
+    - generic:
+      - link "Download media":
+        - /url: "#"
+        - img
+    - generic:
+      - button "Close": ✕
+      - generic:
+        - generic: CBD
+      - heading [level=2]
+      - generic:
+        - text: From
+        - text: /kg
+      - generic:
+        - generic:
+          - generic: Quantity
+          - generic: Price / kg
+      - generic:
+        - generic: Quantity (kg)
+        - generic:
+          - generic:
+            - button "Decrease": −
+            - spinbutton "Quantity in kg": "1"
+            - button "Increase": +
+          - button "Add to quote":
+            - img
+            - text: Add to quote
+        - generic:
+          - generic: Estimated subtotal
+  - complementary "Quote request" [ref=e268]:
+    - generic [ref=e269]:
+      - heading "Your quote" [level=2] [ref=e270]:
+        - img [ref=e271]
+        - text: Your quote
+      - button "Close" [ref=e276] [cursor=pointer]: ✕
+    - generic [ref=e278]:
+      - heading "No items yet" [level=3] [ref=e279]
+      - paragraph [ref=e280]: Add products by the kilo to build a quote request.
+  - link "Contact on WhatsApp" [ref=e281] [cursor=pointer]:
+    - /url: https://wa.me/420000000000
+    - img [ref=e282]

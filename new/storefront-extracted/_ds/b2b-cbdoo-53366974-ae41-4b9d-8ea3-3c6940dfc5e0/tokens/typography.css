@@ -1,0 +1,27 @@
+/* ==========================================================================
+   Good Vibes — type tokens
+   Locked stack: Proxima → metrics fallback → Arial. Prices & tier tables use
+   tabular figures via font-feature-settings: var(--font-tnum). No mono font.
+   ========================================================================== */
+:root {
+  --font-sans: "ProximaNova", "ProximaNova-fallback", Arial, sans-serif;
+  --font-tnum: "tnum" 1;   /* tabular figures for per-kg tier tables & prices */
+
+  --text-xs:      0.75rem;
+  --text-sm:      0.875rem;
+  --text-base:    1rem;
+  --text-md:      1.125rem;
+  --text-lg:      clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem); /* @kind other */
+  --text-xl:      clamp(1.5rem, 1.3rem + 1vw, 2rem); /* @kind other */
+  --text-2xl:     clamp(1.9rem, 1.5rem + 1.8vw, 2.75rem); /* @kind other */
+  --text-display: clamp(2.4rem, 1.8rem + 3vw, 4rem); /* @kind other */
+
+  --weight-regular:  400;
+  --weight-semibold: 600;
+  --weight-bold:     700;
+  --weight-black:    800;
+
+  --leading-tight:  1.1;
+  --leading-snug:   1.3;
+  --leading-normal: 1.55;
+}

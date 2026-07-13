@@ -1,0 +1,83 @@
+/* ==========================================================================
+   Good Vibes — color tokens (LIGHT ONLY)
+   Ramps are the raw anchors; semantics point at ramp steps. Components must
+   reference semantic vars only — never raw hex, never ramp steps directly.
+   ========================================================================== */
+:root {
+  /* ---- ramps ---- */
+  /* green: botanical primary (forest #1F5D3A, CTA #3FA34D, sage #8BAD6A) */
+  --green-50:  #E9F3EC;  /* mint section wash */
+  --green-100: #DFEDDD;
+  --green-200: #BFD9BC;
+  --green-300: #8BAD6A;  /* heritage sage — exact */
+  --green-400: #63A968;
+  --green-500: #3FA34D;  /* bright CTA green */
+  --green-600: #2C7A47;
+  --green-700: #1F5D3A;  /* deep forest — primary brand */
+  --green-800: #1A4D30;
+  --green-900: #143D26;
+
+  /* gold: secondary accent (badges, highlights, "save X%") */
+  --gold-50:  #FDF6DF;
+  --gold-100: #FBF0D0;
+  --gold-300: #F3D268;
+  --gold-500: #EBB61E;
+  --gold-600: #C99912;
+  --gold-700: #8A6A0C;  /* text-safe gold on light */
+
+  /* coral: sale flags / alerts ONLY */
+  --coral-100: #FBDDD7;
+  --coral-500: #E8503A;
+  --coral-700: #B03422;
+
+  /* neutrals: light canvas */
+  --neutral-0:    #FFFFFF;  /* cards */
+  --neutral-25:   #FAFCF7;  /* off-white canvas */
+  --neutral-50:   #F4F7F1;
+  --neutral-100:  #E9EEE7;
+  --neutral-200:  #DCE7DE;  /* lines */
+  --neutral-400:  #93A398;
+  --neutral-600:  #5B6B60;
+  --neutral-800:  #2A3A30;
+  --neutral-900:  #14231B;  /* near-black ink */
+
+  --cream: #F7EAC8;  /* warm section wash */
+
+  /* ---- semantic ---- */
+  --color-bg:            var(--neutral-25);
+  --color-bg-mint:       var(--green-50);
+  --color-bg-cream:      var(--cream);
+  --color-surface:       var(--neutral-0);
+  --color-ink:           var(--neutral-900);
+  --color-ink-muted:     var(--neutral-600);
+  --color-ink-faint:     var(--neutral-400);
+  --color-ink-inverse:   var(--neutral-0);   /* text on brand green */
+  --color-line:          var(--neutral-200);
+  --color-line-strong:   var(--neutral-400);
+
+  --color-brand:         var(--green-700);   /* buttons, headings, icons */
+  --color-brand-hover:   var(--green-800);
+  --color-brand-active:  var(--green-900);
+  --color-brand-strong:  var(--green-500);   /* bright CTA */
+  --color-brand-soft:    var(--green-100);   /* chips, tints */
+  --color-brand-wash:    var(--green-50);
+
+  --color-accent-gold:       var(--gold-500);
+  --color-accent-gold-soft:  var(--gold-100);
+  --color-accent-gold-ink:   var(--gold-700); /* gold as text on light */
+
+  --color-sale-coral:       var(--coral-500); /* sale flags / alerts only */
+  --color-sale-coral-soft:  var(--coral-100);
+  --color-sale-coral-ink:   var(--coral-700);
+
+  --color-success:       var(--green-500);
+  --color-success-soft:  var(--green-100);
+  --color-warning:       var(--gold-600);
+  --color-danger:        var(--coral-700);
+
+  --color-focus:         var(--green-500);
+  --focus-ring: 0 0 0 3px color-mix(in srgb, var(--color-focus) 35%, transparent);
+
+  --color-whatsapp:        #25D366;
+  --color-whatsapp-hover:  #1EBE5A;
+}

@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Good Vibes Botanic — Component Reference</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+/* ==========================================================================
+   Component reference styles. Tokens only — no raw colors/radii/fonts here.
+   State simulation: .s-hover / .s-active / .s-focus / .s-disabled mirror the
+   real pseudo-classes so every state renders side by side.
+   ========================================================================== */
+* { box-sizing: border-box; margin: 0; }
+body {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--color-ink);
+  background: var(--color-bg);
+}
+img { max-width: 100%; display: block; }
+button { font: inherit; cursor: pointer; }
+input { font: inherit; }
+a { color: var(--color-brand); }
+
+/* ---- reference-page scaffolding (spec labels, not product UI) ---------- */
+.spec { max-width: var(--container-max); margin: 0 auto; padding: var(--space-section) var(--space-gutter); border-bottom: 1px solid var(--color-line); }
+.spec > h2 { font-size: var(--text-xl); font-weight: var(--weight-black); color: var(--color-brand); margin-bottom: var(--space-2); }
+.spec > p.spec-note { color: var(--color-ink-muted); font-size: var(--text-sm); margin-bottom: var(--space-5); }
+.spec-row { display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: center; margin-bottom: var(--space-5); }
+.spec-label { display: block; font-size: var(--text-xs); font-weight: var(--weight-bold); text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-ink-faint); margin-bottom: var(--space-2); }
+.spec-cell { display: inline-flex; flex-direction: column; gap: var(--space-2); }
+.spec-cell > small { font-size: var(--text-xs); color: var(--color-ink-faint); }
+
+/* ==========================================================================
+   1. HEADER
+   ========================================================================== */
+.gv-header {
+  position: sticky; top: 0; z-index: var(--z-header);
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-line);
+  box-shadow: var(--shadow-soft);
+}
+.gv-header-inner {
+  max-width: var(--container-max); margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: var(--space-4); padding: var(--space-3) var(--space-gutter);
+}
+.gv-logo { display: inline-flex; align-items: center; gap: var(--space-2); text-decoration: none; }
+.gv-logo-glyph {
+  /* PLACEHOLDER — real logo asset to be provided */
+  width: 38px; height: 38px; border-radius: var(--radius-btn);
+  background: var(--color-brand); color: var(--color-ink-inverse);
+  display: inline-flex; align-items: center; justify-content: center;
+  font-weight: var(--weight-black); font-size: var(--text-md);
+}
+.gv-logo-word { font-weight: var(--weight-black); font-size: var(--text-md); color: var(--color-brand); letter-spacing: -0.01em; }
+.gv-logo-word em { font-style: normal; color: var(--color-accent-gold-ink); }
+.gv-nav { display: flex; gap: var(--space-5); }
+.gv-nav a { color: var(--color-ink-muted); text-decoration: none; font-weight: var(--weight-semibold); font-size: var(--text-sm); }
+.gv-nav a:hover, .gv-nav a.s-hover { color: var(--color-brand); }
+
+/* ==========================================================================
+   2. BUTTONS
+   ========================================================================== */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+  padding: 0.65rem 1.25rem; border-radius: var(--radius-btn);
+  border: 1px solid transparent;
+  font-weight: var(--weight-bold); font-size: var(--text-sm);
+  text-decoration: none;
+  transition: background var(--motion-fast) var(--ease-out), transform var(--motion-fast) var(--ease-out), box-shadow var(--motion-fast) var(--ease-out);
+}
+.btn:focus-visible, .btn.s-focus { outline: none; box-shadow: var(--focus-ring); }
+.btn:active, .btn.s-active { transform: translateY(1px); }
+.btn:disabled, .btn.s-disabled { opacity: 0.45; pointer-events: none; }
+.btn-lg { padding: 0.9rem 1.75rem; font-size: var(--text-base); }
+
+.btn-primary { background: var(--color-brand); color: var(--color-ink-inverse); }
+.btn-primary:hover, .btn-primary.s-hover { background: var(--color-brand-hover); box-shadow: var(--shadow-soft); }
+.btn-primary:active, .btn-primary.s-active { background: var(--color-brand-active); }
+
+.btn-secondary { background: transparent; color: var(--color-brand); border-color: var(--color-brand); }
+.btn-secondary:hover, .btn-secondary.s-hover { background: var(--color-brand-wash); }
+.btn-secondary:active, .btn-secondary.s-active { background: var(--color-brand-soft); }
+
+.btn-whatsapp { background: var(--color-whatsapp); color: var(--color-ink-inverse); }
+.btn-whatsapp:hover, .btn-whatsapp.s-hover { background: var(--color-whatsapp-hover); box-shadow: var(--shadow-soft); }
+
+.btn-quiet { background: transparent; color: var(--color-ink-muted); }
+.btn-quiet:hover, .btn-quiet.s-hover { background: var(--color-brand-wash); color: var(--color-brand); }
+
+.btn-pill { border-radius: var(--radius-pill); }
+.btn-circle {
+  width: 3rem; height: 3rem; padding: 0; border-radius: var(--radius-pill);
+  font-size: var(--text-md);
+}
+
+/* quote button + count badge */
+.btn-quote { position: relative; }
+.quote-count {
+  position: absolute; top: -0.5rem; right: -0.5rem;
+  min-width: 1.35rem; height: 1.35rem; padding: 0 0.3rem;
+  border-radius: var(--radius-pill);
+  background: var(--color-accent-gold); color: var(--color-ink);
+  font-size: var(--text-xs); font-weight: var(--weight-black);
+  display: inline-flex; align-items: center; justify-content: center;
+  font-feature-settings: var(--font-tnum);
+}
+
+/* ==========================================================================
+   3. HERO
+   ========================================================================== */
+.hero { background: var(--color-bg-mint); border-radius: var(--radius-modal); padding: var(--space-section) var(--space-gutter); display: grid; grid-template-columns: 1.1fr 0.9fr; gap: var(--space-6); align-items: center; }
+@media (max-width: 800px) { .hero { grid-template-columns: 1fr; } }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: var(--space-2);
+  padding: 0.35rem 0.9rem; border-radius: var(--radius-pill);
+  background: var(--color-surface); border: 1px solid var(--color-line);
+  color: var(--color-brand); font-size: var(--text-xs); font-weight: var(--weight-bold);
+  text-transform: uppercase; letter-spacing: 0.08em;
+}
+.hero h1 { font-size: var(--text-display); line-height: var(--leading-tight); font-weight: var(--weight-black); color: var(--color-brand); margin: var(--space-4) 0; letter-spacing: -0.02em; }
+.hero h1 .gold { color: var(--color-accent-gold-ink); }
+.hero .sub { color: var(--color-ink-muted); font-size: var(--text-md); max-width: 46ch; margin-bottom: var(--space-5); }
+.hero-ctas { display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-5); }
+.assurance { display: flex; flex-wrap: wrap; gap: var(--space-4); color: var(--color-ink-muted); font-size: var(--text-sm); font-weight: var(--weight-semibold); }
+.assurance span { display: inline-flex; align-items: center; gap: var(--space-2); }
+.assurance .dot { width: 8px; height: 8px; border-radius: var(--radius-pill); background: var(--color-brand-strong); }
+.hero-media { position: relative; }
+.media-frame {
+  /* PLACEHOLDER — hero imagery to be provided */
+  aspect-ratio: 4 / 3; border-radius: var(--radius-modal);
+  background: var(--color-brand-soft);
+  border: 1px solid var(--color-line);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--color-brand); font-weight: var(--weight-bold);
+  box-shadow: var(--shadow-soft);
+}
+.float-badge {
+  position: absolute; bottom: -1rem; left: -1rem;
+  background: var(--color-surface); border-radius: var(--radius-card);
+  box-shadow: var(--shadow-lift); padding: var(--space-3) var(--space-4);
+  font-size: var(--text-sm); font-weight: var(--weight-bold); color: var(--color-brand);
+}
+.float-badge small { display: block; font-weight: var(--weight-regular); color: var(--color-ink-muted); }
+
+/* ==========================================================================
+   4. SECTION HEAD
+   ========================================================================== */
+.section-head { max-width: 60ch; }
+.kicker { color: var(--color-accent-gold-ink); font-weight: var(--weight-black); font-size: var(--text-sm); text-transform: uppercase; letter-spacing: 0.1em; }
+.section-head h2 { font-size: var(--text-2xl); font-weight: var(--weight-black); color: var(--color-brand); line-height: var(--leading-tight); margin: var(--space-2) 0 var(--space-3); }
+.section-head .intro { color: var(--color-ink-muted); }
+
+/* ==========================================================================
+   5. CATALOGUE TOOLBAR
+   ========================================================================== */
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); background: var(--color-surface); border: 1px solid var(--color-line); border-radius: var(--radius-card); padding: var(--space-3) var(--space-4); }
+.chip {
+  display: inline-flex; align-items: center; gap: var(--space-2);
+  padding: 0.4rem 0.9rem; border-radius: var(--radius-pill);
+  border: 1px solid var(--color-line); background: var(--color-surface);
+  color: var(--color-ink-muted); font-size: var(--text-sm); font-weight: var(--weight-semibold);
+  transition: all var(--motion-fast) var(--ease-out);
+}
+.chip .count { font-feature-settings: var(--font-tnum); color: var(--color-ink-faint); }
+.chip:hover, .chip.s-hover { border-color: var(--color-brand); color: var(--color-brand); }
+.chip:focus-visible, .chip.s-focus { outline: none; box-shadow: var(--focus-ring); }
+.chip.is-selected { background: var(--color-brand); border-color: var(--color-brand); color: var(--color-ink-inverse); }
+.chip.is-selected .count { color: var(--color-ink-inverse); }
+.chip:disabled, .chip.s-disabled { opacity: 0.45; pointer-events: none; }
+
+.switch { display: inline-flex; align-items: center; gap: var(--space-2); font-size: var(--text-sm); font-weight: var(--weight-semibold); color: var(--color-ink-muted); cursor: pointer; }
+.switch-track { width: 44px; height: 24px; border-radius: var(--radius-pill); background: var(--color-line); position: relative; transition: background var(--motion-fast) var(--ease-out); }
+.switch-thumb { position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; border-radius: var(--radius-pill); background: var(--color-surface); box-shadow: var(--shadow-soft); transition: left var(--motion-fast) var(--ease-out); }
+.switch.is-on .switch-track { background: var(--color-brand-strong); }
+.switch.is-on .switch-thumb { left: 23px; }
+
+.search { display: inline-flex; align-items: center; gap: var(--space-2); border: 1px solid var(--color-line); border-radius: var(--radius-input); padding: 0.5rem 0.9rem; background: var(--color-surface); min-width: 220px; }
+.search input { border: 0; outline: 0; background: none; width: 100%; color: var(--color-ink); }
+.search input::placeholder { color: var(--color-ink-faint); }
+.search.s-focus, .search:focus-within { border-color: var(--color-focus); box-shadow: var(--focus-ring); }
+
+/* ==========================================================================
+   6. PRODUCT CARD
+   ========================================================================== */
+.pcard { width: 300px; background: var(--color-surface); border: 1px solid var(--color-line); border-radius: var(--radius-card); overflow: hidden; transition: box-shadow var(--motion-base) var(--ease-out), transform var(--motion-base) var(--ease-out); }
+.pcard:hover, .pcard.s-hover { box-shadow: var(--shadow-lift); transform: translateY(-3px); }
+.pcard-media { position: relative; aspect-ratio: 4 / 3; background: var(--color-brand-soft); display: flex; align-items: center; justify-content: center; color: var(--color-brand); font-weight: var(--weight-bold); }
+.badge-cat { position: absolute; top: var(--space-3); left: var(--space-3); background: var(--color-surface); color: var(--color-brand); font-size: var(--text-xs); font-weight: var(--weight-bold); padding: 0.25rem 0.7rem; border-radius: var(--radius-pill); }
+.pill-stock { position: absolute; top: var(--space-3); right: var(--space-3); font-size: var(--text-xs); font-weight: var(--weight-bold); padding: 0.25rem 0.7rem; border-radius: var(--radius-pill); }
+.pill-stock.in { background: var(--color-success-soft); color: var(--color-brand); }
+.pill-stock.low { background: var(--color-accent-gold-soft); color: var(--color-accent-gold-ink); }
+.play {
+  position: absolute; bottom: var(--space-3); right: var(--space-3);
+  width: 2.5rem; height: 2.5rem; border-radius: var(--radius-pill); border: 0;
+  background: var(--color-surface); color: var(--color-brand); font-size: var(--text-sm);
+  box-shadow: var(--shadow-soft); display: inline-flex; align-items: center; justify-content: center;
+}
+.heart { position: absolute; bottom: var(--space-3); left: var(--space-3); width: 2.5rem; height: 2.5rem; border-radius: var(--radius-pill); border: 1px solid var(--color-line); background: var(--color-surface); color: var(--color-ink-faint); display: inline-flex; align-items: center; justify-content: center; transition: transform var(--motion-fast) var(--ease-spring); }
+.heart:hover, .heart.s-hover { color: var(--color-sale-coral); transform: scale(1.1); }
+.heart.is-saved { color: var(--color-sale-coral); }
+.pcard-body { padding: var(--space-4); }
+.pcard-body h3 { font-size: var(--text-md); font-weight: var(--weight-bold); color: var(--color-ink); }
+.price { font-feature-settings: var(--font-tnum); font-weight: var(--weight-black); color: var(--color-brand); font-size: var(--text-lg); margin: var(--space-2) 0 0; }
+.price small { font-weight: var(--weight-semibold); color: var(--color-ink-muted); font-size: var(--text-sm); }
+.tier-hint { color: var(--color-ink-muted); font-size: var(--text-sm); margin: var(--space-1) 0 var(--space-4); font-feature-settings: var(--font-tnum); }
+.tier-hint b { color: var(--color-accent-gold-ink); }
+.pcard-actions { display: flex; gap: var(--space-2); }
+.pcard-actions .btn { flex: 1; }
+.tagline { color: var(--color-ink-muted); font-size: var(--text-sm); margin-top: var(--space-1); }
+.price-row { display: flex; align-items: baseline; flex-wrap: wrap; gap: var(--space-2); margin: var(--space-2) 0 0; }
+.price-was { text-decoration: line-through; color: var(--color-ink-faint); font-size: var(--text-sm); font-feature-settings: var(--font-tnum); }
+.offer-badge { display: inline-flex; align-items: center; background: var(--color-accent-gold-soft); color: var(--color-accent-gold-ink); font-size: var(--text-xs); font-weight: var(--weight-black); padding: 0.2rem 0.6rem; border-radius: var(--radius-pill); }
+
+/* Product grid — centered header + staggered spring entrance */
+.product-grid-head { text-align: center; margin-bottom: var(--space-6); }
+.product-grid-head h3 { font-size: var(--text-2xl); font-weight: var(--weight-black); color: var(--color-accent-gold-ink); letter-spacing: -0.01em; }
+.product-grid-head p { color: var(--color-ink-muted); margin-top: var(--space-2); }
+.product-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-5); }
+@media (max-width: 900px) { .product-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .product-grid { grid-template-columns: 1fr; } }
+.product-grid .pcard { width: auto; opacity: 0; animation: gv-rise-spring var(--motion-base) var(--ease-spring) forwards; }
+.product-grid .pcard:nth-child(2) { animation-delay: 0.08s; }
+.product-grid .pcard:nth-child(3) { animation-delay: 0.16s; }
+.product-grid .pcard:nth-child(4) { animation-delay: 0.24s; }
+@keyframes gv-rise-spring { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .product-grid .pcard { opacity: 1; animation: none; } }
+
+/* ==========================================================================
+   7. PRODUCT MODAL + TIER TABLE
+   ========================================================================== */
+.modal { max-width: 860px; background: var(--color-surface); border-radius: var(--radius-modal); box-shadow: var(--shadow-lift); overflow: hidden; display: grid; grid-template-columns: 1fr 1.2fr; }
+@media (max-width: 800px) { .modal { grid-template-columns: 1fr; } }
+.modal-media { background: var(--color-brand-soft); min-height: 320px; display: flex; align-items: center; justify-content: center; color: var(--color-brand); font-weight: var(--weight-bold); }
+.modal-body { padding: var(--space-6); }
+.attr-chips { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-4); }
+.attr-chip { font-size: var(--text-xs); font-weight: var(--weight-bold); padding: 0.3rem 0.7rem; border-radius: var(--radius-pill); background: var(--color-brand-wash); color: var(--color-brand); }
+.attr-chip b { color: var(--color-ink-muted); font-weight: var(--weight-semibold); }
+.modal-body h3 { font-size: var(--text-xl); font-weight: var(--weight-black); color: var(--color-brand); }
+.from-price { font-feature-settings: var(--font-tnum); font-size: var(--text-lg); font-weight: var(--weight-black); color: var(--color-ink); margin: var(--space-2) 0; }
+.from-price small { color: var(--color-ink-muted); font-weight: var(--weight-semibold); font-size: var(--text-sm); }
+.modal-desc { color: var(--color-ink-muted); font-size: var(--text-sm); margin-bottom: var(--space-4); }
+
+.tier-table { width: 100%; border-collapse: collapse; font-feature-settings: var(--font-tnum); font-size: var(--text-sm); margin-bottom: var(--space-4); }
+.tier-table th { text-align: left; font-size: var(--text-xs); text-transform: uppercase; letter-spacing: 0.06em; color: var(--color-ink-faint); padding: var(--space-2); border-bottom: 1px solid var(--color-line); }
+.tier-table td { padding: var(--space-2); border-bottom: 1px solid var(--color-line); }
+.tier-table td:last-child, .tier-table th:last-child { text-align: right; }
+.tier-table .save { color: var(--color-accent-gold-ink); font-weight: var(--weight-bold); }
+.tier-table tr.is-active td { background: var(--color-brand-wash); font-weight: var(--weight-bold); color: var(--color-brand); }
+.tier-table tr.is-active td:first-child { border-left: 3px solid var(--color-brand-strong); }
+
+.stepper { display: inline-flex; align-items: center; border: 1px solid var(--color-line); border-radius: var(--radius-input); overflow: hidden; }
+.stepper button { border: 0; background: var(--color-surface); color: var(--color-brand); width: 2.2rem; height: 2.2rem; font-weight: var(--weight-black); }
+.stepper button:hover, .stepper button.s-hover { background: var(--color-brand-wash); }
+.stepper button:disabled, .stepper button.s-disabled { opacity: 0.45; }
+.stepper .qty { min-width: 3.5rem; text-align: center; font-feature-settings: var(--font-tnum); font-weight: var(--weight-bold); }
+.modal-cta { display: flex; align-items: center; gap: var(--space-3); margin-top: var(--space-4); }
+.line-subtotal { margin-left: auto; font-feature-settings: var(--font-tnum); font-weight: var(--weight-black); color: var(--color-brand); }
+.line-subtotal small { display: block; font-weight: var(--weight-regular); color: var(--color-ink-muted); text-align: right; }
+
+/* ==========================================================================
+   8. QUOTE DRAWER
+   ========================================================================== */
+.drawer { width: 380px; background: var(--color-surface); border-radius: var(--radius-modal); box-shadow: var(--shadow-lift); display: flex; flex-direction: column; overflow: hidden; }
+.drawer-head { display: flex; align-items: center; justify-content: space-between; padding: var(--space-4) var(--space-5); border-bottom: 1px solid var(--color-line); }
+.drawer-head h3 { font-size: var(--text-md); font-weight: var(--weight-black); color: var(--color-brand); }
+.drawer-close { border: 0; background: none; color: var(--color-ink-faint); font-size: var(--text-md); }
+.drawer-body { padding: var(--space-4) var(--space-5); display: flex; flex-direction: column; gap: var(--space-4); }
+.line-item { display: flex; align-items: center; gap: var(--space-3); }
+.line-thumb { width: 52px; height: 52px; border-radius: var(--radius-btn); background: var(--color-brand-soft); flex: none; }
+.line-info { flex: 1; min-width: 0; }
+.line-info b { display: block; font-size: var(--text-sm); }
+.line-info small { color: var(--color-ink-muted); font-feature-settings: var(--font-tnum); }
+.line-remove { border: 0; background: none; color: var(--color-ink-faint); }
+.line-remove:hover, .line-remove.s-hover { color: var(--color-danger); }
+.drawer-total { display: flex; justify-content: space-between; align-items: baseline; padding-top: var(--space-3); border-top: 1px solid var(--color-line); font-weight: var(--weight-black); }
+.drawer-total .amount { font-feature-settings: var(--font-tnum); font-size: var(--text-lg); color: var(--color-brand); }
+.drawer-foot { padding: var(--space-4) var(--space-5) var(--space-5); display: flex; flex-direction: column; gap: var(--space-2); }
+.disclaimer { font-size: var(--text-xs); color: var(--color-ink-faint); }
+
+/* empty states */
+.empty { text-align: center; padding: var(--space-6); color: var(--color-ink-muted); }
+.empty .glyph { width: 56px; height: 56px; margin: 0 auto var(--space-3); border-radius: var(--radius-pill); background: var(--color-brand-wash); display: flex; align-items: center; justify-content: center; font-size: var(--text-lg); color: var(--color-brand); }
+.empty b { display: block; color: var(--color-ink); margin-bottom: var(--space-1); }
+
+/* ==========================================================================
+   9. MARKETING BLOCKS
+   ========================================================================== */
+/* Process stepper — stepper indicators + connectors × promo-card treatment */
+.process { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-4); }
+@media (max-width: 820px) { .process { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .process { grid-template-columns: 1fr; } }
+.pstep {
+  position: relative; overflow: hidden;
+  background: var(--color-surface); border: 1px solid var(--color-line);
+  border-radius: var(--radius-modal); padding: var(--space-5);
+  box-shadow: var(--shadow-soft);
+  display: flex; flex-direction: column; gap: var(--space-3);
+  transition: transform var(--motion-base) var(--ease-out), box-shadow var(--motion-base) var(--ease-out), border-color var(--motion-base) var(--ease-out);
+}
+.pstep:hover, .pstep.s-hover { transform: translateY(-3px); box-shadow: var(--shadow-lift); }
+.pstep-grain { position: absolute; inset: 0; z-index: 0; opacity: 0.045; filter: url(#gv-grain); pointer-events: none; }
+.pstep > *:not(.pstep-grain) { position: relative; z-index: 1; }
+/* indicator rail: numbered circle + connector line */
+.pstep-head { display: flex; align-items: center; gap: var(--space-3); }
+.pstep-dot {
+  width: 2.25rem; height: 2.25rem; border-radius: var(--radius-pill); flex: none;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-feature-settings: var(--font-tnum); font-weight: var(--weight-black); font-size: var(--text-sm);
+  background: var(--color-brand-soft); color: var(--color-brand);
+  transition: background var(--motion-base) var(--ease-out), color var(--motion-base) var(--ease-out);
+}
+.pstep-line { height: 3px; flex: 1; border-radius: var(--radius-pill); background: var(--color-line); }
+.process .pstep:last-child .pstep-line { visibility: hidden; }
+/* states: completed / active / inactive (from the stepper reference) */
+.pstep[data-state="completed"] .pstep-dot,
+.pstep[data-state="active"] .pstep-dot { background: var(--color-brand); color: var(--color-ink-inverse); }
+.pstep[data-state="completed"] .pstep-line,
+.pstep[data-state="active"] .pstep-line { background: var(--color-brand-strong); }
+.pstep[data-state="active"] { border-color: var(--color-brand); box-shadow: var(--shadow-lift); }
+.pstep-label { display: inline-flex; align-items: center; gap: var(--space-2); font-size: var(--text-xs); font-weight: var(--weight-bold); text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-accent-gold-ink); }
+.pstep h4 { font-size: var(--text-md); font-weight: var(--weight-black); color: var(--color-brand); line-height: var(--leading-tight); letter-spacing: -0.01em; }
+.pstep p { color: var(--color-ink-muted); font-size: var(--text-sm); }
+/* pulsing loader dots on the active step */
+.pstep-loader { display: inline-flex; align-items: center; gap: 4px; }
+.pstep-loader i { width: 6px; height: 6px; border-radius: var(--radius-pill); background: var(--color-brand-strong); animation: gv-pulse 1.5s infinite; }
+.pstep-loader i:nth-child(2) { animation-delay: 0.2s; }
+.pstep-loader i:nth-child(3) { animation-delay: 0.4s; }
+@keyframes gv-pulse { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .pstep-loader i { animation: none; opacity: 0.7; } }
+
+/* Feature cards — centered 3D-icon style with staggered entrance */
+.features { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-5); }
+@media (max-width: 820px) { .features { grid-template-columns: 1fr; } }
+.feature-card {
+  background: var(--color-surface); border: 1px solid var(--color-line);
+  border-radius: var(--radius-modal); padding: var(--space-6) var(--space-5);
+  text-align: center; box-shadow: var(--shadow-soft);
+  transition: transform var(--motion-base) var(--ease-out), box-shadow var(--motion-base) var(--ease-out);
+  opacity: 0; animation: gv-rise var(--motion-base) var(--ease-out) forwards;
+}
+.feature-card:nth-child(2) { animation-delay: 0.12s; }
+.feature-card:nth-child(3) { animation-delay: 0.24s; }
+.feature-card:hover, .feature-card.s-hover { transform: translateY(-4px); box-shadow: var(--shadow-lift); }
+@keyframes gv-rise { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .feature-card { opacity: 1; animation: none; } }
+/* icon-tile: large centered art placeholder — swap for real 3D icon asset */
+.icon-tile {
+  width: 84px; height: 84px; margin: 0 auto var(--space-4);
+  border-radius: var(--radius-card);
+  background: radial-gradient(circle at 30% 25%, var(--color-brand-soft), var(--color-brand-wash));
+  color: var(--color-brand); display: flex; align-items: center; justify-content: center;
+  font-size: var(--text-2xl);
+}
+.feature-card h4 { color: var(--color-brand); margin-bottom: var(--space-2); font-weight: var(--weight-black); }
+.feature-card p { color: var(--color-ink-muted); font-size: var(--text-sm); max-width: 30ch; margin: 0 auto; }
+
+.trust { display: flex; align-items: center; gap: var(--space-5); background: var(--color-surface); border: 1px solid var(--color-line); border-radius: var(--radius-card); padding: var(--space-5); width: fit-content; }
+.trust .score { font-feature-settings: var(--font-tnum); font-size: var(--text-2xl); font-weight: var(--weight-black); color: var(--color-brand); }
+.stars { color: var(--color-accent-gold); letter-spacing: 0.1em; }
+.trust small { color: var(--color-ink-muted); display: block; }
+
+.testimonial { background: var(--color-bg-cream); border-radius: var(--radius-card); padding: var(--space-5); max-width: 420px; }
+.testimonial blockquote { font-size: var(--text-md); font-weight: var(--weight-semibold); color: var(--color-ink); margin-bottom: var(--space-4); }
+.avatars { display: flex; align-items: center; gap: var(--space-3); }
+.avatar-cluster { display: flex; }
+.avatar { width: 36px; height: 36px; border-radius: var(--radius-pill); background: var(--color-brand-soft); border: 2px solid var(--color-surface); color: var(--color-brand); font-size: var(--text-xs); font-weight: var(--weight-bold); display: flex; align-items: center; justify-content: center; }
+.avatar + .avatar { margin-left: -10px; }
+.avatars small { color: var(--color-ink-muted); }
+
+/* Category grid — ServiceGrid style: title/subtitle + icon-tile cards */
+.service-grid-head { text-align: center; max-width: 52ch; margin: 0 auto var(--space-6); }
+.service-grid-head h3 { font-size: var(--text-2xl); font-weight: var(--weight-black); color: var(--color-brand); line-height: var(--leading-tight); }
+.service-grid-head p { color: var(--color-ink-muted); margin-top: var(--space-2); }
+.service-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--space-4); }
+.service-card {
+  display: flex; flex-direction: column; align-items: center; gap: var(--space-3);
+  padding: var(--space-5) var(--space-4); text-align: center; text-decoration: none;
+  background: var(--color-surface); border: 1px solid var(--color-line);
+  border-radius: var(--radius-card);
+  transition: transform var(--motion-base) var(--ease-out), box-shadow var(--motion-base) var(--ease-out), border-color var(--motion-base) var(--ease-out);
+}
+.service-card:hover, .service-card.s-hover { transform: translateY(-4px); box-shadow: var(--shadow-lift); border-color: var(--color-brand-soft); }
+.service-card:focus-visible { outline: none; box-shadow: var(--focus-ring); }
+/* service-media: 3D-icon art placeholder — swap for real category image */
+.service-media {
+  width: 88px; height: 88px; border-radius: var(--radius-card);
+  background: radial-gradient(circle at 30% 25%, var(--color-brand-soft), var(--color-brand-wash));
+  display: flex; align-items: center; justify-content: center; font-size: var(--text-2xl);
+}
+.service-card b { color: var(--color-ink); font-size: var(--text-sm); font-weight: var(--weight-bold); }
+.service-card span { color: var(--color-ink-muted); font-size: var(--text-xs); }
+
+.promo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-4); background: var(--color-brand); color: var(--color-ink-inverse); border-radius: var(--radius-card); padding: var(--space-5) var(--space-6); }
+.promo b { font-size: var(--text-lg); }
+.promo .gold { color: var(--color-accent-gold); }
+.code-pill { background: var(--color-accent-gold); color: var(--color-ink); font-weight: var(--weight-black); padding: 0.5rem 1.1rem; border-radius: var(--radius-pill); font-feature-settings: var(--font-tnum); }
+
+.sale-flag { display: inline-flex; align-items: center; gap: var(--space-2); background: var(--color-sale-coral); color: var(--color-ink-inverse); font-size: var(--text-xs); font-weight: var(--weight-black); padding: 0.3rem 0.8rem; border-radius: var(--radius-pill); text-transform: uppercase; letter-spacing: 0.05em; }
+.alert { display: flex; gap: var(--space-3); background: var(--color-sale-coral-soft); color: var(--color-sale-coral-ink); border-radius: var(--radius-btn); padding: var(--space-3) var(--space-4); font-size: var(--text-sm); font-weight: var(--weight-semibold); max-width: 480px; }
+
+/* ==========================================================================
+   10. AGE GATE / LEGAL DIALOG / WHATSAPP FLOAT / FOOTER
+   ========================================================================== */
+.age-gate { max-width: 440px; background: var(--color-surface); border-radius: var(--radius-modal); box-shadow: var(--shadow-lift); padding: var(--space-6); text-align: center; }
+.age-gate .gv-logo-glyph { margin: 0 auto var(--space-4); }
+.age-gate h3 { font-size: var(--text-xl); font-weight: var(--weight-black); color: var(--color-brand); margin-bottom: var(--space-2); }
+.age-gate p { color: var(--color-ink-muted); font-size: var(--text-sm); margin-bottom: var(--space-5); }
+.age-gate .actions { display: flex; flex-direction: column; gap: var(--space-2); }
+
+.legal-dialog { max-width: 560px; background: var(--color-surface); border-radius: var(--radius-modal); box-shadow: var(--shadow-lift); padding: var(--space-6); }
+.legal-dialog h3 { color: var(--color-brand); font-weight: var(--weight-black); margin-bottom: var(--space-3); }
+.legal-dialog p { color: var(--color-ink-muted); font-size: var(--text-sm); margin-bottom: var(--space-3); }
+
+.wa-float { width: 3.5rem; height: 3.5rem; border-radius: var(--radius-pill); border: 0; background: var(--color-whatsapp); color: var(--color-ink-inverse); font-size: var(--text-lg); box-shadow: var(--shadow-lift); display: inline-flex; align-items: center; justify-content: center; transition: transform var(--motion-fast) var(--ease-spring); }
+.wa-float:hover, .wa-float.s-hover { transform: scale(1.08); background: var(--color-whatsapp-hover); }
+/* in product: position fixed; bottom/right var(--space-5); z-index var(--z-float) */
+
+.footer { background: var(--color-brand); color: var(--color-ink-inverse); border-radius: var(--radius-modal); padding: var(--space-7) var(--space-6) var(--space-5); }
+.footer-grid { display: grid; grid-template-columns: 1.4fr repeat(3, 1fr); gap: var(--space-6); margin-bottom: var(--space-6); }
+@media (max-width: 800px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+.footer .brand-blurb { color: var(--green-200); font-size: var(--text-sm); margin-top: var(--space-3); max-width: 34ch; }
+.footer h5 { font-size: var(--text-xs); text-transform: uppercase; letter-spacing: 0.1em; color: var(--gold-300); margin-bottom: var(--space-3); }
+.footer ul { list-style: none; padding: 0; display: flex; flex-direction: column; gap: var(--space-2); }
+.footer a { color: var(--green-100); text-decoration: none; font-size: var(--text-sm); }
+.footer a:hover { color: var(--color-ink-inverse); text-decoration: underline; }
+.footer .legal { border-top: 1px solid var(--green-600); padding-top: var(--space-4); font-size: var(--text-xs); color: var(--green-200); display: flex; flex-wrap: wrap; gap: var(--space-4); justify-content: space-between; }
+.footer .gv-logo-glyph { background: var(--color-surface); color: var(--color-brand); }
+.footer .gv-logo-word { color: var(--color-ink-inverse); }
+</style>
+</head>
+<body>
+
+<!-- grain filter, defined once, reused via  filter: url(#gv-grain)  (promo-card texture) -->
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><filter id="gv-grain"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/></filter></svg>
+
+<!-- ======================================================= 1. HEADER -->
+<header class="gv-header">
+  <div class="gv-header-inner">
+    <a class="gv-logo" href="#">
+      <span class="gv-logo-glyph" aria-hidden="true">GV</span><!-- placeholder logo -->
+      <span class="gv-logo-word">Good <em>Vibes</em></span>
+    </a>
+    <nav class="gv-nav">
+      <a href="#">Catalogue</a>
+      <a href="#" class="s-hover">How it works</a>
+      <a href="#">Compliance</a>
+      <a href="#">Contact</a>
+    </nav>
+    <button class="btn btn-primary btn-quote">Your quote <span class="quote-count">3</span></button>
+  </div>
+</header>
+
+<section class="spec">
+  <h2>Header · quote button states</h2>
+  <p class="spec-note">Sticky header rendered live above. Quote button with empty + populated badge.</p>
+  <div class="spec-row">
+    <div class="spec-cell"><button class="btn btn-primary btn-quote">Your quote</button><small>empty (no badge)</small></div>
+    <div class="spec-cell"><button class="btn btn-primary btn-quote">Your quote <span class="quote-count">3</span></button><small>populated</small></div>
+    <div class="spec-cell"><button class="btn btn-primary btn-quote s-hover">Your quote <span class="quote-count">12</span></button><small>hover</small></div>
+  </div>
+</section>
+
+<!-- ======================================================= 2. BUTTONS -->
+<section class="spec">
+  <h2>Buttons</h2>
+  <p class="spec-note">Variants × states. Sizes: default + large. Pill and circle CTA shapes included.</p>
+
+  <span class="spec-label">Primary</span>
+  <div class="spec-row">
+    <div class="spec-cell"><button class="btn btn-primary">Request a quote</button><small>default</small></div>
+    <div class="spec-cell"><button class="btn btn-primary s-hover">Request a quote</button><small>hover</small></div>
+    <div class="spec-cell"><button class="btn btn-primary s-active">Request a quote</button><small>active</small></div>
+    <div class="spec-cell"><button class="btn btn-primary s-focus">Request a quote</button><small>focus-visible</small></div>
+    <div class="spec-cell"><button class="btn btn-primary" disabled>Request a quote</button><small>disabled</small></div>
+    <div class="spec-cell"><button class="btn btn-primary btn-lg">Browse 12 live lots</button><small>large</small></div>
+  </div>
+
+  <span class="spec-label">Secondary / ghost</span>
+  <div class="spec-row">
+    <div class="spec-cell"><button class="btn btn-secondary">View COA</button><small>default</small></div>
+    <div class="spec-cell"><button class="btn btn-secondary s-hover">View COA</button><small>hover</small></div>
+    <div class="spec-cell"><button class="btn btn-secondary s-active">View COA</button><small>active</small></div>
+    <div class="spec-cell"><button class="btn btn-secondary s-focus">View COA</button><small>focus-visible</small></div>
+    <div class="spec-cell"><button class="btn btn-secondary" disabled>View COA</button><small>disabled</small></div>
+    <div class="spec-cell"><button class="btn btn-secondary btn-lg">Download price list</button><small>large</small></div>
+  </div>
+
+  <span class="spec-label">WhatsApp</span>
+  <div class="spec-row">
+    <div class="spec-cell"><button class="btn btn-whatsapp">Send quote on WhatsApp</button><small>default</small></div>
+    <div class="spec-cell"><button class="btn btn-whatsapp s-hover">Send quote on WhatsApp</button><small>hover</small></div>
+    <div class="spec-cell"><button class="btn btn-whatsapp s-focus">Send quote on WhatsApp</button><small>focus-visible</small></div>
+    <div class="spec-cell"><button class="btn btn-whatsapp" disabled>Send quote on WhatsApp</button><small>disabled</small></div>
+  </div>
+
+  <span class="spec-label">Quiet / tertiary · shapes</span>
+  <div class="spec-row">
+    <div class="spec-cell"><button class="btn btn-quiet">Clear quote</button><small>default</small></div>
+    <div class="spec-cell"><button class="btn btn-quiet s-hover">Clear quote</button><small>hover</small></div>
+    <div class="spec-cell"><button class="btn btn-quiet" disabled>Clear quote</button><small>disabled</small></div>
+    <div class="spec-cell"><button class="btn btn-primary btn-pill">See the catalogue</button><small>pill CTA</small></div>
+    <div class="spec-cell"><button class="btn btn-primary btn-circle" aria-label="Open catalogue">↗</button><small>circle CTA</small></div>
+  </div>
+</section>
+
+<!-- ======================================================= 3. HERO -->
+<section class="spec">
+  <h2>Hero</h2>
+  <p class="spec-note">Eyebrow pill · gold accent phrase · dual CTA · assurance row · media frame + floating badge.</p>
+  <div class="hero">
+    <div>
+      <span class="eyebrow">🌿 EU wholesale · trade only</span>
+      <h1>Premium CBD flower, <span class="gold">priced per kilo</span>, ready to ship.</h1>
+      <p class="sub">Browse live lots, build your quote in kilos, and get volume pricing straight over WhatsApp. Every lot ships with its COA.</p>
+      <div class="hero-ctas">
+        <button class="btn btn-primary btn-lg btn-pill">Browse 12 live lots</button>
+        <button class="btn btn-secondary btn-circle" aria-label="Jump to catalogue">↗</button>
+      </div>
+      <div class="assurance">
+        <span><i class="dot"></i>COA on every lot</span>
+        <span><i class="dot"></i>EU compliant</span>
+        <span><i class="dot"></i>Volume pricing</span>
+        <span><i class="dot"></i>48h dispatch</span>
+      </div>
+    </div>
+    <div class="hero-media">
+      <div class="media-frame">[ hero image — asset to be provided ]</div>
+      <div class="float-badge">12 lots live<small>updated this morning</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================= 4. SECTION HEAD -->
+<section class="spec">
+  <h2>Section head</h2>
+  <div class="section-head">
+    <span class="kicker">The catalogue</span>
+    <h2>This week's lots, straight from the farm</h2>
+    <p class="intro">Greenhouse and indoor CBD flower, batch-tested and photographed as-is. Prices shown per kilo — tiers unlock as your quote grows.</p>
+  </div>
+</section>
+
+<!-- ======================================================= 5. TOOLBAR -->
+<section class="spec">
+  <h2>Catalogue toolbar</h2>
+  <p class="spec-note">Filter chips with counts · in-stock toggle · search input.</p>
+  <div class="toolbar">
+    <button class="chip is-selected">All <span class="count">12</span></button>
+    <button class="chip">Greenhouse <span class="count">5</span></button>
+    <button class="chip s-hover">Indoor <span class="count">4</span></button>
+    <button class="chip s-focus">Outdoor <span class="count">2</span></button>
+    <button class="chip" disabled>Hash <span class="count">0</span></button>
+    <label class="switch is-on"><span class="switch-track"><span class="switch-thumb"></span></span> In stock only</label>
+    <div class="search"><span aria-hidden="true">🔍</span><input type="search" placeholder="Search lots…"></div>
+  </div>
+  <div class="spec-row" style="margin-top: var(--space-4);">
+    <div class="spec-cell"><label class="switch"><span class="switch-track"><span class="switch-thumb"></span></span> In stock only</label><small>toggle off</small></div>
+    <div class="spec-cell"><div class="search s-focus"><span aria-hidden="true">🔍</span><input type="search" value="harlequin"></div><small>search focus</small></div>
+  </div>
+</section>
+
+<!-- ======================================================= 6. PRODUCT CARD -->
+<section class="spec">
+  <h2>Product card</h2>
+  <p class="spec-note">Default · hover · low-stock variant. Tabular price + per-kg tier hint.</p>
+  <div class="product-grid-head">
+    <h3>This week's lots</h3>
+    <p>Live wholesale inventory — per-kg pricing, volume tiers, COA on every batch. States shown across the grid.</p>
+  </div>
+  <div class="product-grid">
+    <article class="pcard">
+      <div class="pcard-media">[ lot photo ]
+        <span class="badge-cat">Greenhouse</span>
+        <span class="pill-stock in">In stock</span>
+        <button class="play" aria-label="Play lot video">▶</button>
+        <button class="heart" aria-label="Save to wishlist">♥</button>
+      </div>
+      <div class="pcard-body">
+        <h3>Harlequin №7</h3>
+        <p class="tagline">Balanced, citrus-forward greenhouse</p>
+        <div class="price-row"><span class="price">€380 <small>/ kg</small></span><span class="price-was">€420</span><span class="offer-badge">save 10%</span></div>
+        <p class="tier-hint">at 10 kg + · from €355/kg at 25 kg</p>
+        <div class="pcard-actions">
+          <button class="btn btn-secondary">Details</button>
+          <button class="btn btn-primary">Add to quote</button>
+        </div>
+      </div>
+    </article>
+    <article class="pcard s-hover">
+      <div class="pcard-media">[ lot photo ]
+        <span class="badge-cat">Indoor</span>
+        <span class="pill-stock low">Low — 6 kg left</span>
+        <button class="play" aria-label="Play lot video">▶</button>
+        <button class="heart is-saved" aria-label="Saved to wishlist">♥</button>
+      </div>
+      <div class="pcard-body">
+        <h3>Gorilla Glue CBD</h3>
+        <p class="tagline">Dense, resinous top-shelf indoor</p>
+        <div class="price-row"><span class="price">€540 <small>/ kg</small></span><span class="price-was">€610</span><span class="offer-badge">save 11%</span></div>
+        <p class="tier-hint">at 5 kg + · hover state shown</p>
+        <div class="pcard-actions">
+          <button class="btn btn-secondary">Details</button>
+          <button class="btn btn-primary s-hover">Add to quote</button>
+        </div>
+      </div>
+    </article>
+    <article class="pcard">
+      <div class="pcard-media">[ lot photo ]
+        <span class="badge-cat">Outdoor</span>
+        <span class="pill-stock in">In stock</span>
+        <button class="play" aria-label="Play lot video">▶</button>
+        <button class="heart" aria-label="Save to wishlist">♥</button>
+      </div>
+      <div class="pcard-body">
+        <h3>Lemon Haze GH</h3>
+        <p class="tagline">Bright, zesty sun-grown</p>
+        <div class="price-row"><span class="price">€310 <small>/ kg</small></span><span class="price-was">€340</span><span class="offer-badge">save 9%</span></div>
+        <p class="tier-hint">at 10 kg + · best value per kilo</p>
+        <div class="pcard-actions">
+          <button class="btn btn-secondary">Details</button>
+          <button class="btn btn-primary">Add to quote</button>
+        </div>
+      </div>
+    </article>
+    <article class="pcard">
+      <div class="pcard-media">[ lot photo ]
+        <span class="badge-cat">Greenhouse</span>
+        <span class="sale-flag" style="position:absolute; top: var(--space-3); right: var(--space-3);">Sale · last 8 kg</span>
+        <button class="play" aria-label="Play lot video">▶</button>
+        <button class="heart" aria-label="Save to wishlist">♥</button>
+      </div>
+      <div class="pcard-body">
+        <h3>Amnesia CBD</h3>
+        <p class="tagline">Clearance lot — moving fast</p>
+        <div class="price-row"><span class="price">€260 <small>/ kg</small></span><span class="price-was">€330</span><span class="offer-badge">save 21%</span></div>
+        <p class="tier-hint">while stocks last · coral = real sale flag</p>
+        <div class="pcard-actions">
+          <button class="btn btn-secondary">Details</button>
+          <button class="btn btn-primary">Add to quote</button>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ======================================================= 7. PRODUCT MODAL -->
+<section class="spec">
+  <h2>Product modal · per-kg tier table</h2>
+  <p class="spec-note">Attribute chips · tier table with active row · qty stepper · line subtotal.</p>
+  <div class="modal">
+    <div class="modal-media">[ lot media — asset to be provided ]</div>
+    <div class="modal-body">
+      <div class="attr-chips">
+        <span class="attr-chip"><b>Colour</b> deep green, amber trichomes</span>
+        <span class="attr-chip"><b>Smell</b> citrus & pine</span>
+        <span class="attr-chip"><b>Size</b> medium-dense buds</span>
+        <span class="attr-chip"><b>Our take</b> shelf favourite</span>
+      </div>
+      <h3>Harlequin №7 — Greenhouse</h3>
+      <p class="from-price">from €380 <small>/ kg · excl. VAT</small></p>
+      <p class="modal-desc">Batch GH-0724. Slow-dried, hand-trimmed greenhouse flower. COA available for download on every order.</p>
+      <table class="tier-table">
+        <thead><tr><th>Quantity</th><th>Price / kg</th><th>You save</th></tr></thead>
+        <tbody>
+          <tr><td>1–4 kg</td><td>€420</td><td>—</td></tr>
+          <tr class="is-active"><td>5–9 kg</td><td>€399</td><td class="save">save 5%</td></tr>
+          <tr><td>10–24 kg</td><td>€380</td><td class="save">save 10%</td></tr>
+          <tr><td>25 kg +</td><td>€355</td><td class="save">save 15%</td></tr>
+        </tbody>
+      </table>
+      <div class="stepper">
+        <button aria-label="Decrease">−</button>
+        <span class="qty">5 kg</span>
+        <button aria-label="Increase">+</button>
+      </div>
+      <div class="modal-cta">
+        <button class="btn btn-primary btn-lg">Add to quote</button>
+        <div class="line-subtotal">€1,995<small>line subtotal</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================= 8. QUOTE DRAWER -->
+<section class="spec">
+  <h2>Quote drawer</h2>
+  <p class="spec-note">Populated + empty states. WhatsApp hand-off, no card checkout.</p>
+  <div class="spec-row" style="align-items: flex-start;">
+    <div class="spec-cell">
+      <aside class="drawer">
+        <div class="drawer-head">
+          <h3>Your quote · 3 lots</h3>
+          <button class="drawer-close" aria-label="Close">✕</button>
+        </div>
+        <div class="drawer-body">
+          <div class="line-item">
+            <span class="line-thumb"></span>
+            <span class="line-info"><b>Harlequin №7</b><small>5 kg × €399/kg = €1,995</small></span>
+            <div class="stepper"><button aria-label="Decrease">−</button><span class="qty">5</span><button aria-label="Increase">+</button></div>
+            <button class="line-remove" aria-label="Remove">✕</button>
+          </div>
+          <div class="line-item">
+            <span class="line-thumb"></span>
+            <span class="line-info"><b>Gorilla Glue CBD</b><small>2 kg × €610/kg = €1,220</small></span>
+            <div class="stepper"><button aria-label="Decrease">−</button><span class="qty">2</span><button aria-label="Increase">+</button></div>
+            <button class="line-remove s-hover" aria-label="Remove">✕</button>
+          </div>
+          <div class="line-item">
+            <span class="line-thumb"></span>
+            <span class="line-info"><b>Lemon Haze GH</b><small>10 kg × €340/kg = €3,400</small></span>
+            <div class="stepper"><button aria-label="Decrease">−</button><span class="qty">10</span><button aria-label="Increase">+</button></div>
+            <button class="line-remove" aria-label="Remove">✕</button>
+          </div>
+          <div class="drawer-total"><span>Estimated total</span><span class="amount">€6,615</span></div>
+        </div>
+        <div class="drawer-foot">
+          <button class="btn btn-whatsapp btn-lg">Send quote on WhatsApp</button>
+          <button class="btn btn-quiet">Clear quote</button>
+          <p class="disclaimer">Estimate excl. VAT & shipping. Final pricing confirmed by our team on WhatsApp — no payment taken here.</p>
+        </div>
+      </aside>
+      <small>populated</small>
+    </div>
+    <div class="spec-cell">
+      <aside class="drawer">
+        <div class="drawer-head">
+          <h3>Your quote</h3>
+          <button class="drawer-close" aria-label="Close">✕</button>
+        </div>
+        <div class="empty">
+          <div class="glyph">🌿</div>
+          <b>Your quote is empty</b>
+          Add lots from the catalogue to start building your order.
+        </div>
+        <div class="drawer-foot">
+          <button class="btn btn-secondary">Browse the catalogue</button>
+        </div>
+      </aside>
+      <small>empty state</small>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================= 9. MARKETING -->
+<section class="spec">
+  <h2>Process steps</h2>
+  <p class="spec-note">Stepper indicators + connectors × promo-card treatment. States: completed / active (with loader) / inactive.</p>
+  <div class="process">
+    <article class="pstep" data-state="completed">
+      <span class="pstep-grain"></span>
+      <div class="pstep-head"><span class="pstep-dot" aria-hidden="true">✓</span><span class="pstep-line"></span></div>
+      <span class="pstep-label">Step 01</span>
+      <h4>Pick your lots</h4>
+      <p>Browse live inventory with photos, video and COA for every batch.</p>
+    </article>
+    <article class="pstep" data-state="completed">
+      <span class="pstep-grain"></span>
+      <div class="pstep-head"><span class="pstep-dot" aria-hidden="true">✓</span><span class="pstep-line"></span></div>
+      <span class="pstep-label">Step 02</span>
+      <h4>Build your quote</h4>
+      <p>Set kilos per lot — volume tiers apply automatically as you add.</p>
+    </article>
+    <article class="pstep" data-state="active" aria-current="step">
+      <span class="pstep-grain"></span>
+      <div class="pstep-head"><span class="pstep-dot" aria-hidden="true">03</span><span class="pstep-line"></span></div>
+      <span class="pstep-label">Step 03 <span class="pstep-loader" aria-hidden="true"><i></i><i></i><i></i></span></span>
+      <h4>Send on WhatsApp</h4>
+      <p>Your quote lands with our team; we confirm pricing and logistics.</p>
+    </article>
+    <article class="pstep" data-state="inactive">
+      <span class="pstep-grain"></span>
+      <div class="pstep-head"><span class="pstep-dot" aria-hidden="true">04</span><span class="pstep-line"></span></div>
+      <span class="pstep-label">Step 04</span>
+      <h4>Receive in 48h</h4>
+      <p>Discreet, tracked EU shipping with documents included.</p>
+    </article>
+  </div>
+</section>
+
+<section class="spec">
+  <h2>Feature cards · trust block · testimonial</h2>
+  <div class="features">
+    <div class="feature-card"><div class="icon-tile" aria-hidden="true">📄</div><h4>COA on every lot</h4><p>Third-party lab results attached to each batch before it goes live.</p></div>
+    <div class="feature-card"><div class="icon-tile" aria-hidden="true">🚚</div><h4>Fast EU dispatch</h4><p>Orders confirmed before noon ship the same day, tracked door to door.</p></div>
+    <div class="feature-card"><div class="icon-tile" aria-hidden="true">📦</div><h4>Volume pricing</h4><p>Per-kg tiers from 5 kg. The more you stock, the better the rate.</p></div>
+  </div>
+  <div class="spec-row" style="align-items: flex-start; margin-top: var(--space-6);">
+    <div class="trust">
+      <span class="score">4.9</span>
+      <div>
+        <div class="stars">★★★★★</div>
+        <small>from 214 trade buyers</small>
+        <a href="#">Read the reviews</a>
+      </div>
+    </div>
+    <div class="testimonial">
+      <blockquote>"Consistent quality across reorders and the COA is always ready before the truck is. Our shelves are never empty."</blockquote>
+      <div class="avatars">
+        <div class="avatar-cluster"><span class="avatar">MB</span><span class="avatar">JR</span><span class="avatar">+3</span></div>
+        <small><b>Marc B.</b> — CBD shop chain, Lyon</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="spec">
+  <h2>Category cards · promo banner · sale flag & alert</h2>
+  <div class="service-grid-head">
+    <h3>A catalogue of botanicals, sorted your way</h3>
+    <p>Choose from live wholesale lots across every grow type — each batch tested and photographed.</p>
+  </div>
+  <div class="service-grid">
+    <a class="service-card" href="#"><span class="service-media" aria-hidden="true">🌿</span><b>Greenhouse</b><span>5 lots live</span></a>
+    <a class="service-card s-hover" href="#"><span class="service-media" aria-hidden="true">💡</span><b>Indoor</b><span>4 lots live</span></a>
+    <a class="service-card" href="#"><span class="service-media" aria-hidden="true">☀️</span><b>Outdoor</b><span>2 lots live</span></a>
+    <a class="service-card" href="#"><span class="service-media" aria-hidden="true">🧊</span><b>Hash</b><span>Coming soon</span></a>
+    <a class="service-card" href="#"><span class="service-media" aria-hidden="true">🚬</span><b>Pre-rolls</b><span>3 lots live</span></a>
+    <a class="service-card" href="#"><span class="service-media" aria-hidden="true">✂️</span><b>Trim</b><span>Bulk only</span></a>
+  </div>
+  <div class="promo">
+    <div><b>First wholesale order? <span class="gold">Save 5%</span> on 10 kg+</b><br><span>Mention the code when our team confirms your quote.</span></div>
+    <span class="code-pill">GOODSTART5</span>
+  </div>
+  <div class="spec-row" style="margin-top: var(--space-4);">
+    <div class="spec-cell"><span class="sale-flag">Sale · last 8 kg</span><small>sale flag (coral, sale only)</small></div>
+    <div class="spec-cell"><div class="alert">⚠ Lot GH-0724 sells out fast — quotes are held for 24 hours only.</div><small>alert (coral, alerts only)</small></div>
+  </div>
+</section>
+
+<!-- ======================================================= 10. GATES & CHROME -->
+<section class="spec">
+  <h2>Age gate · legal dialog · WhatsApp float</h2>
+  <div class="spec-row" style="align-items: flex-start;">
+    <div class="age-gate">
+      <span class="gv-logo-glyph" aria-hidden="true">GV</span>
+      <h3>Trade buyers only</h3>
+      <p>This catalogue is reserved for registered business buyers aged 18 or over. Prices are wholesale, per kilo, excl. VAT.</p>
+      <div class="actions">
+        <button class="btn btn-primary btn-lg">I'm 18+ and buying for a business</button>
+        <button class="btn btn-quiet">Leave the site</button>
+      </div>
+    </div>
+    <div class="legal-dialog">
+      <h3>Legal notice</h3>
+      <p>Good Vibes supplies CBD flower to registered businesses within the EU. All products comply with applicable EU regulations on hemp-derived goods.</p>
+      <p>Certificates of analysis are provided per batch. Nothing on this site constitutes an offer to consumers.</p>
+      <button class="btn btn-secondary">Close</button>
+    </div>
+    <div class="spec-cell">
+      <button class="wa-float" aria-label="Chat on WhatsApp">✆</button>
+      <small>WhatsApp float (fixed bottom-right in product)</small>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================= 11. EMPTY GRID -->
+<section class="spec">
+  <h2>Empty state — catalogue grid</h2>
+  <div class="empty" style="background: var(--color-surface); border: 1px solid var(--color-line); border-radius: var(--radius-card); max-width: 480px;">
+    <div class="glyph">🔍</div>
+    <b>No lots match those filters</b>
+    Try widening the category or clearing the in-stock toggle — new lots land every week.
+    <div style="margin-top: var(--space-4);"><button class="btn btn-secondary">Clear filters</button></div>
+  </div>
+</section>
+
+<!-- ======================================================= 12. FOOTER -->
+<section class="spec" style="border-bottom: 0;">
+  <h2>Footer</h2>
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <a class="gv-logo" href="#">
+          <span class="gv-logo-glyph" aria-hidden="true">GV</span>
+          <span class="gv-logo-word">Good Vibes</span>
+        </a>
+        <p class="brand-blurb">EU wholesale CBD flower, priced per kilo. Trade-only, quote-based, shipped with documents.</p>
+      </div>
+      <div><h5>Catalogue</h5><ul><li><a href="#">Greenhouse</a></li><li><a href="#">Indoor</a></li><li><a href="#">Outdoor</a></li><li><a href="#">All lots</a></li></ul></div>
+      <div><h5>Company</h5><ul><li><a href="#">How it works</a></li><li><a href="#">Compliance</a></li><li><a href="#">Reviews</a></li><li><a href="#">Contact</a></li></ul></div>
+      <div><h5>Legal</h5><ul><li><a href="#">Terms of sale</a></li><li><a href="#">Privacy</a></li><li><a href="#">Legal notice</a></li></ul></div>
+    </div>
+    <div class="legal">
+      <span>© 2026 Good Vibes. Trade buyers only · 18+.</span>
+      <span>Wholesale prices excl. VAT. No consumer sales.</span>
+    </div>
+  </footer>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+- generic [active] [ref=f2e1]:
+  - main [ref=f2e2]:
+    - region "Login" [ref=f2e3]:
+      - img "Good Vibes" [ref=f2e4]
+      - heading "Login" [level=1] [ref=f2e5]
+      - paragraph [ref=f2e6]: Wholesale catalog access
+      - generic [ref=f2e7]:
+        - generic [ref=f2e8]:
+          - generic [ref=f2e9]: Email
+          - textbox "Email" [ref=f2e10]
+        - generic [ref=f2e11]:
+          - generic [ref=f2e12]: Password
+          - textbox "Password" [ref=f2e13]
+        - button "Sign in" [ref=f2e14] [cursor=pointer]:
+          - generic [ref=f2e15]: Sign in
+          - generic [ref=f2e16]: →
+      - paragraph [ref=f2e17]:
+        - link "Forgot password?" [ref=f2e18] [cursor=pointer]:
+          - /url: /forgot-password
+      - separator [ref=f2e19]
+      - paragraph [ref=f2e20]: New to Good Vibes? Create your wholesale account.
+      - link "Register now" [ref=f2e21] [cursor=pointer]:
+        - /url: /register
+        - generic [ref=f2e22]: Register now
+        - generic [ref=f2e23]: →
+  - contentinfo [ref=f2e24]:
+    - text: © 2026 Good Vibes · Vibrazioni Positive s.r.o.
+    - generic "Supported contact languages" [ref=f2e25]: 🇮🇹 🇬🇧 🇪🇸 🇨🇿 🇩🇪
